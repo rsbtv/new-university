@@ -1,0 +1,7 @@
+TITLE gauss3
+MATRIX 3
+1 2 1
+2 4 2
+1 2 1
+DIVISOR 16
+TYPE P
