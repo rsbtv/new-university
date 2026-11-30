@@ -1,3 +1,15 @@
-MIIGAIK\3 semester\Practics (Kondrashin)\Обзор_научно_технической_литературы_по_теме_магистерской_диссертации.pdf
+Нужно выполнить заданеи, расположенное по пути: MIIGAIK\3 semester\Practics (Kondrashin)\Обзор_научно_технической_литературы_по_теме_магистерской_диссертации.pdf
+
+Весь нужный для этого контекст (тема работы и накопленная информация) расположен по путям:
 MIIGAIK\2 semester\Educational Project and Technology Internship (Kondrashin)
 MIIGAIK\2 semester\Information Systems Project Management (Streltsov)
+
+От тебя я хочу:
+Текст, который написал ты сам в файл по пути: MIIGAIK\3 semester\Practics (Kondrashin)\ArenaText.md
+
+Но еще я хочу для верности попробовать написать эту работу в другой модели, поэтому вместе с тем от тебя мне понадобится
+Считанный тобой контекст, который ты переписал в файл по пути: MIIGAIK\3 semester\Practics (Kondrashin)\ContextForOtherModel.md
+И собственно промт, который ссылается на контекст из файла выше, который я дам другой модели. Промт расположен в файле по пути:
+MIIGAIK\3 semester\Practics (Kondrashin)\PromptForOtherModel.txt
+
+Контекст должен сохраняться так, чтобы максимально эффективно прочитался моделью вроде Claude Sonnet.
