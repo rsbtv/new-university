@@ -1,0 +1,2464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Map</title>
+</head>
+<body>
+
+
+<!-- Load require.js. Delete this if your page already loads require.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@^1.0.1/dist/embed-amd.js" crossorigin="anonymous"></script>
+
+<script type="application/vnd.jupyter.widget-state+json">
+{
+  "version_major": 2,
+  "version_minor": 0,
+  "state": {
+    "5d4435fd5d674b409af941de4dc1bfd4": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "392d9e3a3b1748af888ae95baa2e03a8": {
+      "model_name": "ForceLoadModel",
+      "model_module": "jupyter-vue",
+      "model_module_version": "3.1.1",
+      "state": {
+        "_dom_classes": [],
+        "layout": "IPY_MODEL_5d4435fd5d674b409af941de4dc1bfd4"
+      }
+    },
+    "01a1cfe60b60478b96bcc6da8328341c": {
+      "model_name": "ThemeModel",
+      "model_module": "jupyter-vuetify",
+      "model_module_version": "3.1.1",
+      "state": {}
+    },
+    "249b82725d214dd883b65ae3a9ba2311": {
+      "model_name": "ThemeColorsModel",
+      "model_module": "jupyter-vuetify",
+      "model_module_version": "3.1.1",
+      "state": {
+        "_theme_name": "light",
+        "background": "#FFFFFF",
+        "custom_theme_colors": {},
+        "error": "#B00020",
+        "info": "#2196F3",
+        "on_surface_variant": "#EEEEEE",
+        "primary": "#6200EE",
+        "primary_darken_1": "#3700B3",
+        "secondary": "#03DAC6",
+        "secondary_darken_1": "#018786",
+        "success": "#4CAF50",
+        "surface": "#FFFFFF",
+        "surface_bright": "#FFFFFF",
+        "surface_variant": "#424242",
+        "warning": "#FB8C00"
+      }
+    },
+    "b85539a24ca94467a7b8fecea2511f55": {
+      "model_name": "ThemeColorsModel",
+      "model_module": "jupyter-vuetify",
+      "model_module_version": "3.1.1",
+      "state": {
+        "_theme_name": "dark",
+        "background": "#121212",
+        "custom_theme_colors": {},
+        "error": "#CF6679",
+        "info": "#2196F3",
+        "on_surface_variant": "#424242",
+        "primary": "#BB86FC",
+        "primary_darken_1": "#3700B3",
+        "secondary": "#03DAC5",
+        "secondary_darken_1": "#03DAC5",
+        "success": "#4CAF50",
+        "surface": "#212121",
+        "surface_bright": "#ccbfd6",
+        "surface_variant": "#a3a3a3",
+        "warning": "#FB8C00"
+      }
+    },
+    "0341048b38eb49649f937fd08f97144f": {
+      "model_name": "LeafletTileLayerModel",
+      "model_module": "jupyter-leaflet",
+      "model_module_version": "^0.20",
+      "state": {
+        "attribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors",
+        "base": true,
+        "max_native_zoom": 19,
+        "max_zoom": 24,
+        "name": "OpenStreetMap",
+        "options": [
+          "attribution",
+          "bounds",
+          "detect_retina",
+          "max_native_zoom",
+          "max_zoom",
+          "min_native_zoom",
+          "min_zoom",
+          "no_wrap",
+          "pm_ignore",
+          "referrer_policy",
+          "tile_size",
+          "tms",
+          "zoom_offset"
+        ],
+        "subitems": []
+      }
+    },
+    "b17897dba6c7471085d8b38f9c2201bb": {
+      "model_name": "LeafletMapStyleModel",
+      "model_module": "jupyter-leaflet",
+      "model_module_version": "^0.20",
+      "state": {}
+    },
+    "405ef526111a454dafee03e0bd413f64": {
+      "model_name": "LeafletMapStyleModel",
+      "model_module": "jupyter-leaflet",
+      "model_module_version": "^0.20",
+      "state": {
+        "cursor": "move"
+      }
+    },
+    "697de9615a2140a5934f2e266ae4ef88": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "880px",
+        "width": "100%"
+      }
+    },
+    "00129746c1b74cc58d25e5b98575aa6b": {
+      "model_name": "LeafletMapStyleModel",
+      "model_module": "jupyter-leaflet",
+      "model_module_version": "^0.20",
+      "state": {}
+    },
+    "3fe8eeb21e0b4c3f8630b3f2cebb8172": {
+      "model_name": "LeafletMapModel",
+      "model_module": "jupyter-leaflet",
+      "model_module_version": "^0.20",
+      "state": {
+        "_dom_classes": [],
+        "center": [
+          53.65,
+          47.1167
+        ],
+        "controls": [
+          "IPY_MODEL_9ef3d0d8515744b3b1b0653ee29b0678",
+          "IPY_MODEL_93b0ccfd828d4d5bbfd7a9469093f3bb",
+          "IPY_MODEL_1d96b8fc8a994ea19318904af4e3eee4",
+          "IPY_MODEL_aac0a34b1ab549bd9e6acd95dff6d36e",
+          "IPY_MODEL_cdc47d7e3a1b4847bbd5c717df8ef2cd",
+          "IPY_MODEL_693b2cf9c05148a0b6a03dc100607e85",
+          "IPY_MODEL_70e3ecd266134af1a8293b2b884d4de0"
+        ],
+        "crs": {
+          "name": "EPSG3857",
+          "custom": false
+        },
+        "default_style": "IPY_MODEL_b17897dba6c7471085d8b38f9c2201bb",
+        "dragging_style": "IPY_MODEL_405ef526111a454dafee03e0bd413f64",
+        "layers": [
+          "IPY_MODEL_0341048b38eb49649f937fd08f97144f"
+        ],
+        "layout": "IPY_MODEL_697de9615a2140a5934f2e266ae4ef88",
+        "max_zoom": 24.0,
+        "options": [
+          "bounce_at_zoom_limits",
+          "box_zoom",
+          "center",
+          "close_popup_on_click",
+          "double_click_zoom",
+          "dragging",
+          "fullscreen",
+          "inertia",
+          "inertia_deceleration",
+          "inertia_max_speed",
+          "interpolation",
+          "keyboard",
+          "keyboard_pan_offset",
+          "keyboard_zoom_offset",
+          "max_zoom",
+          "min_zoom",
+          "prefer_canvas",
+          "scroll_wheel_zoom",
+          "tap",
+          "tap_tolerance",
+          "touch_zoom",
+          "world_copy_jump",
+          "zoom",
+          "zoom_animation_threshold",
+          "zoom_delta",
+          "zoom_snap"
+        ],
+        "panes": {},
+        "scroll_wheel_zoom": true,
+        "style": "IPY_MODEL_00129746c1b74cc58d25e5b98575aa6b",
+        "zoom": 12.0
+      }
+    },
+    "9ef3d0d8515744b3b1b0653ee29b0678": {
+      "model_name": "LeafletZoomControlModel",
+      "model_module": "jupyter-leaflet",
+      "model_module_version": "^0.20",
+      "state": {
+        "options": [
+          "position",
+          "zoom_in_text",
+          "zoom_in_title",
+          "zoom_out_text",
+          "zoom_out_title"
+        ]
+      }
+    },
+    "93b0ccfd828d4d5bbfd7a9469093f3bb": {
+      "model_name": "LeafletAttributionControlModel",
+      "model_module": "jupyter-leaflet",
+      "model_module_version": "^0.20",
+      "state": {
+        "options": [
+          "position",
+          "prefix"
+        ],
+        "position": "bottomright"
+      }
+    },
+    "bfc167bde1474f459fcfd4ce9fdb3b95": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "b63d2f61e099470a93e8d2edae221958": {
+      "model_name": "VBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_64b209e38eb647fa99eb8d59248bf5d0",
+          "IPY_MODEL_f703cde7ea1a405db855098aab23e46b"
+        ],
+        "layout": "IPY_MODEL_bfc167bde1474f459fcfd4ce9fdb3b95"
+      }
+    },
+    "1d96b8fc8a994ea19318904af4e3eee4": {
+      "model_name": "LeafletFullScreenControlModel",
+      "model_module": "jupyter-leaflet",
+      "model_module_version": "^0.20",
+      "state": {
+        "options": [
+          "position"
+        ]
+      }
+    },
+    "9bf5e662ccfe40ee8244e3ee8c763bd6": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "width": "500px"
+      }
+    },
+    "416b4ef34ff646b498f21b35435174d1": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "28px",
+        "padding": "0px 0px 0px 4px",
+        "width": "28px"
+      }
+    },
+    "bff254a7205a46e6ade4a4c9b398b242": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "89264da1796f4b1bb3793b514579dc37": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "icon": "server",
+        "layout": "IPY_MODEL_416b4ef34ff646b498f21b35435174d1",
+        "style": "IPY_MODEL_bff254a7205a46e6ade4a4c9b398b242",
+        "tooltip": "Layer Manager",
+        "value": true
+      }
+    },
+    "dfc495b0f0484b1d980a1e7b8dc9d3f6": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "28px",
+        "padding": "0px 0px 0px 4px",
+        "width": "28px"
+      }
+    },
+    "a1647186c89e43768b53e7136307b739": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "3e25ba11b7014ac28bddc5ac3bc6e87a": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "times",
+        "layout": "IPY_MODEL_dfc495b0f0484b1d980a1e7b8dc9d3f6",
+        "style": "IPY_MODEL_a1647186c89e43768b53e7136307b739",
+        "tooltip": "Close the tool"
+      }
+    },
+    "c26f75778fee45879d2827fdb9174a77": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "341ceff10dc044bc99a2bef725ffd237": {
+      "model_name": "HBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_3e25ba11b7014ac28bddc5ac3bc6e87a",
+          "IPY_MODEL_89264da1796f4b1bb3793b514579dc37"
+        ],
+        "layout": "IPY_MODEL_c26f75778fee45879d2827fdb9174a77"
+      }
+    },
+    "67eefbd802ab4050873dc52ab39e2a01": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "1fff433da0764c1eb946dcfbfa277412": {
+      "model_name": "VBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_61b7d1e5427c4c2a9ee6d517346bb57a",
+          "IPY_MODEL_d71d97ae023c4ab0a0c3ec27bb051334"
+        ],
+        "layout": "IPY_MODEL_67eefbd802ab4050873dc52ab39e2a01"
+      }
+    },
+    "2ea6e42a96494e8787a915ccdf251cfc": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "2851f638c9274135a650da03183e516d": {
+      "model_name": "VBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_341ceff10dc044bc99a2bef725ffd237",
+          "IPY_MODEL_1fff433da0764c1eb946dcfbfa277412"
+        ],
+        "layout": "IPY_MODEL_2ea6e42a96494e8787a915ccdf251cfc"
+      }
+    },
+    "709fdcc8e6f14a2883148138f1ffe3a2": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "18px",
+        "padding": "0px 8px 25px 8px",
+        "width": "30ex"
+      }
+    },
+    "ca68620b2cd1420a9965bfa7892e5f71": {
+      "model_name": "CheckboxStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "61b7d1e5427c4c2a9ee6d517346bb57a": {
+      "model_name": "CheckboxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "description": "All layers on/off",
+        "indent": false,
+        "layout": "IPY_MODEL_709fdcc8e6f14a2883148138f1ffe3a2",
+        "style": "IPY_MODEL_ca68620b2cd1420a9965bfa7892e5f71"
+      }
+    },
+    "7011e9bf20954ffe95bad08e0e8f028c": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "18px",
+        "width": "25ex"
+      }
+    },
+    "1050436d21ca4c4190f852ee634968ae": {
+      "model_name": "CheckboxStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "adee68d709a440ada57dd5d3d68be971": {
+      "model_name": "CheckboxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "description": "OpenStreetMap",
+        "indent": false,
+        "layout": "IPY_MODEL_7011e9bf20954ffe95bad08e0e8f028c",
+        "style": "IPY_MODEL_1050436d21ca4c4190f852ee634968ae",
+        "value": true
+      }
+    },
+    "75feb5509cbe4ad7b5329a437d50898a": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "width": "80px"
+      }
+    },
+    "6a9860ce55a04658aaeef89fd02eed2a": {
+      "model_name": "SliderStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "c85e7ac88027448892af16432f542317": {
+      "model_name": "FloatSliderModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "layout": "IPY_MODEL_75feb5509cbe4ad7b5329a437d50898a",
+        "max": 1.0,
+        "readout": false,
+        "step": 0.01,
+        "style": "IPY_MODEL_6a9860ce55a04658aaeef89fd02eed2a",
+        "value": 1.0
+      }
+    },
+    "72c88b8d8c924da1ab88966402eb5bc7": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "25px",
+        "padding": "0px 0px 0px 0px",
+        "width": "25px"
+      }
+    },
+    "0e7a1031016a4338bbe1323b67c9f894": {
+      "model_name": "ButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "f738648f7e7a42bfa3672f0d1a788981": {
+      "model_name": "ButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "icon": "gear",
+        "layout": "IPY_MODEL_72c88b8d8c924da1ab88966402eb5bc7",
+        "style": "IPY_MODEL_0e7a1031016a4338bbe1323b67c9f894",
+        "tooltip": "OpenStreetMap"
+      }
+    },
+    "21999c24571541e882ed8112c417f064": {
+      "model_name": "LinkModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "source": [
+          "IPY_MODEL_adee68d709a440ada57dd5d3d68be971",
+          "value"
+        ],
+        "target": [
+          "IPY_MODEL_0341048b38eb49649f937fd08f97144f",
+          "visible"
+        ]
+      }
+    },
+    "b8ccb593464d4289ab354ffdddbe9184": {
+      "model_name": "DirectionalLinkModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "source": [
+          "IPY_MODEL_c85e7ac88027448892af16432f542317",
+          "value"
+        ],
+        "target": [
+          "IPY_MODEL_0341048b38eb49649f937fd08f97144f",
+          "opacity"
+        ]
+      }
+    },
+    "3a52309fa1cd4a2e98f8f510ed819a23": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "padding": "0px 8px 0px 8px"
+      }
+    },
+    "d71d97ae023c4ab0a0c3ec27bb051334": {
+      "model_name": "HBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_adee68d709a440ada57dd5d3d68be971",
+          "IPY_MODEL_f738648f7e7a42bfa3672f0d1a788981",
+          "IPY_MODEL_c85e7ac88027448892af16432f542317"
+        ],
+        "layout": "IPY_MODEL_3a52309fa1cd4a2e98f8f510ed819a23"
+      }
+    },
+    "aac0a34b1ab549bd9e6acd95dff6d36e": {
+      "model_name": "LeafletDrawControlModel",
+      "model_module": "jupyter-leaflet",
+      "model_module_version": "^0.20",
+      "state": {
+        "circle": {
+          "shapeOptions": {
+            "color": "#3388ff"
+          },
+          "repeatMode": false
+        },
+        "circlemarker": {},
+        "data": [],
+        "marker": {
+          "shapeOptions": {
+            "color": "#3388ff"
+          },
+          "repeatMode": false
+        },
+        "options": [
+          "position"
+        ],
+        "polygon": {
+          "repeatMode": false
+        },
+        "polyline": {
+          "repeatMode": false
+        },
+        "rectangle": {
+          "shapeOptions": {
+            "color": "#3388ff"
+          },
+          "repeatMode": false
+        }
+      }
+    },
+    "72504e08215542f3972c1f756be3b651": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "28px",
+        "padding": "0px 0px 0px 4px",
+        "width": "28px"
+      }
+    },
+    "e6aa7b579ce14698b930542532b999b8": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "57fab2b742d244c49fe3d92ffc209372": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "icon": "server",
+        "layout": "IPY_MODEL_72504e08215542f3972c1f756be3b651",
+        "style": "IPY_MODEL_e6aa7b579ce14698b930542532b999b8",
+        "tooltip": "Layer Manager",
+        "value": true
+      }
+    },
+    "73e84f725c29454da1e0860fc130d0c2": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "28px",
+        "padding": "0px 0px 0px 4px",
+        "width": "28px"
+      }
+    },
+    "4eacc06712054abcb147475cf3f9353f": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "0b6dcecdb2b9452a8ae601da1f7d636c": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "times",
+        "layout": "IPY_MODEL_73e84f725c29454da1e0860fc130d0c2",
+        "style": "IPY_MODEL_4eacc06712054abcb147475cf3f9353f",
+        "tooltip": "Close the tool"
+      }
+    },
+    "43d57fb1cc77469aa50f457ecbc4747f": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "942ffbb8820f4dbebdd9798b894f6ec0": {
+      "model_name": "HBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_0b6dcecdb2b9452a8ae601da1f7d636c",
+          "IPY_MODEL_57fab2b742d244c49fe3d92ffc209372"
+        ],
+        "layout": "IPY_MODEL_43d57fb1cc77469aa50f457ecbc4747f"
+      }
+    },
+    "a724bc54713d4ffa977e51a050322fd3": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "9b8dd7007aa74df59a053cdb99daccca": {
+      "model_name": "VBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_ca27c61abf664daa821bc96850e5ede1",
+          "IPY_MODEL_6d44bf56f71a435aa8af194856e68553"
+        ],
+        "layout": "IPY_MODEL_a724bc54713d4ffa977e51a050322fd3"
+      }
+    },
+    "0161bbd670ee49adb19864de49f841fe": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "380dac74169b4f7c887a72d6e3c231a1": {
+      "model_name": "VBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_942ffbb8820f4dbebdd9798b894f6ec0",
+          "IPY_MODEL_9b8dd7007aa74df59a053cdb99daccca"
+        ],
+        "layout": "IPY_MODEL_0161bbd670ee49adb19864de49f841fe"
+      }
+    },
+    "2e7fd4157e7849b29774ede322014b17": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "18px",
+        "padding": "0px 8px 25px 8px",
+        "width": "30ex"
+      }
+    },
+    "6948f1a8dacb4c6b85d2c0ff90e423d5": {
+      "model_name": "CheckboxStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "ca27c61abf664daa821bc96850e5ede1": {
+      "model_name": "CheckboxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "description": "All layers on/off",
+        "indent": false,
+        "layout": "IPY_MODEL_2e7fd4157e7849b29774ede322014b17",
+        "style": "IPY_MODEL_6948f1a8dacb4c6b85d2c0ff90e423d5"
+      }
+    },
+    "71b74ad4976b4252998b5ae79c7c9c6d": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "18px",
+        "width": "25ex"
+      }
+    },
+    "2631aa31f97941f79c2afbae45417a67": {
+      "model_name": "CheckboxStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "80eb317fb5774a4e822732cc5380dee3": {
+      "model_name": "CheckboxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "description": "OpenStreetMap",
+        "indent": false,
+        "layout": "IPY_MODEL_71b74ad4976b4252998b5ae79c7c9c6d",
+        "style": "IPY_MODEL_2631aa31f97941f79c2afbae45417a67",
+        "value": true
+      }
+    },
+    "a860781b1c304dfbb1110364b88856aa": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "width": "80px"
+      }
+    },
+    "7e0f3fdb0fba44c7a5ebd9c33c6f0b09": {
+      "model_name": "SliderStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "d507ab7116454e829d59cdcb6e398b58": {
+      "model_name": "FloatSliderModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "layout": "IPY_MODEL_a860781b1c304dfbb1110364b88856aa",
+        "max": 1.0,
+        "readout": false,
+        "step": 0.01,
+        "style": "IPY_MODEL_7e0f3fdb0fba44c7a5ebd9c33c6f0b09",
+        "value": 1.0
+      }
+    },
+    "8eb624d21f4d47b9b6d33af3293dc37e": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "25px",
+        "padding": "0px 0px 0px 0px",
+        "width": "25px"
+      }
+    },
+    "adce3dbd0a774939933d2fb334bce16e": {
+      "model_name": "ButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "4e351038e277487d8eda08d9dcd69d8f": {
+      "model_name": "ButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "icon": "gear",
+        "layout": "IPY_MODEL_8eb624d21f4d47b9b6d33af3293dc37e",
+        "style": "IPY_MODEL_adce3dbd0a774939933d2fb334bce16e",
+        "tooltip": "OpenStreetMap"
+      }
+    },
+    "b9cda3aa650a47f4a5111b00eb63cc85": {
+      "model_name": "LinkModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "source": [
+          "IPY_MODEL_80eb317fb5774a4e822732cc5380dee3",
+          "value"
+        ],
+        "target": [
+          "IPY_MODEL_0341048b38eb49649f937fd08f97144f",
+          "visible"
+        ]
+      }
+    },
+    "6f8cce3ceffa4e40b8dbfda45c4610e9": {
+      "model_name": "DirectionalLinkModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "source": [
+          "IPY_MODEL_d507ab7116454e829d59cdcb6e398b58",
+          "value"
+        ],
+        "target": [
+          "IPY_MODEL_0341048b38eb49649f937fd08f97144f",
+          "opacity"
+        ]
+      }
+    },
+    "28e94939f459443bb748b451d77d6592": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "padding": "0px 8px 0px 8px"
+      }
+    },
+    "6d44bf56f71a435aa8af194856e68553": {
+      "model_name": "HBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_80eb317fb5774a4e822732cc5380dee3",
+          "IPY_MODEL_4e351038e277487d8eda08d9dcd69d8f",
+          "IPY_MODEL_d507ab7116454e829d59cdcb6e398b58"
+        ],
+        "layout": "IPY_MODEL_28e94939f459443bb748b451d77d6592"
+      }
+    },
+    "cdc47d7e3a1b4847bbd5c717df8ef2cd": {
+      "model_name": "LeafletScaleControlModel",
+      "model_module": "jupyter-leaflet",
+      "model_module_version": "^0.20",
+      "state": {
+        "options": [
+          "imperial",
+          "max_width",
+          "metric",
+          "position",
+          "update_when_idle"
+        ],
+        "position": "bottomleft"
+      }
+    },
+    "4757327da4454b6da5ded547f429920d": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "28px",
+        "padding": "0px 0px 0px 4px",
+        "width": "28px"
+      }
+    },
+    "1cd7ecc48fe54533bd6adcccf2c10f66": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "1f1ee8bcb08a4db59198d01eb0d494d4": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "icon": "server",
+        "layout": "IPY_MODEL_4757327da4454b6da5ded547f429920d",
+        "style": "IPY_MODEL_1cd7ecc48fe54533bd6adcccf2c10f66",
+        "tooltip": "Layer Manager",
+        "value": true
+      }
+    },
+    "c895f2ba9e604f67b1443a4f0b5d0937": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "28px",
+        "padding": "0px 0px 0px 4px",
+        "width": "28px"
+      }
+    },
+    "29d36f8ce4624e09861da7c4cbb9f709": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "e1551977077846e1af4b135e7d3a3d1e": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "times",
+        "layout": "IPY_MODEL_c895f2ba9e604f67b1443a4f0b5d0937",
+        "style": "IPY_MODEL_29d36f8ce4624e09861da7c4cbb9f709",
+        "tooltip": "Close the tool"
+      }
+    },
+    "408a67ba824c456a819ae8d329e611d5": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "0e9f602bfa6546278bfe78e1e2e2ba94": {
+      "model_name": "HBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_e1551977077846e1af4b135e7d3a3d1e",
+          "IPY_MODEL_1f1ee8bcb08a4db59198d01eb0d494d4"
+        ],
+        "layout": "IPY_MODEL_408a67ba824c456a819ae8d329e611d5"
+      }
+    },
+    "b656627fc3334c5f8d0b272ff1828b2e": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "71ee4d190ae84d21af2a09281e17d9ac": {
+      "model_name": "VBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_762fa65262194cb18b6166dbcc9f8ad5",
+          "IPY_MODEL_397f0ff43997470cbc5c8318f705cce8"
+        ],
+        "layout": "IPY_MODEL_b656627fc3334c5f8d0b272ff1828b2e"
+      }
+    },
+    "4f8129da0c5b4acc8d5a3aaf5f25e19b": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "62c9784a389142e7846b0693ccac278d": {
+      "model_name": "VBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_0e9f602bfa6546278bfe78e1e2e2ba94",
+          "IPY_MODEL_71ee4d190ae84d21af2a09281e17d9ac"
+        ],
+        "layout": "IPY_MODEL_4f8129da0c5b4acc8d5a3aaf5f25e19b"
+      }
+    },
+    "27025bbd80f2440599258476a9714e6a": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "18px",
+        "padding": "0px 8px 25px 8px",
+        "width": "30ex"
+      }
+    },
+    "1ce1e7166429482489236132064ab426": {
+      "model_name": "CheckboxStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "762fa65262194cb18b6166dbcc9f8ad5": {
+      "model_name": "CheckboxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "description": "All layers on/off",
+        "indent": false,
+        "layout": "IPY_MODEL_27025bbd80f2440599258476a9714e6a",
+        "style": "IPY_MODEL_1ce1e7166429482489236132064ab426"
+      }
+    },
+    "359a1112bb6344f397f6e404c445f2db": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "18px",
+        "width": "25ex"
+      }
+    },
+    "1f989f1c9167458d9af8c98a4156af20": {
+      "model_name": "CheckboxStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "d95dcf030cb14a76a85be7a5b349a26c": {
+      "model_name": "CheckboxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "description": "OpenStreetMap",
+        "indent": false,
+        "layout": "IPY_MODEL_359a1112bb6344f397f6e404c445f2db",
+        "style": "IPY_MODEL_1f989f1c9167458d9af8c98a4156af20",
+        "value": true
+      }
+    },
+    "cc9b59129f424be291c20bc6fbfa7705": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "width": "80px"
+      }
+    },
+    "dfd0f925f7ce47538d0057f78d2f132d": {
+      "model_name": "SliderStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "462f90b5fad047f59038bd952b59da9f": {
+      "model_name": "FloatSliderModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "layout": "IPY_MODEL_cc9b59129f424be291c20bc6fbfa7705",
+        "max": 1.0,
+        "readout": false,
+        "step": 0.01,
+        "style": "IPY_MODEL_dfd0f925f7ce47538d0057f78d2f132d",
+        "value": 1.0
+      }
+    },
+    "7ac6b11590be421d89368993f5a8ed47": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "25px",
+        "padding": "0px 0px 0px 0px",
+        "width": "25px"
+      }
+    },
+    "890127b0c83b43289f570f468834ae8f": {
+      "model_name": "ButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "6b91573e386b46479cc7e94ccc9334bc": {
+      "model_name": "ButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "icon": "gear",
+        "layout": "IPY_MODEL_7ac6b11590be421d89368993f5a8ed47",
+        "style": "IPY_MODEL_890127b0c83b43289f570f468834ae8f",
+        "tooltip": "OpenStreetMap"
+      }
+    },
+    "1d3b3517123344a399cfa8e5e230e879": {
+      "model_name": "LinkModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "source": [
+          "IPY_MODEL_d95dcf030cb14a76a85be7a5b349a26c",
+          "value"
+        ],
+        "target": [
+          "IPY_MODEL_0341048b38eb49649f937fd08f97144f",
+          "visible"
+        ]
+      }
+    },
+    "759dfd9ef65c4bdeb8a2a0f87f6fc911": {
+      "model_name": "DirectionalLinkModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "source": [
+          "IPY_MODEL_462f90b5fad047f59038bd952b59da9f",
+          "value"
+        ],
+        "target": [
+          "IPY_MODEL_0341048b38eb49649f937fd08f97144f",
+          "opacity"
+        ]
+      }
+    },
+    "10038199aadb468c8f29005cbcd6ec93": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "padding": "0px 8px 0px 8px"
+      }
+    },
+    "397f0ff43997470cbc5c8318f705cce8": {
+      "model_name": "HBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_d95dcf030cb14a76a85be7a5b349a26c",
+          "IPY_MODEL_6b91573e386b46479cc7e94ccc9334bc",
+          "IPY_MODEL_462f90b5fad047f59038bd952b59da9f"
+        ],
+        "layout": "IPY_MODEL_10038199aadb468c8f29005cbcd6ec93"
+      }
+    },
+    "dea5ff70d9db43658c2c730ebb3db10f": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "ab65f77744b4427a837018cd660bca0c": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "8c78693a2f364ff6b896bac61118d2af": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "map",
+        "layout": "IPY_MODEL_dea5ff70d9db43658c2c730ebb3db10f",
+        "style": "IPY_MODEL_ab65f77744b4427a837018cd660bca0c",
+        "tooltip": "Change basemap"
+      }
+    },
+    "15c01d1af0a04a4ba876f8221f4e83a5": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "a2feb4134c5c44189223528e047016aa": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "baf447b5435648b9b186f2002ba115ab": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "globe",
+        "layout": "IPY_MODEL_15c01d1af0a04a4ba876f8221f4e83a5",
+        "style": "IPY_MODEL_a2feb4134c5c44189223528e047016aa",
+        "tooltip": "Split-panel map"
+      }
+    },
+    "22e3822107024c928bfd9f93b42cc058": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "81742d478bb64ca2ad35af0b0eec38aa": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "b673fc26cf7241498dbd4c6c5162f83b": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "adjust",
+        "layout": "IPY_MODEL_22e3822107024c928bfd9f93b42cc058",
+        "style": "IPY_MODEL_81742d478bb64ca2ad35af0b0eec38aa",
+        "tooltip": "Planet imagery"
+      }
+    },
+    "291ac4d4fdca43b58fea7f1bcf726c51": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "fb4d346c9a954769b651bd76b736f6ca": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "2008e088f1a54fea9aff544af9e4d3ce": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "folder-open",
+        "layout": "IPY_MODEL_291ac4d4fdca43b58fea7f1bcf726c51",
+        "style": "IPY_MODEL_fb4d346c9a954769b651bd76b736f6ca",
+        "tooltip": "Open local vector/raster data"
+      }
+    },
+    "a63b996fd87848c4918e093ad6ff0243": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "63168b87c6544b69983a76184ada9d14": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "ccab2d9a3d8e4b77ae2e7b44b301aa57": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "gears",
+        "layout": "IPY_MODEL_a63b996fd87848c4918e093ad6ff0243",
+        "style": "IPY_MODEL_63168b87c6544b69983a76184ada9d14",
+        "tooltip": "WhiteboxTools for local geoprocessing"
+      }
+    },
+    "834cf7c285174ea7a1b9c7a3fde4746a": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "693606231ed94752ae5607823e2837a5": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "e2b1ec3863de4fe5bb07685ffb34498a": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "fast-forward",
+        "layout": "IPY_MODEL_834cf7c285174ea7a1b9c7a3fde4746a",
+        "style": "IPY_MODEL_693606231ed94752ae5607823e2837a5",
+        "tooltip": "Activate the time slider"
+      }
+    },
+    "4950633c7a9548ea9057d64986d3d02b": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "2dc5edea9a414532a3ead169e3e8e09e": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "269aff16aa3f4595b803faeaf09b5141": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "eraser",
+        "layout": "IPY_MODEL_4950633c7a9548ea9057d64986d3d02b",
+        "style": "IPY_MODEL_2dc5edea9a414532a3ead169e3e8e09e",
+        "tooltip": "Remove all drawn features"
+      }
+    },
+    "e8847f6bdbe44211ba3a4083975cad87": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "f424e8e365a2492eb928f07eefac9f78": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "5729ba1a201643f2913394cb98d0a02b": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "camera",
+        "layout": "IPY_MODEL_e8847f6bdbe44211ba3a4083975cad87",
+        "style": "IPY_MODEL_f424e8e365a2492eb928f07eefac9f78",
+        "tooltip": "Save map as HTML or image"
+      }
+    },
+    "5f294f1c3d2e431591343b4e894979fb": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "df9a247d5df4496391536b1289da41e8": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "2c581136d6be40919d2608625840bf31": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "filter",
+        "layout": "IPY_MODEL_5f294f1c3d2e431591343b4e894979fb",
+        "style": "IPY_MODEL_df9a247d5df4496391536b1289da41e8",
+        "tooltip": "Get US Census data"
+      }
+    },
+    "4f0bc98aa1294ea59adcdb24b970d5e2": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "5d8387ff46fd4ce2aaba19b8d059679e": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "3057d2d1a5414d29bb720b4b08185b49": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "info",
+        "layout": "IPY_MODEL_4f0bc98aa1294ea59adcdb24b970d5e2",
+        "style": "IPY_MODEL_5d8387ff46fd4ce2aaba19b8d059679e",
+        "tooltip": "Get COG/STAC pixel value"
+      }
+    },
+    "abb1555ffa4b4aeab755abf332d01bb0": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "930471c7a4ff4c6b860a93b13e6222bd": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "7cc90cb858094a06af3efd243b926d77": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "search",
+        "layout": "IPY_MODEL_abb1555ffa4b4aeab755abf332d01bb0",
+        "style": "IPY_MODEL_930471c7a4ff4c6b860a93b13e6222bd",
+        "tooltip": "Search XYZ tile services"
+      }
+    },
+    "f1813ae66bde4201bcbc9916d797cd56": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "284529db0ee14e1791e33237bc60a692": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "5868dc379ab746409216624b6576d422": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "download",
+        "layout": "IPY_MODEL_f1813ae66bde4201bcbc9916d797cd56",
+        "style": "IPY_MODEL_284529db0ee14e1791e33237bc60a692",
+        "tooltip": "Download OSM data"
+      }
+    },
+    "3bec8b70755b4426b3484a02a3c74d67": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "badc4891f7c9483c960ca6f6a73a5255": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "19dd7c20a5e64454886fa8b4937babc9": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "picture-o",
+        "layout": "IPY_MODEL_3bec8b70755b4426b3484a02a3c74d67",
+        "style": "IPY_MODEL_badc4891f7c9483c960ca6f6a73a5255",
+        "tooltip": "Open COG/STAC dataset"
+      }
+    },
+    "68187d6b01e04cdda34d7e09b62c062f": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "3ad85dbc041648de92fbbe5f298005eb": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "400819f10eaf41fabbfddf3d9406f22a": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "search-plus",
+        "layout": "IPY_MODEL_68187d6b01e04cdda34d7e09b62c062f",
+        "style": "IPY_MODEL_3ad85dbc041648de92fbbe5f298005eb",
+        "tooltip": "Search features in GeoJSON layer"
+      }
+    },
+    "69b265d982b24042b62998dd3a2339d3": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "89f7f6882bba4b748555417ad2e7358b": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "452955a8f0294266811fdd219bde6787": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "table",
+        "layout": "IPY_MODEL_69b265d982b24042b62998dd3a2339d3",
+        "style": "IPY_MODEL_89f7f6882bba4b748555417ad2e7358b",
+        "tooltip": "Open attribute table"
+      }
+    },
+    "545c7ac5c33d401185fd0c792b52343c": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "0b3a978d04554429af7b3bdf9e866a49": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "3d7a593686314963bc7668eb585fb79c": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "pencil-square-o",
+        "layout": "IPY_MODEL_545c7ac5c33d401185fd0c792b52343c",
+        "style": "IPY_MODEL_0b3a978d04554429af7b3bdf9e866a49",
+        "tooltip": "Create vector data"
+      }
+    },
+    "3b726bb68cf343c89dd53bb8de73ac16": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "9f4659d73e0d4f7b9524344641fdb5ba": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "e5748f6029ee437196fdc87ae552eeb6": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "stack-exchange",
+        "layout": "IPY_MODEL_3b726bb68cf343c89dd53bb8de73ac16",
+        "style": "IPY_MODEL_9f4659d73e0d4f7b9524344641fdb5ba",
+        "tooltip": "Discover STAC Catalog"
+      }
+    },
+    "d9c01b69ce4f436c8266d8bb6d750897": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "auto",
+        "padding": "0px 0px 0px 4px",
+        "width": "auto"
+      }
+    },
+    "3cddb2622a78417fafceebf04c7ef668": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "c8473bc7427f42a7aed84f5f45f85caf": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "plane",
+        "layout": "IPY_MODEL_d9c01b69ce4f436c8266d8bb6d750897",
+        "style": "IPY_MODEL_3cddb2622a78417fafceebf04c7ef668",
+        "tooltip": "Search OpenAerialMap"
+      }
+    },
+    "c5176163ee3a4ef9afa1bc7f7b8c543a": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "grid_gap": "1px 1px",
+        "grid_template_columns": "32px 32px 32px ",
+        "grid_template_rows": "32px 32px 32px 32px 32px 32px ",
+        "padding": "5px",
+        "width": "109px"
+      }
+    },
+    "4a0e91eb0abc410bb7abd835d78fa6ce": {
+      "model_name": "GridBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_8c78693a2f364ff6b896bac61118d2af",
+          "IPY_MODEL_baf447b5435648b9b186f2002ba115ab",
+          "IPY_MODEL_b673fc26cf7241498dbd4c6c5162f83b",
+          "IPY_MODEL_2008e088f1a54fea9aff544af9e4d3ce",
+          "IPY_MODEL_ccab2d9a3d8e4b77ae2e7b44b301aa57",
+          "IPY_MODEL_e2b1ec3863de4fe5bb07685ffb34498a",
+          "IPY_MODEL_269aff16aa3f4595b803faeaf09b5141",
+          "IPY_MODEL_5729ba1a201643f2913394cb98d0a02b",
+          "IPY_MODEL_2c581136d6be40919d2608625840bf31",
+          "IPY_MODEL_3057d2d1a5414d29bb720b4b08185b49",
+          "IPY_MODEL_7cc90cb858094a06af3efd243b926d77",
+          "IPY_MODEL_5868dc379ab746409216624b6576d422",
+          "IPY_MODEL_19dd7c20a5e64454886fa8b4937babc9",
+          "IPY_MODEL_400819f10eaf41fabbfddf3d9406f22a",
+          "IPY_MODEL_452955a8f0294266811fdd219bde6787",
+          "IPY_MODEL_3d7a593686314963bc7668eb585fb79c",
+          "IPY_MODEL_e5748f6029ee437196fdc87ae552eeb6",
+          "IPY_MODEL_c8473bc7427f42a7aed84f5f45f85caf"
+        ],
+        "layout": "IPY_MODEL_c5176163ee3a4ef9afa1bc7f7b8c543a"
+      }
+    },
+    "45885c981a4041c1b65f4dbcaefd14be": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "28px",
+        "padding": "0px 0px 0px 4px",
+        "width": "28px"
+      }
+    },
+    "cd1ea34f2b0043188cd639b38b689a27": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "7f99eb26f4794f3096e5262671b5b619": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "icon": "wrench",
+        "layout": "IPY_MODEL_45885c981a4041c1b65f4dbcaefd14be",
+        "style": "IPY_MODEL_cd1ea34f2b0043188cd639b38b689a27",
+        "tooltip": "Toolbar"
+      }
+    },
+    "2d8768a13a24444e9750084d74a9d77f": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "28px",
+        "width": "72px"
+      }
+    },
+    "2a527cc6fd604d38bb38009291fdf16b": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "1e2fed45d4cc433784822400b0dc71b3": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "icon": "server",
+        "layout": "IPY_MODEL_2d8768a13a24444e9750084d74a9d77f",
+        "style": "IPY_MODEL_2a527cc6fd604d38bb38009291fdf16b",
+        "tooltip": "Layers"
+      }
+    },
+    "142b5e19a7244dcea51d4d2b7b9bf061": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "9bcc436652d64a1ea809ffe9c5300023": {
+      "model_name": "VBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_7f99eb26f4794f3096e5262671b5b619"
+        ],
+        "layout": "IPY_MODEL_142b5e19a7244dcea51d4d2b7b9bf061"
+      }
+    },
+    "cb1456ed3ce04ac6889edb8e86538aee": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "e597018f290644668074056d5c6a4717": {
+      "model_name": "HBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_1e2fed45d4cc433784822400b0dc71b3",
+          "IPY_MODEL_7f99eb26f4794f3096e5262671b5b619"
+        ],
+        "layout": "IPY_MODEL_cb1456ed3ce04ac6889edb8e86538aee"
+      }
+    },
+    "929861bec8d346fd8e50b0ec41f9f16c": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "34b5c5b2b3824d629bab87295d770c55": {
+      "model_name": "VBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_4a0e91eb0abc410bb7abd835d78fa6ce"
+        ],
+        "layout": "IPY_MODEL_929861bec8d346fd8e50b0ec41f9f16c"
+      }
+    },
+    "8120c477608040fabfbb9f06d4a9cdc4": {
+      "model_name": "EventModel",
+      "model_module": "ipyevents",
+      "model_module_version": "2.0.4",
+      "state": {
+        "_supported_key_events": [
+          "keydown",
+          "keyup"
+        ],
+        "_supported_mouse_events": [
+          "click",
+          "auxclick",
+          "dblclick",
+          "mouseenter",
+          "mouseleave",
+          "mousedown",
+          "mouseup",
+          "mousemove",
+          "wheel",
+          "contextmenu",
+          "dragstart",
+          "drag",
+          "dragend",
+          "dragenter",
+          "dragover",
+          "dragleave",
+          "drop"
+        ],
+        "_supported_touch_events": [
+          "touchstart",
+          "touchend",
+          "touchmove",
+          "touchcancel"
+        ],
+        "source": "IPY_MODEL_9bcc436652d64a1ea809ffe9c5300023",
+        "throttle_or_debounce": "debounce",
+        "wait": 250,
+        "watched_events": [
+          "mouseenter",
+          "mouseleave"
+        ],
+        "xy": []
+      }
+    },
+    "693b2cf9c05148a0b6a03dc100607e85": {
+      "model_name": "LeafletWidgetControlModel",
+      "model_module": "jupyter-leaflet",
+      "model_module_version": "^0.20",
+      "state": {
+        "options": [
+          "position",
+          "transparent_bg"
+        ],
+        "position": "topright",
+        "widget": "IPY_MODEL_9bcc436652d64a1ea809ffe9c5300023"
+      }
+    },
+    "47efc8c2a63247bd8bf1f8a7f53d65e6": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "28px",
+        "padding": "0px 0px 0px 4px",
+        "width": "28px"
+      }
+    },
+    "9070febf5fbc459a8da8620e28748b6d": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "6ef802633e274bb8bfaa0ccf0a0d2f8e": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "icon": "server",
+        "layout": "IPY_MODEL_47efc8c2a63247bd8bf1f8a7f53d65e6",
+        "style": "IPY_MODEL_9070febf5fbc459a8da8620e28748b6d",
+        "tooltip": "Layer Manager",
+        "value": true
+      }
+    },
+    "c70a3a3fc47f433da11090eb726dfcf5": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "28px",
+        "padding": "0px 0px 0px 4px",
+        "width": "28px"
+      }
+    },
+    "cd98f3cd792743739adfbf06d0bcf3e9": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "a1f471669d7d467f85c102bfc4b8ad5a": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "times",
+        "layout": "IPY_MODEL_c70a3a3fc47f433da11090eb726dfcf5",
+        "style": "IPY_MODEL_cd98f3cd792743739adfbf06d0bcf3e9",
+        "tooltip": "Close the tool"
+      }
+    },
+    "94dc34fdb2344bd6a07b7080655f5d03": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "43a47c1689d545d4bd84f48f289a8d67": {
+      "model_name": "HBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_a1f471669d7d467f85c102bfc4b8ad5a",
+          "IPY_MODEL_6ef802633e274bb8bfaa0ccf0a0d2f8e"
+        ],
+        "layout": "IPY_MODEL_94dc34fdb2344bd6a07b7080655f5d03"
+      }
+    },
+    "21c5ab66f72447dc889a1948bfdd8af9": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "3e827aa7cd23465b9d1f2ecf60a50f62": {
+      "model_name": "VBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_16ab624a62b94e7aa5337ac8609ff4ec",
+          "IPY_MODEL_751a18b5b6cd4b29852103375a672587"
+        ],
+        "layout": "IPY_MODEL_21c5ab66f72447dc889a1948bfdd8af9"
+      }
+    },
+    "1efc0990656a47e4a2b257262527d04f": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "7aeb48aeba9846e6a362c2f3f2d310ba": {
+      "model_name": "VBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_43a47c1689d545d4bd84f48f289a8d67",
+          "IPY_MODEL_3e827aa7cd23465b9d1f2ecf60a50f62"
+        ],
+        "layout": "IPY_MODEL_1efc0990656a47e4a2b257262527d04f"
+      }
+    },
+    "34024137ee6b4eb68180ed34edb0155e": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "18px",
+        "padding": "0px 8px 25px 8px",
+        "width": "30ex"
+      }
+    },
+    "015d09b3e9e04082aa87984c744a3cde": {
+      "model_name": "CheckboxStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "16ab624a62b94e7aa5337ac8609ff4ec": {
+      "model_name": "CheckboxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "description": "All layers on/off",
+        "indent": false,
+        "layout": "IPY_MODEL_34024137ee6b4eb68180ed34edb0155e",
+        "style": "IPY_MODEL_015d09b3e9e04082aa87984c744a3cde"
+      }
+    },
+    "e20456ba72cd48cc82484047b8da75d3": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "18px",
+        "width": "25ex"
+      }
+    },
+    "7b1817fdd8fe4ed5a5aba75a277cd13e": {
+      "model_name": "CheckboxStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "9b1477f3b60c484ab117f159c3e7f1cf": {
+      "model_name": "CheckboxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "description": "OpenStreetMap",
+        "indent": false,
+        "layout": "IPY_MODEL_e20456ba72cd48cc82484047b8da75d3",
+        "style": "IPY_MODEL_7b1817fdd8fe4ed5a5aba75a277cd13e",
+        "value": true
+      }
+    },
+    "d3aafd6bd4f2478dbba189992e3be2fa": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "width": "80px"
+      }
+    },
+    "a45e0379914049ad8692a8da3ebce465": {
+      "model_name": "SliderStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "ee95bddc98124b07a044fee53f77a736": {
+      "model_name": "FloatSliderModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "layout": "IPY_MODEL_d3aafd6bd4f2478dbba189992e3be2fa",
+        "max": 1.0,
+        "readout": false,
+        "step": 0.01,
+        "style": "IPY_MODEL_a45e0379914049ad8692a8da3ebce465",
+        "value": 1.0
+      }
+    },
+    "e97d728062fa4ae3915f362895b34de6": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "25px",
+        "padding": "0px 0px 0px 0px",
+        "width": "25px"
+      }
+    },
+    "844aaf70851248ac88633cdde33a378b": {
+      "model_name": "ButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "62e30d3720fc4193aae3f26f0ee284a1": {
+      "model_name": "ButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "icon": "gear",
+        "layout": "IPY_MODEL_e97d728062fa4ae3915f362895b34de6",
+        "style": "IPY_MODEL_844aaf70851248ac88633cdde33a378b",
+        "tooltip": "OpenStreetMap"
+      }
+    },
+    "60334402bd5b42ee9d09cd3093d55fd1": {
+      "model_name": "LinkModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "source": [
+          "IPY_MODEL_9b1477f3b60c484ab117f159c3e7f1cf",
+          "value"
+        ],
+        "target": [
+          "IPY_MODEL_0341048b38eb49649f937fd08f97144f",
+          "visible"
+        ]
+      }
+    },
+    "f0eaabd88cbd436993823a27c72db05c": {
+      "model_name": "DirectionalLinkModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "source": [
+          "IPY_MODEL_ee95bddc98124b07a044fee53f77a736",
+          "value"
+        ],
+        "target": [
+          "IPY_MODEL_0341048b38eb49649f937fd08f97144f",
+          "opacity"
+        ]
+      }
+    },
+    "6688572d76e24567aa7e706f2c7164e4": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "padding": "0px 8px 0px 8px"
+      }
+    },
+    "751a18b5b6cd4b29852103375a672587": {
+      "model_name": "HBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_9b1477f3b60c484ab117f159c3e7f1cf",
+          "IPY_MODEL_62e30d3720fc4193aae3f26f0ee284a1",
+          "IPY_MODEL_ee95bddc98124b07a044fee53f77a736"
+        ],
+        "layout": "IPY_MODEL_6688572d76e24567aa7e706f2c7164e4"
+      }
+    },
+    "70e3ecd266134af1a8293b2b884d4de0": {
+      "model_name": "LeafletLayersControlModel",
+      "model_module": "jupyter-leaflet",
+      "model_module_version": "^0.20",
+      "state": {
+        "options": [
+          "collapsed",
+          "position"
+        ],
+        "position": "topright"
+      }
+    },
+    "6954f9a1f91c4c99953fcef5605e27d9": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "28px",
+        "padding": "0px 0px 0px 4px",
+        "width": "28px"
+      }
+    },
+    "0d8ed1a11f97400fa853733962617cd8": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "ad0d02b6a86b4af5a75955fdb85d8faf": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "icon": "server",
+        "layout": "IPY_MODEL_6954f9a1f91c4c99953fcef5605e27d9",
+        "style": "IPY_MODEL_0d8ed1a11f97400fa853733962617cd8",
+        "tooltip": "Layer Manager",
+        "value": true
+      }
+    },
+    "0dbc332cc1be416c9e345284cf36d262": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "28px",
+        "padding": "0px 0px 0px 4px",
+        "width": "28px"
+      }
+    },
+    "96f72e044e8f4f818d9fcc7d05ed899c": {
+      "model_name": "ToggleButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "701d40a7d58d4309978ca2f87282004d": {
+      "model_name": "ToggleButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "button_style": "primary",
+        "icon": "times",
+        "layout": "IPY_MODEL_0dbc332cc1be416c9e345284cf36d262",
+        "style": "IPY_MODEL_96f72e044e8f4f818d9fcc7d05ed899c",
+        "tooltip": "Close the tool"
+      }
+    },
+    "bb645b78c30048dbaf37d43a70060fb7": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "6d4b5fc9ba56405986e745653c630d28": {
+      "model_name": "HBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_701d40a7d58d4309978ca2f87282004d",
+          "IPY_MODEL_ad0d02b6a86b4af5a75955fdb85d8faf"
+        ],
+        "layout": "IPY_MODEL_bb645b78c30048dbaf37d43a70060fb7"
+      }
+    },
+    "77d3c1d180504abfa578710eb23c0790": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "ef4010c4a80e4c8386ce68fc95aa3b22": {
+      "model_name": "VBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_64b209e38eb647fa99eb8d59248bf5d0",
+          "IPY_MODEL_f703cde7ea1a405db855098aab23e46b"
+        ],
+        "layout": "IPY_MODEL_77d3c1d180504abfa578710eb23c0790"
+      }
+    },
+    "f57618dfafa54db6933b3cd3e84121c6": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "befb5d2c93064f77a7ca8867a29ee59e": {
+      "model_name": "VBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_6d4b5fc9ba56405986e745653c630d28",
+          "IPY_MODEL_ef4010c4a80e4c8386ce68fc95aa3b22"
+        ],
+        "layout": "IPY_MODEL_f57618dfafa54db6933b3cd3e84121c6"
+      }
+    },
+    "31e0da3753b04e4f88d6c37d6a04fdca": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "18px",
+        "padding": "0px 8px 25px 8px",
+        "width": "30ex"
+      }
+    },
+    "b38d786981a649b38776a32a9bb7fd5f": {
+      "model_name": "CheckboxStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "64b209e38eb647fa99eb8d59248bf5d0": {
+      "model_name": "CheckboxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "description": "All layers on/off",
+        "indent": false,
+        "layout": "IPY_MODEL_31e0da3753b04e4f88d6c37d6a04fdca",
+        "style": "IPY_MODEL_b38d786981a649b38776a32a9bb7fd5f"
+      }
+    },
+    "b9d8d37117214346a041f95cac81fe44": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "18px",
+        "width": "25ex"
+      }
+    },
+    "0050cc883afa4653944a689291dbd69d": {
+      "model_name": "CheckboxStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "88836569f3124b48955ae0b73ce038b6": {
+      "model_name": "CheckboxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "description": "OpenStreetMap",
+        "indent": false,
+        "layout": "IPY_MODEL_b9d8d37117214346a041f95cac81fe44",
+        "style": "IPY_MODEL_0050cc883afa4653944a689291dbd69d",
+        "value": true
+      }
+    },
+    "7992327a88dd40dab48a8462ecefe915": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "width": "80px"
+      }
+    },
+    "e9d1841daa2342c2a04c58445acfbca1": {
+      "model_name": "SliderStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "6c52a4080c8248a9a286730c5e05e29d": {
+      "model_name": "FloatSliderModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "layout": "IPY_MODEL_7992327a88dd40dab48a8462ecefe915",
+        "max": 1.0,
+        "readout": false,
+        "step": 0.01,
+        "style": "IPY_MODEL_e9d1841daa2342c2a04c58445acfbca1",
+        "value": 1.0
+      }
+    },
+    "0e621424c8ea4615bc0aa85d1761a8d9": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "height": "25px",
+        "padding": "0px 0px 0px 0px",
+        "width": "25px"
+      }
+    },
+    "ddbb0a52963747689f8b967ebaa9355e": {
+      "model_name": "ButtonStyleModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {}
+    },
+    "8c57f61882ef40b1848e5c0ede52b064": {
+      "model_name": "ButtonModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "icon": "gear",
+        "layout": "IPY_MODEL_0e621424c8ea4615bc0aa85d1761a8d9",
+        "style": "IPY_MODEL_ddbb0a52963747689f8b967ebaa9355e",
+        "tooltip": "OpenStreetMap"
+      }
+    },
+    "f739cfed5834407eaafa68a928c17db9": {
+      "model_name": "LinkModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "source": [
+          "IPY_MODEL_88836569f3124b48955ae0b73ce038b6",
+          "value"
+        ],
+        "target": [
+          "IPY_MODEL_0341048b38eb49649f937fd08f97144f",
+          "visible"
+        ]
+      }
+    },
+    "f0b43fa1702b4f65b0951d0f456dee99": {
+      "model_name": "DirectionalLinkModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "source": [
+          "IPY_MODEL_6c52a4080c8248a9a286730c5e05e29d",
+          "value"
+        ],
+        "target": [
+          "IPY_MODEL_0341048b38eb49649f937fd08f97144f",
+          "opacity"
+        ]
+      }
+    },
+    "fbd2bab288dc4507b43ac592ceac5d58": {
+      "model_name": "LayoutModel",
+      "model_module": "@jupyter-widgets/base",
+      "model_module_version": "2.0.0",
+      "state": {
+        "padding": "0px 8px 0px 8px"
+      }
+    },
+    "f703cde7ea1a405db855098aab23e46b": {
+      "model_name": "HBoxModel",
+      "model_module": "@jupyter-widgets/controls",
+      "model_module_version": "2.0.0",
+      "state": {
+        "_dom_classes": [],
+        "children": [
+          "IPY_MODEL_88836569f3124b48955ae0b73ce038b6",
+          "IPY_MODEL_8c57f61882ef40b1848e5c0ede52b064",
+          "IPY_MODEL_6c52a4080c8248a9a286730c5e05e29d"
+        ],
+        "layout": "IPY_MODEL_fbd2bab288dc4507b43ac592ceac5d58"
+      }
+    }
+  }
+}
+</script>
+<script type="application/vnd.jupyter.widget-view+json">
+{"version_major": 2, "version_minor": 0, "model_id": "3fe8eeb21e0b4c3f8630b3f2cebb8172"}
+</script>
+
+</body>
+</html>
