@@ -1,0 +1,33 @@
+#ifndef DIALOG_BRUSH_H
+#define DIALOG_BRUSH_H
+
+#include <QDialog>
+#include "my_brush.h"
+#include <QCloseEvent>
+namespace Ui {
+class Dialog_brush;
+}
+
+class Dialog_brush : public QDialog, public my_brush
+{
+    Q_OBJECT
+
+public:
+    explicit Dialog_brush(QWidget *parent = nullptr);
+    ~Dialog_brush();
+    void setValue(my_brush br);
+    my_brush m_brush;
+    bool flag_close;
+
+private slots:
+
+    void on_comboBox_brushStyle_currentIndexChanged(int index);
+
+    void on_pushButton_ok_clicked();
+
+
+private:
+    Ui::Dialog_brush *ui;
+};
+
+#endif // DIALOG_BRUSH_H
