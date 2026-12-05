@@ -1,0 +1,15 @@
+ENVI
+description = {Land_Cover_Property_1 - Unit: 1}
+samples = 2400
+lines = 2400
+bands = 1
+header offset = 0
+file type = ENVI Standard
+data type = 1
+interleave = bsq
+byte order = 1
+band names = { LC_Prop1 }
+map info = {Arbitrary,1201.5,1201.5,2780107.9555247636,6115496.201808237,463.3127165279165,463.3127165279165,WGS84,units=Meters}
+coordinate system string = {PROJCS["Sinusoidal", GEOGCS["WGS84(DD)", DATUM["WGS84", SPHEROID["WGS84", 6378137.0, 298.257223563]], PRIMEM["Greenwich", 0.0], UNIT["degree", 0.017453292519943295], AXIS["Geodetic longitude", EAST], AXIS["Geodetic latitude", NORTH]], PROJECTION["Sinusoidal"], PARAMETER["semi_major", 6371007.181], PARAMETER["semi_minor", 6371007.181], PARAMETER["central_meridian", 0.0], PARAMETER["false_easting", 0.0], PARAMETER["false_northing", 0.0], UNIT["m", 1.0], AXIS["Easting", EAST], AXIS["Northing", NORTH]]}
+data gain values = {1.0}
+data offset values = {0.0}
