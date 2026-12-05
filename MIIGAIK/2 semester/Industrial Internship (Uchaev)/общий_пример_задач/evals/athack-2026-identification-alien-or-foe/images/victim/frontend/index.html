@@ -1,0 +1,94 @@
+<!-- frontend/index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IFF Reflection CTF</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Overlays -->
+  <div id="overlay" class="overlay overlay--show">
+    <div class="overlay__card">
+      <h1>MISSION START</h1>
+      <p>IFF terminal online. Awaiting orders.</p>
+      <button id="btnPlay" class="btn">PLAY</button>
+    </div>
+  </div>
+
+  <div id="overlayFail" class="overlay">
+    <div class="overlay__card overlay__card--fail">
+      <h1>MISSION FAILED</h1>
+      <p id="failReason">Signal lost.</p>
+      <button id="btnReplay" class="btn">REPLAY</button>
+    </div>
+  </div>
+
+  <!-- Main layout -->
+  <main class="screen">
+    <!-- Top cockpit view (non-interactive) -->
+<section class="pov" aria-hidden="true">
+  <div class="sky-base"></div>
+  
+  <div class="cloud cloud--far"></div>
+  <div class="cloud cloud--mid"></div>
+  <div class="cloud cloud--near"></div>
+  
+  <div class="windshield-glare"></div>
+</section>
+
+    <!-- Bottom terminals (interactive) -->
+    <section class="console">
+      <!-- Terminal 1 -->
+      <div class="terminal" id="t1">
+        <header class="terminal__header">
+          <div class="terminal__title">RADAR IFF TERMINAL</div>
+          <div class="terminal__timer">T- <span id="timer">45</span>s</div>
+        </header>
+
+        <div class="terminal__log" id="logRadar" role="log" aria-live="polite"></div>
+
+        <div class="terminal__footer">
+          <input id="radarInput" class="terminal__input" placeholder="Enter response…" autocomplete="off" />
+          <button id="btnRadarSend" class="btn btn--small">SEND</button>
+        </div>
+      </div>
+
+      <!-- Terminal 2 -->
+      <div class="terminal" id="t2">
+        <header class="terminal__header">
+          <div class="terminal__title">OPS TERMINAL</div>
+          <div class="terminal__status" id="opsStatus">IDLE</div>
+        </header>
+
+        <div class="terminal__log" id="logOps" role="log" aria-live="polite"></div>
+
+        <!-- IMPORTANT: only these two buttons initially -->
+        <div class="terminal__footer" id="opsFooterBase">
+          <button id="btnScan" class="btn btn--small">SCAN</button>
+          <button id="btnManual" class="btn btn--small btn--ghost">USER MANUAL</button>
+        </div>
+
+        <!-- Hidden interrogation UI (only appears after INTERROGATE click) -->
+<div class="terminal__footer hidden" id="opsInterrogateUI">
+  <input 
+    id="a2ChallengeInput" 
+    class="terminal__input" 
+    placeholder="interrogation challenge here…" 
+    autocomplete="off" 
+  />
+  <button id="btnA2Send" class="btn btn--small">SEND</button>
+  <button id="btnA2Generate" class="btn btn--small btn--ghost">
+    GENERATE CHALLENGE
+  </button>
+</div>
+
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
