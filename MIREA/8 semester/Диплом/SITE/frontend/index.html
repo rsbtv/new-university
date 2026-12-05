@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Историческая карта: динамика политических границ</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      background: #f0f4f8;
+      color: #222;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      min-height: 100vh;
+      width: 100vw;
+      overflow-x: hidden;
+    }
+    header {
+      background: #2c3e50;
+      color: #ecf0f1;
+      padding: 32px 0 22px 0;
+      text-align: center;
+      font-size: 2.5em;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.14);
+      user-select: none;
+    }
+    #slider-container {
+      width: calc(100vw - 48px);
+      margin: 28px auto 0 auto;
+      text-align: center;
+      user-select: none;
+      max-width: 1600px;
+    }
+    #yearSlider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 65vw;
+      min-width: 240px;
+      max-width: 1200px;
+      height: 18px;
+      border-radius: 9px;
+      background: linear-gradient(90deg, #3498db 0%, #2980b9 100%);
+      outline: none;
+      cursor: pointer;
+      margin-right: 18px;
+      vertical-align: middle;
+      box-shadow: 0 2px 8px rgba(52,152,219,0.12);
+      transition: background 0.25s;
+    }
+    #yearSlider:hover {
+      background: linear-gradient(90deg, #5dade2 0%, #3498db 100%);
+    }
+    #yearSlider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #e74c3c;
+      cursor: pointer;
+      box-shadow: 0 0 8px rgba(231, 76, 60, 0.5);
+      border: 3px solid #c0392b;
+      transition: background 0.2s;
+      margin-top: -8px;
+    }
+    #yearSlider::-webkit-slider-thumb:hover {
+      background: #ff6f61;
+    }
+    #yearSlider::-moz-range-thumb {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #e74c3c;
+      cursor: pointer;
+      box-shadow: 0 0 8px rgba(231, 76, 60, 0.5);
+      border: 3px solid #c0392b;
+      transition: background 0.2s;
+    }
+    #yearSlider::-moz-range-thumb:hover {
+      background: #ff6f61;
+    }
+    #yearSlider::-ms-thumb {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #e74c3c;
+      cursor: pointer;
+      box-shadow: 0 0 8px rgba(231, 76, 60, 0.5);
+      border: 3px solid #c0392b;
+      transition: background 0.2s;
+    }
+    #yearLabel {
+      font-size: 2em;
+      font-weight: 600;
+      color: #2c3e50;
+      vertical-align: middle;
+      user-select: none;
+      margin-left: 10px;
+    }
+    #map-container {
+  position: relative;
+  width: calc(100vw - 32px);
+  height: 78vh;
+  min-height: 400px;
+  margin: 28px auto 0 auto;
+  max-width: 1600px;
+}
+#map {
+  width: 100%;
+  height: 100%;
+  border: 4px solid #2980b9;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.13);
+  display: block;
+}
+#infoBox {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 1000;
+  background: #fffdfaee;
+  padding: 28px 32px;
+  width: calc(100vw - 40px);
+  max-width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(44,62,80,0.18);
+  font-size: 1.18em;
+  line-height: 1.7em;
+  color: #34495e;
+  user-select: text;
+  font-weight: 500;
+  max-height: 65vh;
+  overflow-y: auto;
+}
+
+    #infoYear {
+      font-weight: 700;
+      font-size: 1.3em;
+      margin-bottom: 14px;
+      color: #2980b9;
+    }
+    #infoShort ul {
+      margin: 0 0 0 22px;
+      padding: 0;
+      list-style-type: disc;
+    }
+    #infoShort li {
+      margin-bottom: 10px;
+      font-size: 1.08em;
+    }
+    #infoShort i {
+      color: #7f8c8d;
+    }
+    #helpPopup {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #ffffffee;
+      padding: 36px 48px;
+      border-radius: 18px;
+      box-shadow: 0 8px 30px rgba(44,62,80,0.22);
+      max-width: 620px;
+      max-height: 70vh;
+      overflow-y: auto;
+      font-size: 1.18em;
+      color: #2c3e50;
+      display: none;
+      z-index: 2000;
+      text-align: left;
+    }
+    #helpPopup h2 {
+      margin-top: 0;
+      font-size: 2em;
+      color: #2980b9;
+    }
+    #helpPopup p {
+      margin-bottom: 1em;
+      line-height: 1.7em;
+    }
+    #helpPopup button {
+      background: #2980b9;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 9px;
+      font-size: 1.1em;
+      cursor: pointer;
+      transition: background 0.3s;
+      margin-top: 12px;
+    }
+    #helpPopup button:hover {
+      background: #3498db;
+    }
+    #helpButton {
+      position: fixed;
+      bottom: 28px;
+      right: 32px;
+      background: #2980b9;
+      color: white;
+      border: none;
+      padding: 20px 24px;
+      border-radius: 50%;
+      font-size: 2.1em;
+      cursor: pointer;
+      box-shadow: 0 4px 18px rgba(44,62,80,0.22);
+      z-index: 1500;
+      transition: background 0.3s;
+      user-select: none;
+      outline: none;
+    }
+    #helpButton:hover {
+      background: #3498db;
+    }
+    @media (max-width: 900px) {
+      #infoBox { right: 8px; top: 8px; max-width: 95vw; padding: 16px 10px;}
+      #map-container { width: 98vw; }
+      #map { width: 98vw; }
+      #slider-container { width: 98vw; }
+    }
+    @media (max-width: 600px) {
+      #map-container { width: 100vw; }
+      #map { width: 100vw; }
+      #slider-container { width: 100vw; }
+    }
+  </style>
+</head>
+<body>
+  <header>Историческая карта: динамика политических границ</header>
+  <div id="slider-container">
+    <input type="range" id="yearSlider" min="0" max="1" value="0" step="1">
+    <span id="yearLabel"></span>
+  </div>
+  <div id="map-container">
+    <div id="map"></div>
+    <div id="infoBox">
+      <div id="infoYear"></div>
+      <div id="infoShort"></div>
+    </div>
+  </div>
+  <button id="helpButton" title="О карте и авторстве">?</button>
+  <div id="helpPopup">
+    <h2>О проекте и авторстве</h2>
+    <p><b>Данная интерактивная историческая карта</b> создана в рамках выпускной квалификационной работы и предназначена для визуализации изменений политико-исторических границ на протяжении веков.</p>
+    <p>Сервис позволяет анализировать динамику государственных образований, культурных и политических процессов, используя современные ГИС-технологии и автоматизацию публикации пространственных данных.</p>
+    <p><b>Автор:</b> Сабитов Рафаэль, 2025<br>
+    <b>Технологии:</b> GeoServer, Leaflet, Python, HTML, CSS, JavaScript.</p>
+    <p>Используйте ползунок времени для выбора года и просмотра соответствующих исторических слоёв. В правом верхнем углу отображается историческая справка по выбранному году.</p>
+    <button id="closeHelp">Закрыть</button>
+  </div>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script>
+    const geoserverUser = "admin";
+    const geoserverPass = "geoserver";
+
+    var map = L.map('map').setView([55.75, 37.61], 5);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19
+    }).addTo(map);
+
+    var periods = [];
+    var layersMap = {};
+    var currentLayer = null;
+
+    var yearInfo = {};
+    fetch("years_stat.csv")
+      .then(response => response.text())
+      .then(csvText => {
+        let lines = csvText.split(/\r?\n/);
+        let header = lines[0].split(",");
+        let yearIdx = header.indexOf("year");
+        let descIdx = header.indexOf("description_short");
+        for (let i = 1; i < lines.length; i++) {
+          let row = lines[i].split(/,(?=(?:(?:[^"]*"){2})*[^"]*$)/);
+          if (row.length > Math.max(yearIdx, descIdx)) {
+            let year = row[yearIdx] ? row[yearIdx].trim() : "";
+            let desc = row[descIdx] ? row[descIdx].replace(/^"|"$/g, '').trim() : "";
+            if (year && desc) {
+              if (!yearInfo[year]) yearInfo[year] = [];
+              yearInfo[year].push(desc);
+            }
+          }
+        }
+      });
+
+    fetch("http://localhost:3001/geoserver/rest/layers.json?workspace=HistoricMap", {
+      headers: {
+        "Authorization": "Basic " + btoa(geoserverUser + ":" + geoserverPass)
+      }
+    })
+      .then(response => response.text().then(text => JSON.parse(text)))
+      .then(data => {
+        data.layers.layer.forEach(function(layer) {
+          var name = layer.name;
+          var match = name.match(/(\d{3,4})_(\d{3,4})$/);
+          if (match) {
+            var start = parseInt(match[1]);
+            var end = parseInt(match[2]);
+            periods.push({
+              start: start,
+              end: end,
+              layerName: name
+            });
+          }
+        });
+
+        if (periods.length === 0) {
+          alert("Не найдено ни одного слоя с периодом вида XXXX_YYYY!");
+          return;
+        }
+
+        periods.sort((a, b) => a.start - b.start);
+
+        var slider = document.getElementById('yearSlider');
+        slider.min = periods[0].start;
+        slider.max = periods[periods.length-1].end;
+        slider.value = slider.min;
+
+        var yearLabel = document.getElementById('yearLabel');
+        function updateLabel(year) {
+          var period = periods.find(p => year >= p.start && year <= p.end);
+          if (period) {
+            yearLabel.textContent = year + " (" + period.start + "–" + period.end + ")";
+          } else {
+            yearLabel.textContent = year + " (нет слоя)";
+          }
+        }
+        updateLabel(slider.value);
+
+        function showInfo(year) {
+          year = String(year);
+          let infoYear = document.getElementById('infoYear');
+          let infoShort = document.getElementById('infoShort');
+          infoYear.textContent = year + " год";
+          if (yearInfo[year] && yearInfo[year].length) {
+            let html = "<ul>";
+            yearInfo[year].forEach(desc => {
+              html += "<li>" + desc + "</li>";
+            });
+            html += "</ul>";
+            infoShort.innerHTML = html;
+          } else {
+            infoShort.innerHTML = "<i>Нет исторической справки для этого года.</i>";
+          }
+        }
+
+        function showLayerForYear(year) {
+          var period = periods.find(p => year >= p.start && year <= p.end);
+          if (!period) {
+            if (currentLayer) map.removeLayer(currentLayer);
+            return;
+          }
+          var key = period.start + "-" + period.end;
+          if (!layersMap[key]) {
+            layersMap[key] = L.tileLayer.wms("http://localhost:3001/geoserver/HistoricMap/wms", {
+              layers: period.layerName,
+              format: 'image/png',
+              transparent: true,
+              version: '1.1.0'
+            });
+          }
+          if (currentLayer) map.removeLayer(currentLayer);
+          currentLayer = layersMap[key];
+          currentLayer.addTo(map);
+        }
+
+        slider.addEventListener('input', function(e) {
+          var year = parseInt(e.target.value);
+          updateLabel(year);
+          showLayerForYear(year);
+          showInfo(year);
+        });
+
+        var initialYear = parseInt(slider.value);
+        showLayerForYear(initialYear);
+        showInfo(initialYear);
+      })
+      .catch(err => {
+        alert("Ошибка при получении списка слоёв GeoServer: " + err);
+      });
+
+    // Поп-ап справки
+    const helpButton = document.getElementById('helpButton');
+    const helpPopup = document.getElementById('helpPopup');
+    const closeHelp = document.getElementById('closeHelp');
+
+    helpButton.addEventListener('click', () => {
+      helpPopup.style.display = 'block';
+    });
+    closeHelp.addEventListener('click', () => {
+      helpPopup.style.display = 'none';
+    });
+    window.addEventListener('click', (e) => {
+      if (e.target === helpPopup) {
+        helpPopup.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>
