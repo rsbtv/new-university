@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="points" id="points">
+	<SimpleField name="id" type="float"></SimpleField>
+	<SimpleField name="x" type="float"></SimpleField>
+	<SimpleField name="y" type="float"></SimpleField>
+</Schema>
+<Folder><name>points</name>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#points">
+		<SimpleData name="x">87.78638</SimpleData>
+		<SimpleData name="y">53.75027</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>87.7863813282891,53.7502683450137</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#points">
+		<SimpleData name="x">87.79996</SimpleData>
+		<SimpleData name="y">53.74210</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>87.7999575671918,53.742104922727</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#points">
+		<SimpleData name="x">87.79129</SimpleData>
+		<SimpleData name="y">53.75796</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>87.7912870280607,53.7579580521789</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#points">
+		<SimpleData name="x">87.79217</SimpleData>
+		<SimpleData name="y">53.72525</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>87.79217119488,53.7252501985307</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#points">
+		<SimpleData name="x">87.80997</SimpleData>
+		<SimpleData name="y">53.75373</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>87.8099686173071,53.7537255147364</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#points">
+		<SimpleData name="x">87.81408</SimpleData>
+		<SimpleData name="y">53.75042</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>87.8140757147903,53.750420129168</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#points">
+		<SimpleData name="x">87.77403</SimpleData>
+		<SimpleData name="y">53.73396</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>87.7740315143293,53.7339567857919</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#points">
+		<SimpleData name="x">87.76182</SimpleData>
+		<SimpleData name="y">53.74678</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>87.7618243079209,53.746777158105</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#points">
+		<SimpleData name="x">87.84688</SimpleData>
+		<SimpleData name="y">53.75400</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>87.8468754516352,53.7539953306475</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<ExtendedData><SchemaData schemaUrl="#points">
+		<SimpleData name="x">87.83120</SimpleData>
+		<SimpleData name="y">53.76385</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>87.8311957513478,53.763846640202</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SAGA_METADATA>
+  <DATABASE>
+    <FIELDS>
+      <FIELD TYPE="LONGINT">ID</FIELD>
+      <FIELD TYPE="FLOAT">VALUE</FIELD>
+      <FIELD TYPE="STRING">NAME</FIELD>
+      <FIELD TYPE="DOUBLE">AREA</FIELD>
+    </FIELDS>
+  </DATABASE>
+  <SOURCE></SOURCE>
+  <HISTORY saga-version="9.2.0">
+    <TOOL library="shapes_polygons" id="2" name="Polygon Properties">
+      <OPTION type="boolean" id="BPARTS" name="Number of Parts">false</OPTION>
+      <OPTION type="boolean" id="BPOINTS" name="Number of Vertices">false</OPTION>
+      <OPTION type="boolean" id="BEXTENT" name="Extent">false</OPTION>
+      <OPTION type="boolean" id="BCENTER" name="Centroid">false</OPTION>
+      <OPTION type="boolean" id="BLENGTH" name="Perimeter">false</OPTION>
+      <OPTION type="boolean" id="BAREA" name="Area">true</OPTION>
+      <OPTION type="double" id="SCALING" name="Scaling">1</OPTION>
+      <INPUT type="shapes" id="POLYGONS" name="Polygons">
+        <TOOL library="shapes_grid" id="6" name="Vectorizing Grid Classes">
+          <OPTION type="grid_system" id="PARAMETERS_GRID_SYSTEM" name="Grid System">
+            <CELLSIZE>96</CELLSIZE>
+            <XMIN>574846.428961879</XMIN>
+            <XMAX>725950.428961879</XMAX>
+            <YMIN>6110838.657925728</YMIN>
+            <YMAX>6269046.657925728</YMAX>
+          </OPTION>
+          <OPTION type="choice" id="CLASS_ALL" name="Class Selection" index="1">all classes</OPTION>
+          <OPTION type="choice" id="SPLIT" name="Vectorised class as..." index="1">each island as separated polygon</OPTION>
+          <OPTION type="boolean" id="ALLVERTICES" name="Keep Vertices on Straight Lines">false</OPTION>
+          <INPUT type="grid" id="GRID" name="Grid" system="PARAMETERS_GRID_SYSTEM"/>
+          <OUTPUT type="shapes" id="POLYGONS" name="Polygons">Upslope Area</OUTPUT>
+        </TOOL>
+      </INPUT>
+      <OUTPUT type="shapes" id="OUTPUT" name="Polygons with Property Attributes">Polygons with Property Attributes</OUTPUT>
+    </TOOL>
+  </HISTORY>
+  <FILE></FILE>
+  <DESCRIPTION></DESCRIPTION>
+  <PROJECTION>
+    <OGC_WKT>PROJCS["UTM zone 38N",GEOGCS["GCS",DATUM["WGS84",SPHEROID["WGS84",6378137.0,298.2572236],TOWGS84[0,0,0,0,0,0,0]],PRIMEM["Greenwich",0],UNIT["degree",0.01745329251994328]],PROJECTION[Transverse_Mercator],PARAMETER["latitude_of_origin",0],PARAMETER["central_meridian",45],PARAMETER["scale_factor",0.999600],PARAMETER["false_easting",500000],PARAMETER["false_northing",0],UNIT["metre",1]]</OGC_WKT>
+    <PROJ4>+proj=utm +zone=38 +datum=WGS84 +units=m +no_defs </PROJ4>
+    <EPSG>-1</EPSG>
+  </PROJECTION>
+</SAGA_METADATA>
