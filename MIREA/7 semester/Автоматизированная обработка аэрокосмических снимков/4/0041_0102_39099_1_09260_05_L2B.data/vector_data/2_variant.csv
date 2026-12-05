@@ -1,0 +1,3 @@
+#defaultCSS=fill:#0000ff; fill-opacity:0.5; stroke:#ffffff; stroke-opacity:1.0; stroke-width:1.0; symbol:cross
+2_variant	the_geom:MultiPolygon	id:Long	Номер:String
+2_variant.1	MULTIPOLYGON (((421283.62938851333 6205746.650134748, 421283.62938851333 6211797.955463081, 429527.4366474013 6211797.955463081, 429527.4366474013 6205746.650134748, 421283.62938851333 6205746.650134748)))	[null]	2

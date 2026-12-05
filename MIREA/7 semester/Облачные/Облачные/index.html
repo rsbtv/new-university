@@ -1,0 +1,163 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Свойства события. Координаты щелчка</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU&amp;apikey=59569e58-b633-4f53-ad85-196a340a1387" type="text/javascript"></script>
+    <script src="event_properties.js" type="text/javascript"></script>
+	<style>
+        .coords_and_map {
+            display: flex;
+            flex-direction: row;
+        }
+        #map {
+            padding-left: 5%;
+            width: 80%;
+            height: 720px;
+        }
+         
+    </style>
+</head>
+<body>
+    <div class="coords_and_map">
+        <div id="coords">Координаты</div>
+        <div id="map"></div>
+    </div>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Yandex Maps API Example</title>
+    <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU&amp;apikey=59569e58-b633-4f53-ad85-196a340a1387" type="text/javascript"></script>
+    <style>
+        #map {
+            width: 100%;
+            height: 500px;
+        }
+        .controls {
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="controls">
+    <button onclick="setMode('point')">Добавить точку</button>
+    <button onclick="setMode('line')">Добавить линию</button>
+    <button onclick="setMode('polygon')">Добавить полигон</button>
+    <button onclick="clearMap()">Очистить карту</button>
+</div>
+
+<div id="map"></div>
+
+<script type="text/javascript">
+    let myMap, currentMode = 'point';
+    let lineCoordinates = [];
+    let polygonCoordinates = [];
+    let currentLine = null;
+    let currentPolygon = null;
+
+    ymaps.ready(init);
+
+    function init() {
+        myMap = new ymaps.Map("map", {
+            center: [55.76, 37.64],
+            zoom: 10
+        });
+
+        myMap.events.add('click', function (e) {
+            const coords = e.get('coords');
+            switch (currentMode) {
+                case 'point':
+                    addPoint(coords);
+                    break;
+                case 'line':
+                    addLine(coords);
+                    break;
+                case 'polygon':
+                    addPolygon(coords);
+                    break;
+            }
+        });
+    }
+
+    function setMode(mode) {
+        currentMode = mode;
+        if (mode === 'line') {
+            lineCoordinates = []; // Сбрасываем координаты линии
+            if (currentLine) {
+                myMap.geoObjects.remove(currentLine);
+                currentLine = null;
+            }
+        } else if (mode === 'polygon') {
+            polygonCoordinates = []; // Сбрасываем координаты полигона
+            if (currentPolygon) {
+                myMap.geoObjects.remove(currentPolygon);
+                currentPolygon = null;
+            }
+        }
+    }
+
+    function addPoint(coords) {
+        const placemark = new ymaps.Placemark(coords, {
+            balloonContent: 'Новая точка'
+        }, {
+            draggable: true // Позволяет перетаскивать метку
+        });
+
+        placemark.events.add('dragend', function (e) {
+            const thisPlacemark = e.get('target');
+            const newCoords = thisPlacemark.geometry.getCoordinates();
+            thisPlacemark.properties.set('balloonContent', `Новая точка: ${newCoords}`);
+        });
+
+        myMap.geoObjects.add(placemark);
+    }
+
+    function addLine(coords) {
+        lineCoordinates.push(coords);
+
+        // Если линия уже существует, обновляем её координаты
+        if (currentLine) {
+            currentLine.geometry.coordinates = lineCoordinates; // Обновляем координаты
+        } else {
+            // Создаем новую линию с текущими координатами
+            currentLine = new ymaps.Polyline(lineCoordinates, {}, { draggable: true });
+            myMap.geoObjects.add(currentLine);
+        }
+    }
+
+    function addPolygon(coords) {
+        polygonCoordinates.push(coords);
+
+        // Если полигон уже существует, обновляем его координаты
+        if (currentPolygon) {
+            currentPolygon.geometry.coordinates[0] = polygonCoordinates; // Обновляем координаты
+        } else {
+            // Создаем новый полигон с текущими координатами
+            currentPolygon = new ymaps.Polygon([polygonCoordinates], {}, { draggable: true });
+            myMap.geoObjects.add(currentPolygon);
+        }
+    }
+
+    function clearMap() {
+        myMap.geoObjects.removeAll(); // Удаляет все объекты с карты
+        lineCoordinates = []; // Сбрасываем координаты линии
+        polygonCoordinates = []; // Сбрасываем координаты полигона
+        currentLine = null; // Сбрасываем текущую линию
+        currentPolygon = null; // Сбрасываем текущий полигон
+    }
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
