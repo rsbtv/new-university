@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="cp1251"?>
+<!DOCTYPE gxw SYSTEM "grass-gxw.dtd">
+<gxw>
+    <session>
+        <database>D:\grass</database>
+        <location>newLocation</location>
+        <mapset>PERMANENT</mapset>
+    </session>
+    <layer_manager dim="-8,-8,1552,840">
+    </layer_manager>
+    <display name="Display 1" render="1" mode="0" showCompExtent="1" alignExtent="1" constrainRes="0" showStatusbar="1" showToolbars="1" dim="526,1,825,600" extent="296685.000000,5918085.000000,538815.000000,6162615.000000,0.000000,1.000000" tbres="1.000000" viewMode="2d" >
+        <layer type="raster" name="LC08_L1TP_170022_20210714_20210721_01_T1_B7@PERMANENT" checked="1" opacity="1.000000">
+            <selected />
+            <task name="d.rast">
+                <parameter name="map">
+                    <value>LC08_L1TP_170022_20210714_20210721_01_T1_B7@PERMANENT</value>
+                </parameter>
+            </task>
+        </layer>
+        <layer type="raster" name="LC08_L1TP_170022_20210714_20210721_01_T1_B5@PERMANENT" checked="1" opacity="1.000000">
+            <task name="d.rast">
+                <parameter name="map">
+                    <value>LC08_L1TP_170022_20210714_20210721_01_T1_B5@PERMANENT</value>
+                </parameter>
+            </task>
+        </layer>
+        <layer type="raster" name="LC08_L1TP_170022_20210714_20210721_01_T1_B2@PERMANENT" checked="1" opacity="1.000000">
+            <task name="d.rast">
+                <parameter name="map">
+                    <value>LC08_L1TP_170022_20210714_20210721_01_T1_B2@PERMANENT</value>
+                </parameter>
+            </task>
+        </layer>
+        <layer type="raster" name="LC08_L1TP_170022_20210714_20210721_01_T1_B3@PERMANENT" checked="1" opacity="1.000000">
+            <task name="d.rast">
+                <parameter name="map">
+                    <value>LC08_L1TP_170022_20210714_20210721_01_T1_B3@PERMANENT</value>
+                </parameter>
+            </task>
+        </layer>
+        <layer type="raster" name="LC08_L1TP_170022_20210714_20210721_01_T1_B4@PERMANENT" checked="1" opacity="1.000000">
+            <task name="d.rast">
+                <parameter name="map">
+                    <value>LC08_L1TP_170022_20210714_20210721_01_T1_B4@PERMANENT</value>
+                </parameter>
+            </task>
+        </layer>
+        <layer type="raster" name="LC08_L1TP_170022_20210714_20210721_01_T1_B1@PERMANENT" checked="1" opacity="1.000000">
+            <task name="d.rast">
+                <parameter name="map">
+                    <value>LC08_L1TP_170022_20210714_20210721_01_T1_B1@PERMANENT</value>
+                </parameter>
+            </task>
+        </layer>
+    </display>
+</gxw>

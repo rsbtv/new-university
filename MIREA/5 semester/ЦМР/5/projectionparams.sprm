@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<parameters name="Coordinate Transformation (Grid)">
+  <OPTION type="choice" id="CRS_METHOD" name="Get CRS Definition from..." index="0">Proj4 Parameters</OPTION>
+  <OPTION type="long_text" id="CRS_PROJ4" name="Proj4 Parameters">+proj=utm +zone=38 +datum=WGS84 +units=m +no_defs </OPTION>
+  <parameters name="User Defined" id="CRS_DIALOG" type="parameters">
+    <OPTION type="choice" id="PROJ_TYPE" name="Projection Type" parms="CRS_DIALOG" index="156">Universal Transverse Mercator (UTM)</OPTION>
+    <OPTION type="choice" id="DATUM_DEF" name="Datum Definition" parms="CRS_DIALOG" index="0">Predefined Datum</OPTION>
+    <OPTION type="double" id="aealat_1" name="Latitude 1" parms="CRS_DIALOG">33</OPTION>
+    <OPTION type="double" id="aealat_2" name="Latitude 2" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="boolean" id="aeqdguam" name="Use Guam elliptical" parms="CRS_DIALOG">false</OPTION>
+    <OPTION type="double" id="airylat_b" name="Latitude B" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="boolean" id="airyno_cut" name="No Cut" parms="CRS_DIALOG">true</OPTION>
+    <OPTION type="double" id="bonnelat_1" name="Latitude 1" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="cealat_ts" name="True Scale Latitude" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="chamblat_1" name="Latitude 1" parms="CRS_DIALOG">30</OPTION>
+    <OPTION type="double" id="chamblon_1" name="Longitude 1" parms="CRS_DIALOG">-20</OPTION>
+    <OPTION type="double" id="chamblat_2" name="Latitude 2" parms="CRS_DIALOG">40</OPTION>
+    <OPTION type="double" id="chamblon_2" name="Longitude 2" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="chamblat_3" name="Latitude 3" parms="CRS_DIALOG">50</OPTION>
+    <OPTION type="double" id="chamblon_3" name="Longitude 3" parms="CRS_DIALOG">20</OPTION>
+    <OPTION type="double" id="eqclat_ts" name="True Scale Latitude" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="eqdclat_1" name="Latitude 1" parms="CRS_DIALOG">33</OPTION>
+    <OPTION type="double" id="eqdclat_2" name="Latitude 2" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="eulerlat_1" name="Latitude 1" parms="CRS_DIALOG">33</OPTION>
+    <OPTION type="double" id="eulerlat_2" name="Latitude 2" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="geosh" name="Satellite Height [m]" parms="CRS_DIALOG">35785831</OPTION>
+    <OPTION type="choice" id="geossweep" name="Sweep Angle" parms="CRS_DIALOG" index="0">x</OPTION>
+    <OPTION type="double" id="gn_sinum" name="m" parms="CRS_DIALOG">0.5</OPTION>
+    <OPTION type="double" id="gn_sinun" name="n" parms="CRS_DIALOG">1.7853980000000000</OPTION>
+    <OPTION type="double" id="hammerW" name="W" parms="CRS_DIALOG">0.5</OPTION>
+    <OPTION type="double" id="hammerM" name="M" parms="CRS_DIALOG">1</OPTION>
+    <OPTION type="double" id="imw_plat_1" name="Latitude 1" parms="CRS_DIALOG">33</OPTION>
+    <OPTION type="double" id="imw_plat_2" name="Latitude 2" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="labrdazi" name="Azimuth" parms="CRS_DIALOG">19</OPTION>
+    <OPTION type="double" id="lagrnglat_1" name="Latitude 1" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="lagrngW" name="W" parms="CRS_DIALOG">2</OPTION>
+    <OPTION type="double" id="lcclat_1" name="Latitude 1" parms="CRS_DIALOG">33</OPTION>
+    <OPTION type="double" id="lcclat_2" name="Latitude 2" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="leaclat_1" name="Latitude 1" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="boolean" id="leacsouth" name="South" parms="CRS_DIALOG">false</OPTION>
+    <OPTION type="integer" id="lsatlsat" name="Landsat Satellite (1-5)" parms="CRS_DIALOG">5</OPTION>
+    <OPTION type="integer" id="lsatpath" name="Path (1-255/233 1-3/4-5" parms="CRS_DIALOG">195</OPTION>
+    <OPTION type="double" id="merclat_ts" name="True Scale Latitude" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="murd1lat_1" name="Latitude 1" parms="CRS_DIALOG">33</OPTION>
+    <OPTION type="double" id="murd1lat_2" name="Latitude 2" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="murd2lat_1" name="Latitude 1" parms="CRS_DIALOG">33</OPTION>
+    <OPTION type="double" id="murd2lat_2" name="Latitude 2" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="murd3lat_1" name="Latitude 1" parms="CRS_DIALOG">33</OPTION>
+    <OPTION type="double" id="murd3lat_2" name="Latitude 2" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="nsperh" name="Height of view point" parms="CRS_DIALOG">1</OPTION>
+    <OPTION type="double" id="ob_trano_lat_p" name="Latitude Pole" parms="CRS_DIALOG">40</OPTION>
+    <OPTION type="double" id="ob_trano_lon_p" name="Longitude Pole" parms="CRS_DIALOG">40</OPTION>
+    <OPTION type="double" id="ocealat_1" name="Latitude 1" parms="CRS_DIALOG">40</OPTION>
+    <OPTION type="double" id="ocealon_1" name="Longitude 1" parms="CRS_DIALOG">-20</OPTION>
+    <OPTION type="double" id="ocealat_2" name="Latitude 2" parms="CRS_DIALOG">50</OPTION>
+    <OPTION type="double" id="ocealon_2" name="Longitude 2" parms="CRS_DIALOG">20</OPTION>
+    <OPTION type="double" id="oeam" name="m" parms="CRS_DIALOG">1</OPTION>
+    <OPTION type="double" id="oean" name="n" parms="CRS_DIALOG">1</OPTION>
+    <OPTION type="double" id="oeatheta" name="theta" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="omerclat_1" name="Latitude 1" parms="CRS_DIALOG">40</OPTION>
+    <OPTION type="double" id="omerclon_1" name="Longitude 1" parms="CRS_DIALOG">-20</OPTION>
+    <OPTION type="double" id="omerclat_2" name="Latitude 2" parms="CRS_DIALOG">50</OPTION>
+    <OPTION type="double" id="omerclon_2" name="Longitude 2" parms="CRS_DIALOG">20</OPTION>
+    <OPTION type="double" id="pconiclat_1" name="Latitude 1" parms="CRS_DIALOG">33</OPTION>
+    <OPTION type="double" id="pconiclat_2" name="Latitude 2" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="rpolylat_ts" name="True Scale Latitude" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="sterelat_ts" name="True Scale Latitude" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="tissotlat_1" name="Latitude 1" parms="CRS_DIALOG">33</OPTION>
+    <OPTION type="double" id="tissotlat_2" name="Latitude 2" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="tpeqdlat_1" name="Latitude 1" parms="CRS_DIALOG">40</OPTION>
+    <OPTION type="double" id="tpeqdlon_1" name="Longitude 1" parms="CRS_DIALOG">-20</OPTION>
+    <OPTION type="double" id="tpeqdlat_2" name="Latitude 2" parms="CRS_DIALOG">50</OPTION>
+    <OPTION type="double" id="tpeqdlon_2" name="Longitude 2" parms="CRS_DIALOG">20</OPTION>
+    <OPTION type="double" id="tperstilt" name="Tilt" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="tpersazi" name="Azimuth" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="tpersh" name="h" parms="CRS_DIALOG">1000</OPTION>
+    <OPTION type="boolean" id="upssouth" name="South" parms="CRS_DIALOG">true</OPTION>
+    <OPTION type="double" id="urm5n" name="n" parms="CRS_DIALOG">1</OPTION>
+    <OPTION type="double" id="urm5q" name="q" parms="CRS_DIALOG">1</OPTION>
+    <OPTION type="double" id="urm5alphi" name="alphi" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="urmfpsn" name="n" parms="CRS_DIALOG">1</OPTION>
+    <OPTION type="integer" id="utmzone" name="Zone" parms="CRS_DIALOG">38</OPTION>
+    <OPTION type="boolean" id="utmsouth" name="South" parms="CRS_DIALOG">false</OPTION>
+    <OPTION type="double" id="vitk1lat_1" name="Latitude 1" parms="CRS_DIALOG">33</OPTION>
+    <OPTION type="double" id="vitk1lat_2" name="Latitude 2" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="wag3lat_ts" name="True Scale Latitude" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="wink1lat_ts" name="True Scale Latitude" parms="CRS_DIALOG">45</OPTION>
+    <OPTION type="double" id="wink2lat_1" name="Latitude 1" parms="CRS_DIALOG">40</OPTION>
+    <OPTION type="double" id="wintrilat_1" name="Latitude 1" parms="CRS_DIALOG">40</OPTION>
+    <OPTION type="choice" id="DATUM" name="Predefined Datum" parms="CRS_DIALOG" index="0">WGS84</OPTION>
+    <OPTION type="choice" id="ELLIPSOID" name="Ellipsoid Definition" parms="CRS_DIALOG" index="0">Predefined Ellipsoids</OPTION>
+    <OPTION type="choice" id="ELLPS_DEF" name="Predefined Ellipsoids" parms="CRS_DIALOG" index="0">MERIT 1983 (a=6378137.0, rf=298.257)</OPTION>
+    <OPTION type="double" id="ELLPS_A" name="Semimajor Axis (a)" parms="CRS_DIALOG">6378137</OPTION>
+    <OPTION type="double" id="ELLPS_B" name="Semiminor Axis (b)" parms="CRS_DIALOG">6356752.314</OPTION>
+    <OPTION type="double" id="ELLPS_F" name="Flattening (f)" parms="CRS_DIALOG">0.0033530000000000</OPTION>
+    <OPTION type="double" id="ELLPS_RF" name="Reciprocal Flattening (rf)" parms="CRS_DIALOG">298.25722</OPTION>
+    <OPTION type="double" id="ELLPS_E" name="Eccentricity (e)" parms="CRS_DIALOG">9004939.287542</OPTION>
+    <OPTION type="double" id="ELLPS_ES" name="Squared Eccentricity (es)" parms="CRS_DIALOG">81088931572313.36</OPTION>
+    <OPTION type="choice" id="DATUM_SHIFT" name="Datum Shift" parms="CRS_DIALOG" index="0">none</OPTION>
+    <OPTION type="double" id="DS_DX" name="Translation X" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="DS_DY" name="Translation Y" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="DS_DZ" name="Translation Z" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="DS_RX" name="Rotation X" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="DS_RY" name="Rotation Y" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="DS_RZ" name="Rotation Z" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="DS_SC" name="Scaling" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="file" id="DATUM_GRID" name="Datum Shift Grid File" parms="CRS_DIALOG"/>
+    <OPTION type="double" id="LON_0" name="Central Meridian" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="LAT_0" name="Central Parallel" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="X_0" name="False Easting" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="Y_0" name="False Northing" parms="CRS_DIALOG">0</OPTION>
+    <OPTION type="double" id="K_0" name="Scale Factor" parms="CRS_DIALOG">1</OPTION>
+    <OPTION type="choice" id="UNIT" name="Unit" parms="CRS_DIALOG" index="1">Meter (1)</OPTION>
+    <OPTION type="boolean" id="NO_DEFS" name="Ignore Defaults" parms="CRS_DIALOG">true</OPTION>
+    <OPTION type="boolean" id="OVER" name="Allow longitudes outside -180 to 180 Range" parms="CRS_DIALOG">false</OPTION>
+  </parameters>
+  <parameters name="Pick from Data Set" id="CRS_PICKER" type="parameters">
+    <OPTION type="grid_system" id="CRS_GRID_GRIDSYSTEM" name="Grid system" parms="CRS_PICKER">
+      <CELLSIZE>0</CELLSIZE>
+      <XMIN>0</XMIN>
+      <XMAX>0</XMAX>
+      <YMIN>0</YMIN>
+      <YMAX>0</YMAX>
+    </OPTION>
+    <DATA type="grid" id="CRS_GRID" name="Grid" parms="CRS_PICKER">NOT SET</DATA>
+    <DATA type="shapes" id="CRS_SHAPES" name="Shapes" parms="CRS_PICKER">NOT SET</DATA>
+  </parameters>
+  <OPTION type="file" id="CRS_FILE" name="Well Known Text File"/>
+  <OPTION type="integer" id="CRS_EPSG" name="Authority Code">32638</OPTION>
+  <OPTION type="text" id="CRS_EPSG_AUTH" name="Authority">EPSG</OPTION>
+  <OPTION type="choice" id="CRS_EPSG_GEOGCS" name="Geographic Coordinate Systems" index="0">&lt;select&gt;</OPTION>
+  <OPTION type="choice" id="CRS_EPSG_PROJCS" name="Projected Coordinate Systems" index="6684">WGS 84 / UTM zone 38N</OPTION>
+  <OPTION type="grid_system" id="SOURCE_GRIDSYSTEM" name="Grid system">
+    <CELLSIZE>0.0008333333</CELLSIZE>
+    <XMIN>46.2204166667</XMIN>
+    <XMAX>48.5429165738</XMAX>
+    <YMIN>55.1404166667</YMIN>
+    <YMAX>56.5137499451</YMAX>
+  </OPTION>
+  <DATA type="grid" id="SOURCE" name="Source">C:\Users\79021\Desktop\ЦМР\5\исходные данные\Практическая работа. ЦМР. Морфометрия\srtm_46_01_Clip.tif</DATA>
+  <OPTION type="choice" id="RESAMPLING" name="Resampling" index="3">B-Spline Interpolation</OPTION>
+  <OPTION type="boolean" id="BYTEWISE" name="Bytewise Interpolation">false</OPTION>
+  <OPTION type="datatype" id="DATA_TYPE" name="Data Type" index="10">Preserve</OPTION>
+  <OPTION type="boolean" id="TARGET_AREA" name="Use Target Area Polygon">false</OPTION>
+  <OPTION type="choice" id="TARGET_DEFINITION" name="Target Grid System" index="0">user defined</OPTION>
+  <OPTION type="double" id="TARGET_USER_SIZE" name="Cellsize">96</OPTION>
+  <OPTION type="double" id="TARGET_USER_XMIN" name="West">574846.428961879</OPTION>
+  <OPTION type="double" id="TARGET_USER_XMAX" name="East">725950.428961879</OPTION>
+  <OPTION type="double" id="TARGET_USER_YMIN" name="South">6110838.657925728</OPTION>
+  <OPTION type="double" id="TARGET_USER_YMAX" name="North">6269046.657925728</OPTION>
+  <OPTION type="integer" id="TARGET_USER_COLS" name="Columns">1575</OPTION>
+  <OPTION type="integer" id="TARGET_USER_ROWS" name="Rows">1649</OPTION>
+  <OPTION type="choice" id="TARGET_USER_FITS" name="Fit" index="0">nodes</OPTION>
+  <OPTION type="grid_system" id="TARGET_SYSTEM" name="Grid System">
+    <CELLSIZE>0</CELLSIZE>
+    <XMIN>0</XMIN>
+    <XMAX>0</XMAX>
+    <YMIN>0</YMIN>
+    <YMAX>0</YMAX>
+  </OPTION>
+  <DATA type="grid" id="TARGET_TEMPLATE" name="Target System">NOT SET</DATA>
+  <DATA type="grid" id="GRID" name="Target">CREATE</DATA>
+  <DATA type="grid" id="OUT_X" name="X Coordinates">NOT SET</DATA>
+  <OPTION type="boolean" id="OUT_X_CREATE" name="X Coordinates">false</OPTION>
+  <DATA type="grid" id="OUT_Y" name="Y Coordinates">NOT SET</DATA>
+  <OPTION type="boolean" id="OUT_Y_CREATE" name="Y Coordinates">false</OPTION>
+</parameters>

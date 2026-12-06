@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Dimap_Document name="masked_raster.dim">
+    <Metadata_Id>
+        <METADATA_FORMAT version="2.13.0">DIMAP</METADATA_FORMAT>
+        <METADATA_PROFILE>BEAM-DATAMODEL-V1</METADATA_PROFILE>
+    </Metadata_Id>
+    <Dataset_Id>
+        <DATASET_SERIES>BEAM-PRODUCT</DATASET_SERIES>
+        <DATASET_NAME>masked_raster</DATASET_NAME>
+    </Dataset_Id>
+    <Production>
+        <DATASET_PRODUCER_NAME />
+        <PRODUCT_TYPE>GDAL</PRODUCT_TYPE>
+    </Production>
+    <Coordinate_Reference_System>
+        <WKT>
+             PROJCS["WGS 84 / UTM zone 39N", 
+               GEOGCS["WGS 84", 
+                 DATUM["WGS_1984", 
+                   SPHEROID["WGS 84", 6378137.0, 298.257223563, AUTHORITY["EPSG","7030"]], 
+                   AUTHORITY["EPSG","6326"]], 
+                 PRIMEM["Greenwich", 0.0, AUTHORITY["EPSG","8901"]], 
+                 UNIT["degree", 0.017453292519943295], 
+                 AXIS["Longitude", EAST], 
+                 AXIS["Latitude", NORTH], 
+                 AUTHORITY["EPSG","4326"]], 
+               PROJECTION["Transverse_Mercator"], 
+               PARAMETER["central_meridian", 51.0], 
+               PARAMETER["latitude_of_origin", 0.0], 
+               PARAMETER["scale_factor", 0.9996], 
+               PARAMETER["false_easting", 500000.0], 
+               PARAMETER["false_northing", 0.0], 
+               UNIT["m", 1.0], 
+               AXIS["x", EAST], 
+               AXIS["y", NORTH], 
+               AUTHORITY["EPSG","32639"]]
+        </WKT>
+    </Coordinate_Reference_System>
+    <Geoposition>
+        <IMAGE_TO_MODEL_TRANSFORM>30.0,0.0,0.0,-30.0,270300.0,5834490.0</IMAGE_TO_MODEL_TRANSFORM>
+    </Geoposition>
+    <Raster_Dimensions>
+        <NCOLS>2013</NCOLS>
+        <NROWS>1265</NROWS>
+        <NBANDS>3</NBANDS>
+    </Raster_Dimensions>
+    <Data_Access>
+        <DATA_FILE_FORMAT>ENVI</DATA_FILE_FORMAT>
+        <DATA_FILE_FORMAT_DESC>ENVI File Format</DATA_FILE_FORMAT_DESC>
+        <DATA_FILE_ORGANISATION>BAND_SEPARATE</DATA_FILE_ORGANISATION>
+        <Data_File>
+            <DATA_FILE_PATH href="masked_raster.data/band_1.hdr" />
+            <BAND_INDEX>0</BAND_INDEX>
+        </Data_File>
+        <Data_File>
+            <DATA_FILE_PATH href="masked_raster.data/band_2.hdr" />
+            <BAND_INDEX>1</BAND_INDEX>
+        </Data_File>
+        <Data_File>
+            <DATA_FILE_PATH href="masked_raster.data/band_3.hdr" />
+            <BAND_INDEX>2</BAND_INDEX>
+        </Data_File>
+    </Data_Access>
+    <Masks>
+        <Mask type="Maths"><NAME value="nodata_band_1" /><MASK_RASTER_WIDTH value="2013" /><MASK_RASTER_HEIGHT value="1265" /><DESCRIPTION value="" /><COLOR red="255" green="255" blue="255" alpha="255" /><TRANSPARENCY value="0.5" /><IMAGE_TO_MODEL_TRANSFORM value="30.0,0.0,0.0,-30.0,270300.0,5834490.0" /><EXPRESSION value="'band_1'" /></Mask>
+        <Mask type="Maths"><NAME value="nodata_band_2" /><MASK_RASTER_WIDTH value="2013" /><MASK_RASTER_HEIGHT value="1265" /><DESCRIPTION value="" /><COLOR red="255" green="255" blue="255" alpha="255" /><TRANSPARENCY value="0.5" /><IMAGE_TO_MODEL_TRANSFORM value="30.0,0.0,0.0,-30.0,270300.0,5834490.0" /><EXPRESSION value="'band_2'" /></Mask>
+        <Mask type="Maths"><NAME value="nodata_band_3" /><MASK_RASTER_WIDTH value="2013" /><MASK_RASTER_HEIGHT value="1265" /><DESCRIPTION value="" /><COLOR red="255" green="255" blue="255" alpha="255" /><TRANSPARENCY value="0.5" /><IMAGE_TO_MODEL_TRANSFORM value="30.0,0.0,0.0,-30.0,270300.0,5834490.0" /><EXPRESSION value="'band_3'" /></Mask>
+        <Mask type="Geometry"><NAME value="etalon_1" /><MASK_RASTER_WIDTH value="2013" /><MASK_RASTER_HEIGHT value="1265" /><DESCRIPTION value="Mask derived from geometries in 'etalon_1'" /><COLOR red="255" green="0" blue="0" alpha="255" /><TRANSPARENCY value="0.5" /><IMAGE_TO_MODEL_TRANSFORM value="30.0,0.0,0.0,-30.0,270300.0,5834490.0" /><VECTOR_DATA_NODE value="etalon_1" /></Mask>
+        <Mask type="Geometry"><NAME value="etalon_2" /><MASK_RASTER_WIDTH value="2013" /><MASK_RASTER_HEIGHT value="1265" /><DESCRIPTION value="Mask derived from geometries in 'etalon_2'" /><COLOR red="255" green="0" blue="0" alpha="255" /><TRANSPARENCY value="0.5" /><IMAGE_TO_MODEL_TRANSFORM value="30.0,0.0,0.0,-30.0,270300.0,5834490.0" /><VECTOR_DATA_NODE value="etalon_2" /></Mask>
+        <Mask type="Geometry"><NAME value="etalon_3" /><MASK_RASTER_WIDTH value="2013" /><MASK_RASTER_HEIGHT value="1265" /><DESCRIPTION value="Mask derived from geometries in 'etalon_3'" /><COLOR red="255" green="0" blue="0" alpha="255" /><TRANSPARENCY value="0.5" /><IMAGE_TO_MODEL_TRANSFORM value="30.0,0.0,0.0,-30.0,270300.0,5834490.0" /><VECTOR_DATA_NODE value="etalon_3" /></Mask>
+        <Mask type="Geometry"><NAME value="etalon_4" /><MASK_RASTER_WIDTH value="2013" /><MASK_RASTER_HEIGHT value="1265" /><DESCRIPTION value="Mask derived from geometries in 'etalon_4'" /><COLOR red="255" green="0" blue="0" alpha="255" /><TRANSPARENCY value="0.5" /><IMAGE_TO_MODEL_TRANSFORM value="30.0,0.0,0.0,-30.0,270300.0,5834490.0" /><VECTOR_DATA_NODE value="etalon_4" /></Mask>
+        <Mask type="Geometry"><NAME value="etalon_5" /><MASK_RASTER_WIDTH value="2013" /><MASK_RASTER_HEIGHT value="1265" /><DESCRIPTION value="Mask derived from geometries in 'etalon_5'" /><COLOR red="255" green="0" blue="0" alpha="255" /><TRANSPARENCY value="0.5" /><IMAGE_TO_MODEL_TRANSFORM value="30.0,0.0,0.0,-30.0,270300.0,5834490.0" /><VECTOR_DATA_NODE value="etalon_5" /></Mask>
+    </Masks>
+    <Image_Interpretation>
+        <Spectral_Band_Info>
+            <BAND_INDEX>0</BAND_INDEX>
+            <BAND_DESCRIPTION />
+            <BAND_NAME>band_1</BAND_NAME>
+            <BAND_RASTER_WIDTH>2013</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>1265</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint16</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>0.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>30.0,0.0,0.0,-30.0,270300.0,5834490.0</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+        <Spectral_Band_Info>
+            <BAND_INDEX>1</BAND_INDEX>
+            <BAND_DESCRIPTION />
+            <BAND_NAME>band_2</BAND_NAME>
+            <BAND_RASTER_WIDTH>2013</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>1265</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint16</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>0.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>30.0,0.0,0.0,-30.0,270300.0,5834490.0</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+        <Spectral_Band_Info>
+            <BAND_INDEX>2</BAND_INDEX>
+            <BAND_DESCRIPTION />
+            <BAND_NAME>band_3</BAND_NAME>
+            <BAND_RASTER_WIDTH>2013</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>1265</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint16</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>0.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>30.0,0.0,0.0,-30.0,270300.0,5834490.0</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+    </Image_Interpretation>
+    <Dataset_Sources>
+        <MDElem name="metadata">
+            <MDElem name="Image info">
+                <MDATTR name="driver" type="ascii" mode="rw">GTiff</MDATTR>
+                <MDATTR name="width" type="int32" mode="rw">2013</MDATTR>
+                <MDATTR name="height" type="int32" mode="rw">1265</MDATTR>
+                <MDATTR name="origin" type="ascii" mode="rw">270300.0x5834490.0</MDATTR>
+                <MDATTR name="pixel size" type="ascii" mode="rw">30.0x30.0</MDATTR>
+                <MDATTR name="AREA_OR_POINT" type="ascii" mode="rw">Area</MDATTR>
+                <MDElem name="Component">
+                    <MDATTR name="data type" type="ascii" mode="rw">UInt16</MDATTR>
+                    <MDATTR name="color interpretation" type="ascii" mode="rw">Gray</MDATTR>
+                    <MDATTR name="block size" type="ascii" mode="rw">2013x1265</MDATTR>
+                    <MDATTR name="precision" type="int32" mode="rw">16</MDATTR>
+                    <MDATTR name="signed" type="ascii" mode="rw">false</MDATTR>
+                    <MDATTR name="overview count" type="int32" mode="rw">7</MDATTR>
+                    <MDATTR name="overviews" type="ascii" mode="rw">1007x633, 504x317, 252x159, 126x80, 63x40, 32x20, 16x10</MDATTR>
+                </MDElem>
+                <MDElem name="Component">
+                    <MDATTR name="data type" type="ascii" mode="rw">UInt16</MDATTR>
+                    <MDATTR name="color interpretation" type="ascii" mode="rw">Undefined</MDATTR>
+                    <MDATTR name="block size" type="ascii" mode="rw">2013x1265</MDATTR>
+                    <MDATTR name="precision" type="int32" mode="rw">16</MDATTR>
+                    <MDATTR name="signed" type="ascii" mode="rw">false</MDATTR>
+                    <MDATTR name="overview count" type="int32" mode="rw">7</MDATTR>
+                    <MDATTR name="overviews" type="ascii" mode="rw">1007x633, 504x317, 252x159, 126x80, 63x40, 32x20, 16x10</MDATTR>
+                </MDElem>
+                <MDElem name="Component">
+                    <MDATTR name="data type" type="ascii" mode="rw">UInt16</MDATTR>
+                    <MDATTR name="color interpretation" type="ascii" mode="rw">Undefined</MDATTR>
+                    <MDATTR name="block size" type="ascii" mode="rw">2013x1265</MDATTR>
+                    <MDATTR name="precision" type="int32" mode="rw">16</MDATTR>
+                    <MDATTR name="signed" type="ascii" mode="rw">false</MDATTR>
+                    <MDATTR name="overview count" type="int32" mode="rw">7</MDATTR>
+                    <MDATTR name="overviews" type="ascii" mode="rw">1007x633, 504x317, 252x159, 126x80, 63x40, 32x20, 16x10</MDATTR>
+                </MDElem>
+            </MDElem>
+        </MDElem>
+    </Dataset_Sources>
+</Dimap_Document>

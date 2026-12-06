@@ -1,0 +1,6 @@
+1 снимок - октябрь - https://earthexplorer.usgs.gov/scene/metadata/full/5e81f14f59432a27/LC91700222023289LGN00/
+2 снимок - октябрь https://earthexplorer.usgs.gov/scene/metadata/full/5e81f14f59432a27/LC91700232023289LGN00/
+3 снимок - июль https://earthexplorer.usgs.gov/scene/metadata/full/5e81f14f59432a27/LC91700222023209LGN00/
+4 снимок - июль https://earthexplorer.usgs.gov/scene/metadata/full/5e81f14f59432a27/LC91700232023209LGN00/
+5 снимок - январь https://earthexplorer.usgs.gov/scene/metadata/full/5e81f14f59432a27/LC91700222023017LGN01/
+6 снимок - январь https://earthexplorer.usgs.gov/scene/metadata/full/5e81f14f59432a27/LC81700232023025LGN00/

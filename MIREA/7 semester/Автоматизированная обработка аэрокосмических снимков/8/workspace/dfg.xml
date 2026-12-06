@@ -1,0 +1,6 @@
+<parameters>
+    <subswath>IW1</subswath>
+    <selectedPolarisations>VV</selectedPolarisations>
+    <firstBurstIndex>1</firstBurstIndex>
+    <lastBurstIndex>10</lastBurstIndex>
+</parameters>

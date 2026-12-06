@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SAGA_METADATA>
+  <DATABASE>
+    <FIELDS>
+      <FIELD TYPE="INTEGER">Upslope Ar</FIELD>
+      <FIELD TYPE="INTEGER">Count UCU</FIELD>
+      <FIELD TYPE="INTEGER">srtm_46_0N</FIELD>
+      <FIELD TYPE="DOUBLE">srtm_46MIN</FIELD>
+      <FIELD TYPE="DOUBLE">srtm_46MAX</FIELD>
+      <FIELD TYPE="DOUBLE">srtm_4MEAN</FIELD>
+      <FIELD TYPE="DOUBLE">srtmSTDDEV</FIELD>
+      <FIELD TYPE="DOUBLE">srtm_46SUM</FIELD>
+      <FIELD TYPE="INTEGER">SlopeN</FIELD>
+      <FIELD TYPE="DOUBLE">SlopeMIN</FIELD>
+      <FIELD TYPE="DOUBLE">SlopeMAX</FIELD>
+      <FIELD TYPE="DOUBLE">SlopeMEAN</FIELD>
+      <FIELD TYPE="DOUBLE">SlopSTDDEV</FIELD>
+      <FIELD TYPE="DOUBLE">SlopeSUM</FIELD>
+    </FIELDS>
+  </DATABASE>
+  <SOURCE></SOURCE>
+  <HISTORY saga-version="7.8.2">
+    <TOOL library="statistics_grid" id="5" name="Zonal Grid Statistics">
+      <OPTION type="grid_system" id="PARAMETERS_GRID_SYSTEM" name="Grid System">
+        <CELLSIZE>96</CELLSIZE>
+        <XMIN>574846.428961879</XMIN>
+        <XMAX>725950.428961879</XMAX>
+        <YMIN>6110838.657925728</YMIN>
+        <YMAX>6269046.657925728</YMAX>
+      </OPTION>
+      <OPTION type="boolean" id="SHORTNAMES" name="Short Field Names">true</OPTION>
+      <INPUT type="grid" id="ZONES" name="Zone Grid" system="PARAMETERS_GRID_SYSTEM">
+        <FILE>C:\Users\79021\Desktop\ЦМР\5\Upslope Area.sg-grd-z</FILE>
+      </INPUT>
+      <INPUT_LIST type="grid_list" id="STATLIST" name="Grids to analyse" system="PARAMETERS_GRID_SYSTEM">
+        <INPUT type="grid_list" id="STATLIST" name="Grids to analyse" system="PARAMETERS_GRID_SYSTEM">
+          <FILE>C:\Users\79021\Desktop\ЦМР\5\srtm_46_01_Clip [no sinks].sg-grd-z</FILE>
+        </INPUT>
+        <INPUT type="grid_list" id="STATLIST" name="Grids to analyse" system="PARAMETERS_GRID_SYSTEM"/>
+      </INPUT_LIST>
+      <OUTPUT type="table" id="OUTTAB" name="Zonal Statistics">Data</OUTPUT>
+    </TOOL>
+  </HISTORY>
+  <FILE>C:\Users\79021\Desktop\ЦМР\5\Data.txt</FILE>
+  <DESCRIPTION></DESCRIPTION>
+  <PROJECTION>
+    <OGC_WKT>PROJCS["UTM zone 38N",GEOGCS["GCS",DATUM["WGS84",SPHEROID["WGS84",6378137.0,298.2572236],TOWGS84[0,0,0,0,0,0,0]],PRIMEM["Greenwich",0],UNIT["degree",0.01745329251994328]],PROJECTION[Transverse_Mercator],PARAMETER["latitude_of_origin",0],PARAMETER["central_meridian",45],PARAMETER["scale_factor",0.999600],PARAMETER["false_easting",500000],PARAMETER["false_northing",0],UNIT["metre",1]]</OGC_WKT>
+    <PROJ4>+proj=utm +zone=38 +datum=WGS84 +units=m +no_defs </PROJ4>
+    <EPSG>-1</EPSG>
+  </PROJECTION>
+</SAGA_METADATA>

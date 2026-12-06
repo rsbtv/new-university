@@ -1,0 +1,1360 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Dimap_Document name="MCD12Q1.A2022001.h20v03.061.dim">
+    <Metadata_Id>
+        <METADATA_FORMAT version="2.13.0">DIMAP</METADATA_FORMAT>
+        <METADATA_PROFILE>BEAM-DATAMODEL-V1</METADATA_PROFILE>
+    </Metadata_Id>
+    <Dataset_Id>
+        <DATASET_SERIES>BEAM-PRODUCT</DATASET_SERIES>
+        <DATASET_NAME>MCD12Q1.A2022001.h20v03.061</DATASET_NAME>
+    </Dataset_Id>
+    <Dataset_Use>
+        <DATASET_COMMENTS>MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid</DATASET_COMMENTS>
+    </Dataset_Use>
+    <Production>
+        <DATASET_PRODUCER_NAME />
+        <PRODUCT_TYPE>NetCDF</PRODUCT_TYPE>
+        <PRODUCT_SCENE_RASTER_START_TIME>01-JAN-2022 00:00:00.000000</PRODUCT_SCENE_RASTER_START_TIME>
+        <PRODUCT_SCENE_RASTER_STOP_TIME>31-DEC-2022 23:59:59.000000</PRODUCT_SCENE_RASTER_STOP_TIME>
+    </Production>
+    <Coordinate_Reference_System>
+        <WKT>
+             PROJCS["Sinusoidal", 
+               GEOGCS["WGS84(DD)", 
+                 DATUM["WGS84", 
+                   SPHEROID["WGS84", 6378137.0, 298.257223563]], 
+                 PRIMEM["Greenwich", 0.0], 
+                 UNIT["degree", 0.017453292519943295], 
+                 AXIS["Geodetic longitude", EAST], 
+                 AXIS["Geodetic latitude", NORTH]], 
+               PROJECTION["Sinusoidal"], 
+               PARAMETER["semi_major", 6371007.181], 
+               PARAMETER["semi_minor", 6371007.181], 
+               PARAMETER["central_meridian", 0.0], 
+               PARAMETER["false_easting", 0.0], 
+               PARAMETER["false_northing", 0.0], 
+               UNIT["m", 1.0], 
+               AXIS["Easting", EAST], 
+               AXIS["Northing", NORTH]]
+        </WKT>
+    </Coordinate_Reference_System>
+    <Geoposition>
+        <IMAGE_TO_MODEL_TRANSFORM>463.3127165279167,0.0,0.0,-463.3127165279165,2223901.039333,6671703.118</IMAGE_TO_MODEL_TRANSFORM>
+    </Geoposition>
+    <Raster_Dimensions>
+        <NCOLS>2400</NCOLS>
+        <NROWS>2400</NROWS>
+        <NBANDS>13</NBANDS>
+    </Raster_Dimensions>
+    <Data_Access>
+        <DATA_FILE_FORMAT>ENVI</DATA_FILE_FORMAT>
+        <DATA_FILE_FORMAT_DESC>ENVI File Format</DATA_FILE_FORMAT_DESC>
+        <DATA_FILE_ORGANISATION>BAND_SEPARATE</DATA_FILE_ORGANISATION>
+        <Data_File>
+            <DATA_FILE_PATH href="MCD12Q1.A2022001.h20v03.061.data/LC_Type1.hdr" />
+            <BAND_INDEX>0</BAND_INDEX>
+        </Data_File>
+        <Data_File>
+            <DATA_FILE_PATH href="MCD12Q1.A2022001.h20v03.061.data/LC_Type2.hdr" />
+            <BAND_INDEX>1</BAND_INDEX>
+        </Data_File>
+        <Data_File>
+            <DATA_FILE_PATH href="MCD12Q1.A2022001.h20v03.061.data/LC_Type3.hdr" />
+            <BAND_INDEX>2</BAND_INDEX>
+        </Data_File>
+        <Data_File>
+            <DATA_FILE_PATH href="MCD12Q1.A2022001.h20v03.061.data/LC_Type4.hdr" />
+            <BAND_INDEX>3</BAND_INDEX>
+        </Data_File>
+        <Data_File>
+            <DATA_FILE_PATH href="MCD12Q1.A2022001.h20v03.061.data/LC_Type5.hdr" />
+            <BAND_INDEX>4</BAND_INDEX>
+        </Data_File>
+        <Data_File>
+            <DATA_FILE_PATH href="MCD12Q1.A2022001.h20v03.061.data/LC_Prop1_Assessment.hdr" />
+            <BAND_INDEX>5</BAND_INDEX>
+        </Data_File>
+        <Data_File>
+            <DATA_FILE_PATH href="MCD12Q1.A2022001.h20v03.061.data/LC_Prop2_Assessment.hdr" />
+            <BAND_INDEX>6</BAND_INDEX>
+        </Data_File>
+        <Data_File>
+            <DATA_FILE_PATH href="MCD12Q1.A2022001.h20v03.061.data/LC_Prop3_Assessment.hdr" />
+            <BAND_INDEX>7</BAND_INDEX>
+        </Data_File>
+        <Data_File>
+            <DATA_FILE_PATH href="MCD12Q1.A2022001.h20v03.061.data/LC_Prop1.hdr" />
+            <BAND_INDEX>8</BAND_INDEX>
+        </Data_File>
+        <Data_File>
+            <DATA_FILE_PATH href="MCD12Q1.A2022001.h20v03.061.data/LC_Prop2.hdr" />
+            <BAND_INDEX>9</BAND_INDEX>
+        </Data_File>
+        <Data_File>
+            <DATA_FILE_PATH href="MCD12Q1.A2022001.h20v03.061.data/LC_Prop3.hdr" />
+            <BAND_INDEX>10</BAND_INDEX>
+        </Data_File>
+        <Data_File>
+            <DATA_FILE_PATH href="MCD12Q1.A2022001.h20v03.061.data/QC.hdr" />
+            <BAND_INDEX>11</BAND_INDEX>
+        </Data_File>
+        <Data_File>
+            <DATA_FILE_PATH href="MCD12Q1.A2022001.h20v03.061.data/LW.hdr" />
+            <BAND_INDEX>12</BAND_INDEX>
+        </Data_File>
+    </Data_Access>
+    <Image_Display>
+        <Band_Statistics>
+            <BAND_INDEX>0</BAND_INDEX>
+            <STX_MIN>1.0</STX_MIN>
+            <STX_MAX>17.0</STX_MAX>
+            <STX_MEAN>8.863822222222188</STX_MEAN>
+            <STX_STD_DEV>3.426799570990662</STX_STD_DEV>
+            <STX_RES_LEVEL>4</STX_RES_LEVEL>
+            <HISTOGRAM>150,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,682,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7510,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1954,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,727,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1838,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8542,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,149,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,541,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,326,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0</HISTOGRAM>
+            <NUM_COLORS>256</NUM_COLORS>
+            <Color_Palette_Point>
+                <SAMPLE>3.8125</SAMPLE>
+                <COLOR red="0" green="0" blue="0" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>8.0625</SAMPLE>
+                <COLOR red="128" green="128" blue="128" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>12.3125</SAMPLE>
+                <COLOR red="255" green="255" blue="255" alpha="255" />
+            </Color_Palette_Point>
+            <NO_DATA_COLOR red="0" green="0" blue="0" alpha="0" />
+            <HISTOGRAM_MATCHING>None</HISTOGRAM_MATCHING>
+        </Band_Statistics>
+        <Band_Statistics>
+            <BAND_INDEX>1</BAND_INDEX>
+            <STX_MIN>0.0</STX_MIN>
+            <STX_MAX>15.0</STX_MAX>
+            <STX_MEAN>8.487377777777803</STX_MEAN>
+            <STX_STD_DEV>3.3375610163539506</STX_STD_DEV>
+            <STX_RES_LEVEL>4</STX_RES_LEVEL>
+            <HISTOGRAM>326,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,150,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,682,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7515,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2050,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1193,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1892,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8542,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,149,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0</HISTOGRAM>
+            <NUM_COLORS>256</NUM_COLORS>
+            <Color_Palette_Point>
+                <SAMPLE>3.75</SAMPLE>
+                <COLOR red="0" green="0" blue="0" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>7.5146484375</SAMPLE>
+                <COLOR red="128" green="128" blue="128" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>11.279296875</SAMPLE>
+                <COLOR red="255" green="255" blue="255" alpha="255" />
+            </Color_Palette_Point>
+            <NO_DATA_COLOR red="0" green="0" blue="0" alpha="0" />
+            <HISTOGRAM_MATCHING>None</HISTOGRAM_MATCHING>
+        </Band_Statistics>
+        <Band_Statistics>
+            <BAND_INDEX>2</BAND_INDEX>
+            <STX_MIN>0.0</STX_MIN>
+            <STX_MAX>10.0</STX_MAX>
+            <STX_MEAN>3.4810666666666794</STX_MEAN>
+            <STX_STD_DEV>2.485094320533098</STX_STD_DEV>
+            <STX_RES_LEVEL>4</STX_RES_LEVEL>
+            <HISTOGRAM>326,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9893,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,541,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3243,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6172,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2095,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,149,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0</HISTOGRAM>
+            <NUM_COLORS>256</NUM_COLORS>
+            <Color_Palette_Point>
+                <SAMPLE>0.8984375</SAMPLE>
+                <COLOR red="0" green="0" blue="0" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>3.6328125</SAMPLE>
+                <COLOR red="128" green="128" blue="128" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>6.3671875</SAMPLE>
+                <COLOR red="255" green="255" blue="255" alpha="255" />
+            </Color_Palette_Point>
+            <NO_DATA_COLOR red="0" green="0" blue="0" alpha="0" />
+            <HISTOGRAM_MATCHING>None</HISTOGRAM_MATCHING>
+        </Band_Statistics>
+        <Band_Statistics>
+            <BAND_INDEX>3</BAND_INDEX>
+            <STX_MIN>0.0</STX_MIN>
+            <STX_MAX>8.0</STX_MAX>
+            <STX_MEAN>4.559111111111122</STX_MEAN>
+            <STX_STD_DEV>1.6529988186769569</STX_STD_DEV>
+            <STX_RES_LEVEL>4</STX_RES_LEVEL>
+            <HISTOGRAM>326,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2291,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,169,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9130,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,541,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9893,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,149,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0</HISTOGRAM>
+            <NUM_COLORS>256</NUM_COLORS>
+            <Color_Palette_Point>
+                <SAMPLE>0.875</SAMPLE>
+                <COLOR red="0" green="0" blue="0" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>3.109375</SAMPLE>
+                <COLOR red="128" green="128" blue="128" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>5.34375</SAMPLE>
+                <COLOR red="255" green="255" blue="255" alpha="255" />
+            </Color_Palette_Point>
+            <NO_DATA_COLOR red="0" green="0" blue="0" alpha="0" />
+            <HISTOGRAM_MATCHING>None</HISTOGRAM_MATCHING>
+        </Band_Statistics>
+        <Band_Statistics>
+            <BAND_INDEX>4</BAND_INDEX>
+            <STX_MIN>0.0</STX_MIN>
+            <STX_MAX>11.0</STX_MAX>
+            <STX_MEAN>4.993644444444469</STX_MEAN>
+            <STX_STD_DEV>2.0634420967439757</STX_STD_DEV>
+            <STX_RES_LEVEL>4</STX_RES_LEVEL>
+            <HISTOGRAM>326,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2291,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,169,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9130,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1892,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8001,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,541,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,149,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0</HISTOGRAM>
+            <NUM_COLORS>256</NUM_COLORS>
+            <Color_Palette_Point>
+                <SAMPLE>0.90234375</SAMPLE>
+                <COLOR red="0" green="0" blue="0" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>3.6630859375</SAMPLE>
+                <COLOR red="128" green="128" blue="128" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>6.423828125</SAMPLE>
+                <COLOR red="255" green="255" blue="255" alpha="255" />
+            </Color_Palette_Point>
+            <NO_DATA_COLOR red="0" green="0" blue="0" alpha="0" />
+            <HISTOGRAM_MATCHING>None</HISTOGRAM_MATCHING>
+        </Band_Statistics>
+        <Band_Statistics>
+            <BAND_INDEX>5</BAND_INDEX>
+            <STX_MIN>2.0</STX_MIN>
+            <STX_MAX>99.0</STX_MAX>
+            <STX_MEAN>93.26155560508056</STX_MEAN>
+            <STX_STD_DEV>7.537452745401369</STX_STD_DEV>
+            <STX_RES_LEVEL>4</STX_RES_LEVEL>
+            <HISTOGRAM>1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,1,0,0,0,0,2,0,0,0,0,5,0,0,0,0,0,7,0,0,0,0,9,0,0,0,0,39,0,0,0,0,57,0,0,0,0,0,59,0,0,0,0,76,0,0,0,0,109,0,0,0,0,135,0,0,0,0,171,0,0,0,0,0,188,0,0,0,0,202,0,0,0,0,170,0,0,0,0,232,0,0,0,0,0,204,0,0,0,0,249,0,0,0,0,231,0,0,0,0,253,0,0,0,0,304,0,0,0,0,0,326,0,0,0,0,323,0,0,0,0,307,0,0,0,0,333,0,0,0,0,0,326,0,0,0,0,340,0,0,0,0,396,0,0,0,0,429,0,0,0,0,447,0,0,0,0,0,535,0,0,0,0,620,0,0,0,0,809,0,0,0,0,1120,0,0,0,0,0,1633,0,0,0,0,2418,0,0,0,0,4127,0,0,0,0,5238,0,0,0,0,0</HISTOGRAM>
+            <NUM_COLORS>256</NUM_COLORS>
+            <Color_Palette_Point>
+                <SAMPLE>69.255859375</SAMPLE>
+                <COLOR red="0" green="0" blue="0" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>83.654296875</SAMPLE>
+                <COLOR red="128" green="128" blue="128" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>98.052734375</SAMPLE>
+                <COLOR red="255" green="255" blue="255" alpha="255" />
+            </Color_Palette_Point>
+            <NO_DATA_COLOR red="0" green="0" blue="0" alpha="0" />
+            <HISTOGRAM_MATCHING>None</HISTOGRAM_MATCHING>
+        </Band_Statistics>
+        <Band_Statistics>
+            <BAND_INDEX>6</BAND_INDEX>
+            <STX_MIN>2.0</STX_MIN>
+            <STX_MAX>99.0</STX_MAX>
+            <STX_MEAN>93.01278555143323</STX_MEAN>
+            <STX_STD_DEV>7.766009651500663</STX_STD_DEV>
+            <STX_RES_LEVEL>4</STX_RES_LEVEL>
+            <HISTOGRAM>1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,2,0,0,0,0,1,0,0,0,0,0,5,0,0,0,0,4,0,0,0,0,9,0,0,0,0,16,0,0,0,0,19,0,0,0,0,0,14,0,0,0,0,23,0,0,0,0,51,0,0,0,0,60,0,0,0,0,0,69,0,0,0,0,80,0,0,0,0,114,0,0,0,0,143,0,0,0,0,150,0,0,0,0,0,194,0,0,0,0,209,0,0,0,0,185,0,0,0,0,224,0,0,0,0,0,230,0,0,0,0,246,0,0,0,0,238,0,0,0,0,236,0,0,0,0,291,0,0,0,0,0,289,0,0,0,0,263,0,0,0,0,320,0,0,0,0,346,0,0,0,0,0,386,0,0,0,0,374,0,0,0,0,433,0,0,0,0,482,0,0,0,0,535,0,0,0,0,0,562,0,0,0,0,708,0,0,0,0,853,0,0,0,0,1156,0,0,0,0,0,1574,0,0,0,0,2213,0,0,0,0,3610,0,0,0,0,5448,0,0,0,0,0</HISTOGRAM>
+            <NUM_COLORS>256</NUM_COLORS>
+            <Color_Palette_Point>
+                <SAMPLE>68.30859375</SAMPLE>
+                <COLOR red="0" green="0" blue="0" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>83.1806640625</SAMPLE>
+                <COLOR red="128" green="128" blue="128" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>98.052734375</SAMPLE>
+                <COLOR red="255" green="255" blue="255" alpha="255" />
+            </Color_Palette_Point>
+            <NO_DATA_COLOR red="0" green="0" blue="0" alpha="0" />
+            <HISTOGRAM_MATCHING>None</HISTOGRAM_MATCHING>
+        </Band_Statistics>
+        <Band_Statistics>
+            <BAND_INDEX>11</BAND_INDEX>
+            <STX_MIN>0.0</STX_MIN>
+            <STX_MAX>9.0</STX_MAX>
+            <STX_MEAN>0.06324444444444448</STX_MEAN>
+            <STX_STD_DEV>0.5753968384062216</STX_STD_DEV>
+            <STX_RES_LEVEL>4</STX_RES_LEVEL>
+            <HISTOGRAM>22086,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,282,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0</HISTOGRAM>
+            <NUM_COLORS>256</NUM_COLORS>
+            <Color_Palette_Point>
+                <SAMPLE>0.0</SAMPLE>
+                <COLOR red="0" green="0" blue="0" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>0.9052734375</SAMPLE>
+                <COLOR red="128" green="128" blue="128" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>1.810546875</SAMPLE>
+                <COLOR red="255" green="255" blue="255" alpha="255" />
+            </Color_Palette_Point>
+            <NO_DATA_COLOR red="0" green="0" blue="0" alpha="0" />
+            <HISTOGRAM_MATCHING>None</HISTOGRAM_MATCHING>
+        </Band_Statistics>
+        <Band_Statistics>
+            <BAND_INDEX>12</BAND_INDEX>
+            <STX_MIN>1.0</STX_MIN>
+            <STX_MAX>2.0</STX_MAX>
+            <STX_MEAN>1.9845777777777636</STX_MEAN>
+            <STX_STD_DEV>0.12322764371340784</STX_STD_DEV>
+            <STX_RES_LEVEL>4</STX_RES_LEVEL>
+            <HISTOGRAM>347,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,22153,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0</HISTOGRAM>
+            <NUM_COLORS>256</NUM_COLORS>
+            <Color_Palette_Point>
+                <SAMPLE>1.5</SAMPLE>
+                <COLOR red="0" green="0" blue="0" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>1.501953125</SAMPLE>
+                <COLOR red="128" green="128" blue="128" alpha="255" />
+            </Color_Palette_Point>
+            <Color_Palette_Point>
+                <SAMPLE>1.50390625</SAMPLE>
+                <COLOR red="255" green="255" blue="255" alpha="255" />
+            </Color_Palette_Point>
+            <NO_DATA_COLOR red="0" green="0" blue="0" alpha="0" />
+            <HISTOGRAM_MATCHING>None</HISTOGRAM_MATCHING>
+        </Band_Statistics>
+    </Image_Display>
+    <Image_Interpretation>
+        <Spectral_Band_Info>
+            <BAND_INDEX>0</BAND_INDEX>
+            <BAND_DESCRIPTION>Land_Cover_Type_1</BAND_DESCRIPTION>
+            <BAND_NAME>LC_Type1</BAND_NAME>
+            <BAND_RASTER_WIDTH>2400</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>2400</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint8</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>255.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>463.3127165279167,0.0,0.0,-463.3127165279165,2223901.039333,6671703.118</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+        <Spectral_Band_Info>
+            <BAND_INDEX>1</BAND_INDEX>
+            <BAND_DESCRIPTION>Land_Cover_Type_2</BAND_DESCRIPTION>
+            <BAND_NAME>LC_Type2</BAND_NAME>
+            <BAND_RASTER_WIDTH>2400</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>2400</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint8</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>255.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>463.3127165279167,0.0,0.0,-463.3127165279165,2223901.039333,6671703.118</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+        <Spectral_Band_Info>
+            <BAND_INDEX>2</BAND_INDEX>
+            <BAND_DESCRIPTION>Land_Cover_Type_3</BAND_DESCRIPTION>
+            <BAND_NAME>LC_Type3</BAND_NAME>
+            <BAND_RASTER_WIDTH>2400</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>2400</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint8</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>255.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>463.3127165279167,0.0,0.0,-463.3127165279165,2223901.039333,6671703.118</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+        <Spectral_Band_Info>
+            <BAND_INDEX>3</BAND_INDEX>
+            <BAND_DESCRIPTION>Land_Cover_Type_4</BAND_DESCRIPTION>
+            <BAND_NAME>LC_Type4</BAND_NAME>
+            <BAND_RASTER_WIDTH>2400</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>2400</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint8</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>255.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>463.3127165279167,0.0,0.0,-463.3127165279165,2223901.039333,6671703.118</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+        <Spectral_Band_Info>
+            <BAND_INDEX>4</BAND_INDEX>
+            <BAND_DESCRIPTION>Land_Cover_Type_5</BAND_DESCRIPTION>
+            <BAND_NAME>LC_Type5</BAND_NAME>
+            <BAND_RASTER_WIDTH>2400</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>2400</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint8</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>255.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>463.3127165279167,0.0,0.0,-463.3127165279165,2223901.039333,6671703.118</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+        <Spectral_Band_Info>
+            <BAND_INDEX>5</BAND_INDEX>
+            <BAND_DESCRIPTION>Land_Cover_Property_1_Assessment</BAND_DESCRIPTION>
+            <BAND_NAME>LC_Prop1_Assessment</BAND_NAME>
+            <BAND_RASTER_WIDTH>2400</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>2400</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint8</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>255.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>463.3127165279167,0.0,0.0,-463.3127165279165,2223901.039333,6671703.118</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+        <Spectral_Band_Info>
+            <BAND_INDEX>6</BAND_INDEX>
+            <BAND_DESCRIPTION>Land_Cover_Property_2_Assessment</BAND_DESCRIPTION>
+            <BAND_NAME>LC_Prop2_Assessment</BAND_NAME>
+            <BAND_RASTER_WIDTH>2400</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>2400</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint8</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>255.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>463.3127165279167,0.0,0.0,-463.3127165279165,2223901.039333,6671703.118</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+        <Spectral_Band_Info>
+            <BAND_INDEX>7</BAND_INDEX>
+            <BAND_DESCRIPTION>Land_Cover_Property_3_Assessment</BAND_DESCRIPTION>
+            <BAND_NAME>LC_Prop3_Assessment</BAND_NAME>
+            <BAND_RASTER_WIDTH>2400</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>2400</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint8</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>255.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>463.3127165279167,0.0,0.0,-463.3127165279165,2223901.039333,6671703.118</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+        <Spectral_Band_Info>
+            <BAND_INDEX>8</BAND_INDEX>
+            <BAND_DESCRIPTION>Land_Cover_Property_1</BAND_DESCRIPTION>
+            <BAND_NAME>LC_Prop1</BAND_NAME>
+            <BAND_RASTER_WIDTH>2400</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>2400</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint8</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>255.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>463.3127165279167,0.0,0.0,-463.3127165279165,2223901.039333,6671703.118</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+        <Spectral_Band_Info>
+            <BAND_INDEX>9</BAND_INDEX>
+            <BAND_DESCRIPTION>Land_Cover_Property_2</BAND_DESCRIPTION>
+            <BAND_NAME>LC_Prop2</BAND_NAME>
+            <BAND_RASTER_WIDTH>2400</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>2400</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint8</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>255.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>463.3127165279167,0.0,0.0,-463.3127165279165,2223901.039333,6671703.118</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+        <Spectral_Band_Info>
+            <BAND_INDEX>10</BAND_INDEX>
+            <BAND_DESCRIPTION>Land_Cover_Property_3</BAND_DESCRIPTION>
+            <BAND_NAME>LC_Prop3</BAND_NAME>
+            <BAND_RASTER_WIDTH>2400</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>2400</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint8</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>255.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>463.3127165279167,0.0,0.0,-463.3127165279165,2223901.039333,6671703.118</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+        <Spectral_Band_Info>
+            <BAND_INDEX>11</BAND_INDEX>
+            <BAND_DESCRIPTION>Quality_Flags</BAND_DESCRIPTION>
+            <BAND_NAME>QC</BAND_NAME>
+            <BAND_RASTER_WIDTH>2400</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>2400</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint8</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>255.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>463.3127165279167,0.0,0.0,-463.3127165279165,2223901.039333,6671703.118</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+        <Spectral_Band_Info>
+            <BAND_INDEX>12</BAND_INDEX>
+            <BAND_DESCRIPTION>Land_Water_Mask</BAND_DESCRIPTION>
+            <BAND_NAME>LW</BAND_NAME>
+            <BAND_RASTER_WIDTH>2400</BAND_RASTER_WIDTH>
+            <BAND_RASTER_HEIGHT>2400</BAND_RASTER_HEIGHT>
+            <DATA_TYPE>uint8</DATA_TYPE>
+            <SOLAR_FLUX>0.0</SOLAR_FLUX>
+            <BAND_WAVELEN>0.0</BAND_WAVELEN>
+            <BANDWIDTH>0.0</BANDWIDTH>
+            <SCALING_FACTOR>1.0</SCALING_FACTOR>
+            <SCALING_OFFSET>0.0</SCALING_OFFSET>
+            <LOG10_SCALED>false</LOG10_SCALED>
+            <NO_DATA_VALUE_USED>true</NO_DATA_VALUE_USED>
+            <NO_DATA_VALUE>255.0</NO_DATA_VALUE>
+            <IMAGE_TO_MODEL_TRANSFORM>463.3127165279167,0.0,0.0,-463.3127165279165,2223901.039333,6671703.118</IMAGE_TO_MODEL_TRANSFORM>
+        </Spectral_Band_Info>
+    </Image_Interpretation>
+    <Dataset_Sources>
+        <MDElem name="metadata">
+            <MDElem name="MPH">
+                <MDATTR name="HDFEOSVersion" type="ascii">HDFEOS_V2.19</MDATTR>
+                <MDATTR name="identifier_product_doi" type="ascii">10.5067/MODIS/MCD12Q1.061</MDATTR>
+                <MDATTR name="identifier_product_doi_authority" type="ascii">http://dx.doi.org</MDATTR>
+                <MDATTR name="_History" type="ascii">Direct read of HDF4 file through CDM library; HDF-EOS StructMetadata information was read</MDATTR>
+                <MDATTR name="HDF4_Version" type="ascii">4.2.11 (HDF Version 4.2 Release 11, February 5, 2015)</MDATTR>
+                <MDATTR name="featureType" type="ascii">GRID</MDATTR>
+            </MDElem>
+            <MDElem name="EOS">
+                <MDElem name="StructMetadata">
+                    <MDATTR name="SwathStructure" type="ascii" />
+                    <MDATTR name="PointStructure" type="ascii" />
+                    <MDElem name="GridStructure">
+                        <MDElem name="GRID_1">
+                            <MDATTR name="GridOrigin" type="ascii">HDFE_GD_UL</MDATTR>
+                            <MDATTR name="YDim" type="ascii">2400</MDATTR>
+                            <MDATTR name="Projection" type="ascii">GCTP_SNSOID</MDATTR>
+                            <MDATTR name="Dimension" type="ascii" />
+                            <MDATTR name="MergedFields" type="ascii" />
+                            <MDATTR name="XDim" type="ascii">2400</MDATTR>
+                            <MDATTR name="GridName" type="ascii">MCD12Q1</MDATTR>
+                            <MDATTR name="SphereCode" type="ascii">-1</MDATTR>
+                            <MDElem name="ProjParams">
+                                <MDATTR name="value.0" type="ascii">6371007.181000</MDATTR>
+                                <MDATTR name="value.1" type="ascii">0</MDATTR>
+                                <MDATTR name="value.2" type="ascii">0</MDATTR>
+                                <MDATTR name="value.3" type="ascii">0</MDATTR>
+                                <MDATTR name="value.4" type="ascii">0</MDATTR>
+                                <MDATTR name="value.5" type="ascii">0</MDATTR>
+                                <MDATTR name="value.6" type="ascii">0</MDATTR>
+                                <MDATTR name="value.7" type="ascii">0</MDATTR>
+                                <MDATTR name="value.8" type="ascii">0</MDATTR>
+                                <MDATTR name="value.9" type="ascii">0</MDATTR>
+                                <MDATTR name="value.10" type="ascii">0</MDATTR>
+                                <MDATTR name="value.11" type="ascii">0</MDATTR>
+                                <MDATTR name="value.12" type="ascii">0</MDATTR>
+                            </MDElem>
+                            <MDElem name="LowerRightMtrs">
+                                <MDATTR name="value.0" type="ascii">3335851.559000</MDATTR>
+                                <MDATTR name="value.1" type="ascii">5559752.598333</MDATTR>
+                            </MDElem>
+                            <MDElem name="DataField">
+                                <MDElem name="DataField_9">
+                                    <MDATTR name="DataFieldName" type="ascii">LC_Prop1</MDATTR>
+                                    <MDATTR name="DataType" type="ascii">DFNT_UINT8</MDATTR>
+                                    <MDElem name="DimList">
+                                        <MDATTR name="value.0" type="ascii">YDim</MDATTR>
+                                        <MDATTR name="value.1" type="ascii">XDim</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="DataField_7">
+                                    <MDATTR name="DataFieldName" type="ascii">LC_Prop2_Assessment</MDATTR>
+                                    <MDATTR name="DataType" type="ascii">DFNT_UINT8</MDATTR>
+                                    <MDElem name="DimList">
+                                        <MDATTR name="value.0" type="ascii">YDim</MDATTR>
+                                        <MDATTR name="value.1" type="ascii">XDim</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="DataField_8">
+                                    <MDATTR name="DataFieldName" type="ascii">LC_Prop3_Assessment</MDATTR>
+                                    <MDATTR name="DataType" type="ascii">DFNT_UINT8</MDATTR>
+                                    <MDElem name="DimList">
+                                        <MDATTR name="value.0" type="ascii">YDim</MDATTR>
+                                        <MDATTR name="value.1" type="ascii">XDim</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="DataField_1">
+                                    <MDATTR name="DataFieldName" type="ascii">LC_Type1</MDATTR>
+                                    <MDATTR name="DataType" type="ascii">DFNT_UINT8</MDATTR>
+                                    <MDElem name="DimList">
+                                        <MDATTR name="value.0" type="ascii">YDim</MDATTR>
+                                        <MDATTR name="value.1" type="ascii">XDim</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="DataField_11">
+                                    <MDATTR name="DataFieldName" type="ascii">LC_Prop3</MDATTR>
+                                    <MDATTR name="DataType" type="ascii">DFNT_UINT8</MDATTR>
+                                    <MDElem name="DimList">
+                                        <MDATTR name="value.0" type="ascii">YDim</MDATTR>
+                                        <MDATTR name="value.1" type="ascii">XDim</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="DataField_2">
+                                    <MDATTR name="DataFieldName" type="ascii">LC_Type2</MDATTR>
+                                    <MDATTR name="DataType" type="ascii">DFNT_UINT8</MDATTR>
+                                    <MDElem name="DimList">
+                                        <MDATTR name="value.0" type="ascii">YDim</MDATTR>
+                                        <MDATTR name="value.1" type="ascii">XDim</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="DataField_10">
+                                    <MDATTR name="DataFieldName" type="ascii">LC_Prop2</MDATTR>
+                                    <MDATTR name="DataType" type="ascii">DFNT_UINT8</MDATTR>
+                                    <MDElem name="DimList">
+                                        <MDATTR name="value.0" type="ascii">YDim</MDATTR>
+                                        <MDATTR name="value.1" type="ascii">XDim</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="DataField_5">
+                                    <MDATTR name="DataFieldName" type="ascii">LC_Type5</MDATTR>
+                                    <MDATTR name="DataType" type="ascii">DFNT_UINT8</MDATTR>
+                                    <MDElem name="DimList">
+                                        <MDATTR name="value.0" type="ascii">YDim</MDATTR>
+                                        <MDATTR name="value.1" type="ascii">XDim</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="DataField_6">
+                                    <MDATTR name="DataFieldName" type="ascii">LC_Prop1_Assessment</MDATTR>
+                                    <MDATTR name="DataType" type="ascii">DFNT_UINT8</MDATTR>
+                                    <MDElem name="DimList">
+                                        <MDATTR name="value.0" type="ascii">YDim</MDATTR>
+                                        <MDATTR name="value.1" type="ascii">XDim</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="DataField_3">
+                                    <MDATTR name="DataFieldName" type="ascii">LC_Type3</MDATTR>
+                                    <MDATTR name="DataType" type="ascii">DFNT_UINT8</MDATTR>
+                                    <MDElem name="DimList">
+                                        <MDATTR name="value.0" type="ascii">YDim</MDATTR>
+                                        <MDATTR name="value.1" type="ascii">XDim</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="DataField_4">
+                                    <MDATTR name="DataFieldName" type="ascii">LC_Type4</MDATTR>
+                                    <MDATTR name="DataType" type="ascii">DFNT_UINT8</MDATTR>
+                                    <MDElem name="DimList">
+                                        <MDATTR name="value.0" type="ascii">YDim</MDATTR>
+                                        <MDATTR name="value.1" type="ascii">XDim</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="DataField_13">
+                                    <MDATTR name="DataFieldName" type="ascii">LW</MDATTR>
+                                    <MDATTR name="DataType" type="ascii">DFNT_UINT8</MDATTR>
+                                    <MDElem name="DimList">
+                                        <MDATTR name="value.0" type="ascii">YDim</MDATTR>
+                                        <MDATTR name="value.1" type="ascii">XDim</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="DataField_12">
+                                    <MDATTR name="DataFieldName" type="ascii">QC</MDATTR>
+                                    <MDATTR name="DataType" type="ascii">DFNT_UINT8</MDATTR>
+                                    <MDElem name="DimList">
+                                        <MDATTR name="value.0" type="ascii">YDim</MDATTR>
+                                        <MDATTR name="value.1" type="ascii">XDim</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                            </MDElem>
+                            <MDElem name="UpperLeftPointMtrs">
+                                <MDATTR name="value.0" type="ascii">2223901.039333</MDATTR>
+                                <MDATTR name="value.1" type="ascii">6671703.118000</MDATTR>
+                            </MDElem>
+                        </MDElem>
+                    </MDElem>
+                </MDElem>
+                <MDElem name="CoreMetadata">
+                    <MDElem name="INVENTORYMETADATA">
+                        <MDElem name="MASTERGROUP">
+                            <MDElem name="ASSOCIATEDPLATFORMINSTRUMENTSENSOR">
+                                <MDElem name="ASSOCIATEDPLATFORMINSTRUMENTSENSORCONTAINER.0">
+                                    <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                    <MDElem name="ASSOCIATEDSENSORSHORTNAME">
+                                        <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">MODIS</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                    <MDElem name="ASSOCIATEDPLATFORMSHORTNAME">
+                                        <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">Terra</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                    <MDElem name="ASSOCIATEDINSTRUMENTSHORTNAME">
+                                        <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">MODIS</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="ASSOCIATEDPLATFORMINSTRUMENTSENSORCONTAINER.1">
+                                    <MDATTR name="CLASS" type="ascii">2</MDATTR>
+                                    <MDElem name="ASSOCIATEDSENSORSHORTNAME">
+                                        <MDATTR name="CLASS" type="ascii">2</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">MODIS</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                    <MDElem name="ASSOCIATEDPLATFORMSHORTNAME">
+                                        <MDATTR name="CLASS" type="ascii">2</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">Aqua</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                    <MDElem name="ASSOCIATEDINSTRUMENTSHORTNAME">
+                                        <MDATTR name="CLASS" type="ascii">2</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">MODIS</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                            </MDElem>
+                            <MDElem name="ECSDATAGRANULE">
+                                <MDElem name="REPROCESSINGPLANNED">
+                                    <MDATTR name="VALUE" type="ascii">further update is anticipated</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                                <MDElem name="REPROCESSINGACTUAL">
+                                    <MDATTR name="VALUE" type="ascii">reprocessed</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                                <MDElem name="LOCALVERSIONID">
+                                    <MDATTR name="VALUE" type="ascii">6.0.1</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                                <MDElem name="LOCALGRANULEID">
+                                    <MDATTR name="VALUE" type="ascii">MCD12Q1.A2022001.h20v03.061.2023244010811.hdf</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                                <MDElem name="DAYNIGHTFLAG">
+                                    <MDATTR name="VALUE" type="ascii">Day</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                                <MDElem name="PRODUCTIONDATETIME">
+                                    <MDATTR name="VALUE" type="ascii">2023-09-01T01:08:11.000Z</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                            </MDElem>
+                            <MDElem name="SPATIALDOMAINCONTAINER">
+                                <MDElem name="HORIZONTALSPATIALDOMAINCONTAINER">
+                                    <MDElem name="GPOLYGON">
+                                        <MDElem name="GPOLYGONCONTAINER">
+                                            <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                            <MDElem name="GRINGPOINT">
+                                                <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                                <MDElem name="GRINGPOINTLATITUDE">
+                                                    <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                                    <MDATTR name="NUM_VAL" type="ascii">4</MDATTR>
+                                                    <MDElem name="VALUE">
+                                                        <MDATTR name="value.0" type="ascii">49.748131</MDATTR>
+                                                        <MDATTR name="value.1" type="ascii">60.048838</MDATTR>
+                                                        <MDATTR name="value.2" type="ascii">59.99532</MDATTR>
+                                                        <MDATTR name="value.3" type="ascii">49.725664</MDATTR>
+                                                    </MDElem>
+                                                </MDElem>
+                                                <MDElem name="GRINGPOINTSEQUENCENO">
+                                                    <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                                    <MDATTR name="NUM_VAL" type="ascii">4</MDATTR>
+                                                    <MDElem name="VALUE">
+                                                        <MDATTR name="value.0" type="ascii">1</MDATTR>
+                                                        <MDATTR name="value.1" type="ascii">2</MDATTR>
+                                                        <MDATTR name="value.2" type="ascii">3</MDATTR>
+                                                        <MDATTR name="value.3" type="ascii">4</MDATTR>
+                                                    </MDElem>
+                                                </MDElem>
+                                                <MDElem name="GRINGPOINTLONGITUDE">
+                                                    <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                                    <MDATTR name="NUM_VAL" type="ascii">4</MDATTR>
+                                                    <MDElem name="VALUE">
+                                                        <MDATTR name="value.0" type="ascii">30.916094</MDATTR>
+                                                        <MDATTR name="value.1" type="ascii">39.925405</MDATTR>
+                                                        <MDATTR name="value.2" type="ascii">60.058971</MDATTR>
+                                                        <MDATTR name="value.3" type="ascii">46.531776</MDATTR>
+                                                    </MDElem>
+                                                </MDElem>
+                                            </MDElem>
+                                            <MDElem name="GRING">
+                                                <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                                <MDElem name="EXCLUSIONGRINGFLAG">
+                                                    <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                                    <MDATTR name="VALUE" type="ascii">N</MDATTR>
+                                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                                </MDElem>
+                                            </MDElem>
+                                        </MDElem>
+                                    </MDElem>
+                                </MDElem>
+                            </MDElem>
+                            <MDElem name="INPUTGRANULE">
+                                <MDElem name="INPUTPOINTER">
+                                    <MDATTR name="NUM_VAL" type="ascii">100</MDATTR>
+                                    <MDElem name="VALUE">
+                                        <MDATTR name="value.0" type="ascii">MCD12Q1.A2021001.h20v03.061.2022216112252.hdf</MDATTR>
+                                        <MDATTR name="value.1" type="ascii" />
+                                        <MDATTR name="value.2" type="ascii">igbp_h20v03_2022.hdf</MDATTR>
+                                        <MDATTR name="value.3" type="ascii" />
+                                        <MDATTR name="value.4" type="ascii">umd_h20v03_2022.hdf</MDATTR>
+                                        <MDATTR name="value.5" type="ascii" />
+                                        <MDATTR name="value.6" type="ascii">lai_h20v03_2022.hdf</MDATTR>
+                                        <MDATTR name="value.7" type="ascii" />
+                                        <MDATTR name="value.8" type="ascii">bgc_h20v03_2022.hdf</MDATTR>
+                                        <MDATTR name="value.9" type="ascii" />
+                                        <MDATTR name="value.10" type="ascii">pft_h20v03_2022.hdf</MDATTR>
+                                        <MDATTR name="value.11" type="ascii" />
+                                        <MDATTR name="value.12" type="ascii">prob1_h20v03_2022.hdf</MDATTR>
+                                        <MDATTR name="value.13" type="ascii" />
+                                        <MDATTR name="value.14" type="ascii">prob2_h20v03_2022.hdf</MDATTR>
+                                        <MDATTR name="value.15" type="ascii" />
+                                        <MDATTR name="value.16" type="ascii">prob3_h20v03_2022.hdf</MDATTR>
+                                        <MDATTR name="value.17" type="ascii" />
+                                    </MDElem>
+                                </MDElem>
+                            </MDElem>
+                            <MDElem name="MEASUREDPARAMETER">
+                                <MDElem name="MEASUREDPARAMETERCONTAINER">
+                                    <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                    <MDElem name="QASTATS">
+                                        <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                        <MDElem name="QAPERCENTINTERPOLATEDDATA">
+                                            <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">0</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                        <MDElem name="QAPERCENTMISSINGDATA">
+                                            <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">0</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                        <MDElem name="QAPERCENTOUTOFBOUNDSDATA">
+                                            <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">0</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                    </MDElem>
+                                    <MDElem name="QAFLAGS">
+                                        <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                        <MDElem name="AUTOMATICQUALITYFLAGEXPLANATION">
+                                            <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">To be set as 'Passed' or 'Failed' to indicate failure of PGE test.</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                        <MDElem name="AUTOMATICQUALITYFLAG">
+                                            <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">Passed</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                        <MDElem name="SCIENCEQUALITYFLAGEXPLANATION">
+                                            <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">See http://landweb.nascom.nasa.gov/cgi-bin/QA_WWW/qaFlagPage.cgi_sat</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                        <MDElem name="SCIENCEQUALITYFLAG">
+                                            <MDATTR name="VALUE" type="ascii">Not Investigated</MDATTR>
+                                            <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                    </MDElem>
+                                    <MDElem name="PARAMETERNAME">
+                                        <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">Land_Cover_Type_1</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                            </MDElem>
+                            <MDElem name="PGEVERSIONCLASS">
+                                <MDElem name="PGEVERSION">
+                                    <MDATTR name="VALUE" type="ascii">6.1.1</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                            </MDElem>
+                            <MDElem name="ADDITIONALATTRIBUTES">
+                                <MDElem name="ADDITIONALATTRIBUTESCONTAINER.0">
+                                    <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                    <MDElem name="INFORMATIONCONTENT">
+                                        <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                        <MDElem name="PARAMETERVALUE">
+                                            <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">100</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                    </MDElem>
+                                    <MDElem name="ADDITIONALATTRIBUTENAME">
+                                        <MDATTR name="CLASS" type="ascii">1</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">QAPERCENTGOODQUALITY</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="ADDITIONALATTRIBUTESCONTAINER.1">
+                                    <MDATTR name="CLASS" type="ascii">2</MDATTR>
+                                    <MDElem name="INFORMATIONCONTENT">
+                                        <MDATTR name="CLASS" type="ascii">2</MDATTR>
+                                        <MDElem name="PARAMETERVALUE">
+                                            <MDATTR name="CLASS" type="ascii">2</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">0</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                    </MDElem>
+                                    <MDElem name="ADDITIONALATTRIBUTENAME">
+                                        <MDATTR name="CLASS" type="ascii">2</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">QAPERCENTOTHERQUALITY</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="ADDITIONALATTRIBUTESCONTAINER.2">
+                                    <MDATTR name="CLASS" type="ascii">3</MDATTR>
+                                    <MDElem name="INFORMATIONCONTENT">
+                                        <MDATTR name="CLASS" type="ascii">3</MDATTR>
+                                        <MDElem name="PARAMETERVALUE">
+                                            <MDATTR name="CLASS" type="ascii">3</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">0</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                    </MDElem>
+                                    <MDElem name="ADDITIONALATTRIBUTENAME">
+                                        <MDATTR name="CLASS" type="ascii">3</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">QAPERCENTNOTPRODUCEDCLOUD</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="ADDITIONALATTRIBUTESCONTAINER.3">
+                                    <MDATTR name="CLASS" type="ascii">4</MDATTR>
+                                    <MDElem name="INFORMATIONCONTENT">
+                                        <MDATTR name="CLASS" type="ascii">4</MDATTR>
+                                        <MDElem name="PARAMETERVALUE">
+                                            <MDATTR name="CLASS" type="ascii">4</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">0</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                    </MDElem>
+                                    <MDElem name="ADDITIONALATTRIBUTENAME">
+                                        <MDATTR name="CLASS" type="ascii">4</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">QAPERCENTNOTPRODUCEDOTHER</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="ADDITIONALATTRIBUTESCONTAINER.4">
+                                    <MDATTR name="CLASS" type="ascii">5</MDATTR>
+                                    <MDElem name="INFORMATIONCONTENT">
+                                        <MDATTR name="CLASS" type="ascii">5</MDATTR>
+                                        <MDElem name="PARAMETERVALUE">
+                                            <MDATTR name="CLASS" type="ascii">5</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">20</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                    </MDElem>
+                                    <MDElem name="ADDITIONALATTRIBUTENAME">
+                                        <MDATTR name="CLASS" type="ascii">5</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">HORIZONTALTILENUMBER</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="ADDITIONALATTRIBUTESCONTAINER.5">
+                                    <MDATTR name="CLASS" type="ascii">6</MDATTR>
+                                    <MDElem name="INFORMATIONCONTENT">
+                                        <MDATTR name="CLASS" type="ascii">6</MDATTR>
+                                        <MDElem name="PARAMETERVALUE">
+                                            <MDATTR name="CLASS" type="ascii">6</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">03</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                    </MDElem>
+                                    <MDElem name="ADDITIONALATTRIBUTENAME">
+                                        <MDATTR name="CLASS" type="ascii">6</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">VERTICALTILENUMBER</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="ADDITIONALATTRIBUTESCONTAINER.6">
+                                    <MDATTR name="CLASS" type="ascii">7</MDATTR>
+                                    <MDElem name="INFORMATIONCONTENT">
+                                        <MDATTR name="CLASS" type="ascii">7</MDATTR>
+                                        <MDElem name="PARAMETERVALUE">
+                                            <MDATTR name="CLASS" type="ascii">7</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">51020003</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                    </MDElem>
+                                    <MDElem name="ADDITIONALATTRIBUTENAME">
+                                        <MDATTR name="CLASS" type="ascii">7</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">TileID</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="ADDITIONALATTRIBUTESCONTAINER.7">
+                                    <MDATTR name="CLASS" type="ascii">8</MDATTR>
+                                    <MDElem name="INFORMATIONCONTENT">
+                                        <MDATTR name="CLASS" type="ascii">8</MDATTR>
+                                        <MDElem name="PARAMETERVALUE">
+                                            <MDATTR name="CLASS" type="ascii">8</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">10.5067/MODIS/MCD12Q1.061</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                    </MDElem>
+                                    <MDElem name="ADDITIONALATTRIBUTENAME">
+                                        <MDATTR name="CLASS" type="ascii">8</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">identifier_product_doi</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                                <MDElem name="ADDITIONALATTRIBUTESCONTAINER.8">
+                                    <MDATTR name="CLASS" type="ascii">9</MDATTR>
+                                    <MDElem name="INFORMATIONCONTENT">
+                                        <MDATTR name="CLASS" type="ascii">9</MDATTR>
+                                        <MDElem name="PARAMETERVALUE">
+                                            <MDATTR name="CLASS" type="ascii">9</MDATTR>
+                                            <MDATTR name="VALUE" type="ascii">http://dx.doi.org</MDATTR>
+                                            <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                        </MDElem>
+                                    </MDElem>
+                                    <MDElem name="ADDITIONALATTRIBUTENAME">
+                                        <MDATTR name="CLASS" type="ascii">9</MDATTR>
+                                        <MDATTR name="VALUE" type="ascii">identifier_product_doi_authority</MDATTR>
+                                        <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                    </MDElem>
+                                </MDElem>
+                            </MDElem>
+                            <MDElem name="COLLECTIONDESCRIPTIONCLASS">
+                                <MDElem name="SHORTNAME">
+                                    <MDATTR name="VALUE" type="ascii">MCD12Q1</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                                <MDElem name="VERSIONID">
+                                    <MDATTR name="VALUE" type="ascii">61</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                            </MDElem>
+                            <MDElem name="RANGEDATETIME">
+                                <MDElem name="RANGEENDINGTIME">
+                                    <MDATTR name="VALUE" type="ascii">23:59:59</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                                <MDElem name="RANGEBEGINNINGTIME">
+                                    <MDATTR name="VALUE" type="ascii">00:00:00</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                                <MDElem name="RANGEBEGINNINGDATE">
+                                    <MDATTR name="VALUE" type="ascii">2022-01-01</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                                <MDElem name="RANGEENDINGDATE">
+                                    <MDATTR name="VALUE" type="ascii">2022-12-31</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                            </MDElem>
+                        </MDElem>
+                    </MDElem>
+                </MDElem>
+                <MDElem name="ArchiveMetadata">
+                    <MDElem name="ARCHIVEDMETADATA">
+                        <MDElem name="MASTERGROUP">
+                            <MDElem name="GEOANYABNORMAL">
+                                <MDATTR name="VALUE" type="ascii">False</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="PROCESSINGENVIRONMENT">
+                                <MDATTR name="VALUE" type="ascii">Linux minion7536 3.10.0-1160.95.1.el7.x86_64 #1 SMP Mon Jul 24 13:59:37 UTC 2023 x86_64 x86_64 x86_64 GNU/Linux</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="CHARACTERISTICBINSIZE">
+                                <MDATTR name="VALUE" type="ascii">463.3127165</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="SPSOPARAMETERS">
+                                <MDATTR name="VALUE" type="ascii">2669</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="GEOESTMAXRMSERROR">
+                                <MDATTR name="VALUE" type="ascii">50.0</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="BOUNDINGRECTANGLE">
+                                <MDElem name="NORTHBOUNDINGCOORDINATE">
+                                    <MDATTR name="VALUE" type="ascii">60.0</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                                <MDElem name="EASTBOUNDINGCOORDINATE">
+                                    <MDATTR name="VALUE" type="ascii">60.016667</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                                <MDElem name="SOUTHBOUNDINGCOORDINATE">
+                                    <MDATTR name="VALUE" type="ascii">50.0</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                                <MDElem name="WESTBOUNDINGCOORDINATE">
+                                    <MDATTR name="VALUE" type="ascii">31.114477</MDATTR>
+                                    <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                                </MDElem>
+                            </MDElem>
+                            <MDElem name="DESCRREVISION">
+                                <MDATTR name="VALUE" type="ascii">6.1</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="GLOBALGRIDCOLUMNS">
+                                <MDATTR name="VALUE" type="ascii">86400</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="LONGNAME">
+                                <MDATTR name="VALUE" type="ascii">MODIS/Terra+Aqua Land Cover Type Yearly L3 Global 500m SIN Grid</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="ALGORITHMPACKAGENAME">
+                                <MDATTR name="VALUE" type="ascii">MOD12Q1</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="GLOBALGRIDROWS">
+                                <MDATTR name="VALUE" type="ascii">43200</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="ALGORITHMPACKAGEACCEPTANCEDATE">
+                                <MDATTR name="VALUE" type="ascii">1998-01-01</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="DATAROWS">
+                                <MDATTR name="VALUE" type="ascii">2400</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="ALGORITHMPACKAGEMATURITYCODE">
+                                <MDATTR name="VALUE" type="ascii">LAUNCH</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="PROCESSINGCENTER">
+                                <MDATTR name="VALUE" type="ascii">MODAPS</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="NADIRDATARESOLUTION">
+                                <MDATTR name="VALUE" type="ascii">500m</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="ALGORITHMPACKAGEVERSION">
+                                <MDATTR name="VALUE" type="ascii">V2.0</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="CHARACTERISTICBINANGULARSIZE">
+                                <MDATTR name="VALUE" type="ascii">15.0</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                            <MDElem name="DATACOLUMNS">
+                                <MDATTR name="VALUE" type="ascii">2400</MDATTR>
+                                <MDATTR name="NUM_VAL" type="ascii">1</MDATTR>
+                            </MDElem>
+                        </MDElem>
+                    </MDElem>
+                </MDElem>
+            </MDElem>
+            <MDElem name="DSD">
+                <MDElem name="MCD12Q1/_HDFEOS_CRS">
+                    <MDATTR name="Projection" type="ascii">GCTP_SNSOID</MDATTR>
+                    <MDATTR name="UpperLeftPointMtrs" type="float64" elems="2">2223901.039333,6671703.118</MDATTR>
+                    <MDATTR name="LowerRightMtrs" type="float64" elems="2">3335851.559,5559752.598333</MDATTR>
+                    <MDATTR name="ProjParams" type="float64" elems="13">6371007.181,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0</MDATTR>
+                    <MDATTR name="SphereCode" type="ascii">-1</MDATTR>
+                </MDElem>
+                <MDElem name="MCD12Q1/Data_Fields/LC_Type1">
+                    <MDATTR name="long_name" type="ascii">Land_Cover_Type_1</MDATTR>
+                    <MDATTR name="Evergreen_Needleleaf_Forests" type="int8">1</MDATTR>
+                    <MDATTR name="Evergreen_Broadleaf_Forests" type="int8">2</MDATTR>
+                    <MDATTR name="Deciduous_Needleleaf_Forests" type="int8">3</MDATTR>
+                    <MDATTR name="Deciduous_Broadleaf_Forests" type="int8">4</MDATTR>
+                    <MDATTR name="Mixed_Forests" type="int8">5</MDATTR>
+                    <MDATTR name="Closed_Shrublands" type="int8">6</MDATTR>
+                    <MDATTR name="Open_Shrublands" type="int8">7</MDATTR>
+                    <MDATTR name="Woody_Savannas" type="int8">8</MDATTR>
+                    <MDATTR name="Savannas" type="int8">9</MDATTR>
+                    <MDATTR name="Grasslands" type="int8">10</MDATTR>
+                    <MDATTR name="Permanent_Wetlands" type="int8">11</MDATTR>
+                    <MDATTR name="Croplands" type="int8">12</MDATTR>
+                    <MDATTR name="Urban_and_Built-up_Lands" type="int8">13</MDATTR>
+                    <MDATTR name="Cropland_Natural_Vegetation_Mosaics" type="int8">14</MDATTR>
+                    <MDATTR name="Permanent_Snow_and_Ice" type="int8">15</MDATTR>
+                    <MDATTR name="Barren" type="int8">16</MDATTR>
+                    <MDATTR name="Water_Bodies" type="int8">17</MDATTR>
+                    <MDATTR name="Unclassified" type="int8">-1</MDATTR>
+                    <MDATTR name="valid_range" type="int8" elems="2">1,17</MDATTR>
+                    <MDATTR name="_FillValue" type="int8">-1</MDATTR>
+                </MDElem>
+                <MDElem name="MCD12Q1/Data_Fields/LC_Type2">
+                    <MDATTR name="long_name" type="ascii">Land_Cover_Type_2</MDATTR>
+                    <MDATTR name="Water_Bodies" type="int8">0</MDATTR>
+                    <MDATTR name="Evergreen_Needleleaf_Forests" type="int8">1</MDATTR>
+                    <MDATTR name="Evergreen_Broadleaf_Forests" type="int8">2</MDATTR>
+                    <MDATTR name="Deciduous_Needleleaf_Forests" type="int8">3</MDATTR>
+                    <MDATTR name="Deciduous_Broadleaf_Forests" type="int8">4</MDATTR>
+                    <MDATTR name="Mixed_Forests" type="int8">5</MDATTR>
+                    <MDATTR name="Closed_Shrublands" type="int8">6</MDATTR>
+                    <MDATTR name="Open_Shrublands" type="int8">7</MDATTR>
+                    <MDATTR name="Woody_Savannas" type="int8">8</MDATTR>
+                    <MDATTR name="Savannas" type="int8">9</MDATTR>
+                    <MDATTR name="Grasslands" type="int8">10</MDATTR>
+                    <MDATTR name="Croplands" type="int8">12</MDATTR>
+                    <MDATTR name="Urban_and_Built-up_Lands" type="int8">13</MDATTR>
+                    <MDATTR name="Barren" type="int8">15</MDATTR>
+                    <MDATTR name="Unclassified" type="int8">-1</MDATTR>
+                    <MDATTR name="valid_range" type="int8" elems="2">0,15</MDATTR>
+                    <MDATTR name="_FillValue" type="int8">-1</MDATTR>
+                </MDElem>
+                <MDElem name="MCD12Q1/Data_Fields/LC_Type3">
+                    <MDATTR name="long_name" type="ascii">Land_Cover_Type_3</MDATTR>
+                    <MDATTR name="Water_Bodies" type="int8">0</MDATTR>
+                    <MDATTR name="Grasslands" type="int8">1</MDATTR>
+                    <MDATTR name="Shrublands" type="int8">2</MDATTR>
+                    <MDATTR name="Broadleaf_Croplands" type="int8">3</MDATTR>
+                    <MDATTR name="Savannas" type="int8">4</MDATTR>
+                    <MDATTR name="Evergreen_Broadleaf_Forests" type="int8">5</MDATTR>
+                    <MDATTR name="Deciduous_Broadleaf_Forests" type="int8">6</MDATTR>
+                    <MDATTR name="Evergreen_Needleleaf_Forests" type="int8">7</MDATTR>
+                    <MDATTR name="Deciduous_Needleleaf_Forests" type="int8">8</MDATTR>
+                    <MDATTR name="Unvegetated" type="int8">9</MDATTR>
+                    <MDATTR name="Urban_and_Built-up_Lands" type="int8">10</MDATTR>
+                    <MDATTR name="Unclassified" type="int8">-1</MDATTR>
+                    <MDATTR name="valid_range" type="int8" elems="2">0,10</MDATTR>
+                    <MDATTR name="_FillValue" type="int8">-1</MDATTR>
+                </MDElem>
+                <MDElem name="MCD12Q1/Data_Fields/LC_Type4">
+                    <MDATTR name="long_name" type="ascii">Land_Cover_Type_4</MDATTR>
+                    <MDATTR name="Water_Bodies" type="int8">0</MDATTR>
+                    <MDATTR name="Evergreen_Needleleaf_Vegetation" type="int8">1</MDATTR>
+                    <MDATTR name="Evergreen_Broadleaf_Vegetation" type="int8">2</MDATTR>
+                    <MDATTR name="Deciduous_Needleleaf_Vegetation" type="int8">3</MDATTR>
+                    <MDATTR name="Deciduous_Broadleaf_Vegetation" type="int8">4</MDATTR>
+                    <MDATTR name="Annual_Broadleaf_Vegetation" type="int8">5</MDATTR>
+                    <MDATTR name="Annual_Grass_Vegetation" type="int8">6</MDATTR>
+                    <MDATTR name="Non-Vegetated_Land" type="int8">7</MDATTR>
+                    <MDATTR name="Urban_and_Built-up_Lands" type="int8">8</MDATTR>
+                    <MDATTR name="Unclassified" type="int8">-1</MDATTR>
+                    <MDATTR name="valid_range" type="int8" elems="2">0,8</MDATTR>
+                    <MDATTR name="_FillValue" type="int8">-1</MDATTR>
+                </MDElem>
+                <MDElem name="MCD12Q1/Data_Fields/LC_Type5">
+                    <MDATTR name="long_name" type="ascii">Land_Cover_Type_5</MDATTR>
+                    <MDATTR name="Water_Bodies" type="int8">0</MDATTR>
+                    <MDATTR name="Evergreen_Needleleaf_Trees" type="int8">1</MDATTR>
+                    <MDATTR name="Evergreen_Broadleaf_Trees" type="int8">2</MDATTR>
+                    <MDATTR name="Deciduous_Needleleaf_Trees" type="int8">3</MDATTR>
+                    <MDATTR name="Deciduous_Broadleaf_Trees" type="int8">4</MDATTR>
+                    <MDATTR name="Shrub" type="int8">5</MDATTR>
+                    <MDATTR name="Grass" type="int8">6</MDATTR>
+                    <MDATTR name="Cereal_Crop" type="int8">7</MDATTR>
+                    <MDATTR name="Broadleaf_Crop" type="int8">8</MDATTR>
+                    <MDATTR name="Urban_and_Built-up_Lands" type="int8">9</MDATTR>
+                    <MDATTR name="Permanent_Snow_and_Ice" type="int8">10</MDATTR>
+                    <MDATTR name="Barren" type="int8">11</MDATTR>
+                    <MDATTR name="Unclassified" type="int8">-1</MDATTR>
+                    <MDATTR name="valid_range" type="int8" elems="2">0,11</MDATTR>
+                    <MDATTR name="_FillValue" type="int8">-1</MDATTR>
+                </MDElem>
+                <MDElem name="MCD12Q1/Data_Fields/LC_Prop1_Assessment">
+                    <MDATTR name="long_name" type="ascii">Land_Cover_Property_1_Assessment</MDATTR>
+                    <MDATTR name="valid_range" type="int16" elems="2">0,100</MDATTR>
+                    <MDATTR name="_FillValue" type="int8">-1</MDATTR>
+                </MDElem>
+                <MDElem name="MCD12Q1/Data_Fields/LC_Prop2_Assessment">
+                    <MDATTR name="long_name" type="ascii">Land_Cover_Property_2_Assessment</MDATTR>
+                    <MDATTR name="valid_range" type="int16" elems="2">0,100</MDATTR>
+                    <MDATTR name="_FillValue" type="int8">-1</MDATTR>
+                </MDElem>
+                <MDElem name="MCD12Q1/Data_Fields/LC_Prop3_Assessment">
+                    <MDATTR name="long_name" type="ascii">Land_Cover_Property_3_Assessment</MDATTR>
+                    <MDATTR name="valid_range" type="int16" elems="2">0,100</MDATTR>
+                    <MDATTR name="_FillValue" type="int8">-1</MDATTR>
+                </MDElem>
+                <MDElem name="MCD12Q1/Data_Fields/LC_Prop1">
+                    <MDATTR name="long_name" type="ascii">Land_Cover_Property_1</MDATTR>
+                    <MDATTR name="Barren" type="int8">1</MDATTR>
+                    <MDATTR name="Permanent_Snow_and_Ice" type="int8">2</MDATTR>
+                    <MDATTR name="Water_Bodies" type="int8">3</MDATTR>
+                    <MDATTR name="Evergreen_Needleleaf_Forests" type="int8">11</MDATTR>
+                    <MDATTR name="Evergreen_Broadleaf_Forests" type="int8">12</MDATTR>
+                    <MDATTR name="Deciduous_Needleleaf_Forests" type="int8">13</MDATTR>
+                    <MDATTR name="Deciduous_Broadleaf_Forests" type="int8">14</MDATTR>
+                    <MDATTR name="Mixed_Broadleaf_Needleleaf_Forests" type="int8">15</MDATTR>
+                    <MDATTR name="Mixed_Broadleaf_Forests" type="int8">16</MDATTR>
+                    <MDATTR name="Open_Forests" type="int8">21</MDATTR>
+                    <MDATTR name="Sparse_Forests" type="int8">22</MDATTR>
+                    <MDATTR name="Dense_Herbaceous" type="int8">31</MDATTR>
+                    <MDATTR name="Sparse_Herbaceous" type="int8">32</MDATTR>
+                    <MDATTR name="Dense_Shrublands" type="int8">41</MDATTR>
+                    <MDATTR name="Shrubland_Grassland_Mosaics" type="int8">42</MDATTR>
+                    <MDATTR name="Sparse_Shrublands" type="int8">43</MDATTR>
+                    <MDATTR name="Unclassified" type="int8">-1</MDATTR>
+                    <MDATTR name="valid_range" type="int8" elems="2">1,43</MDATTR>
+                    <MDATTR name="_FillValue" type="int8">-1</MDATTR>
+                </MDElem>
+                <MDElem name="MCD12Q1/Data_Fields/LC_Prop2">
+                    <MDATTR name="long_name" type="ascii">Land_Cover_Property_2</MDATTR>
+                    <MDATTR name="Barren" type="int8">1</MDATTR>
+                    <MDATTR name="Permanent_Snow_and_Ice" type="int8">2</MDATTR>
+                    <MDATTR name="Water_Bodies" type="int8">3</MDATTR>
+                    <MDATTR name="Urban_and_Built-Up" type="int8">9</MDATTR>
+                    <MDATTR name="Dense_Forests" type="int8">10</MDATTR>
+                    <MDATTR name="Open_Forests" type="int8">20</MDATTR>
+                    <MDATTR name="Forest_Cropland_Mosaics" type="int8">25</MDATTR>
+                    <MDATTR name="Natural_Herbaceous" type="int8">30</MDATTR>
+                    <MDATTR name="Natural_Herbaceous_Croplands_Mosaics" type="int8">35</MDATTR>
+                    <MDATTR name="Herbaceous_Croplands" type="int8">36</MDATTR>
+                    <MDATTR name="Shrubland" type="int8">40</MDATTR>
+                    <MDATTR name="Unclassified" type="int8">-1</MDATTR>
+                    <MDATTR name="valid_range" type="int8" elems="2">1,40</MDATTR>
+                    <MDATTR name="_FillValue" type="int8">-1</MDATTR>
+                </MDElem>
+                <MDElem name="MCD12Q1/Data_Fields/LC_Prop3">
+                    <MDATTR name="long_name" type="ascii">Land_Cover_Property_3</MDATTR>
+                    <MDATTR name="Barren" type="int8">1</MDATTR>
+                    <MDATTR name="Permanent_Snow_and_Ice" type="int8">2</MDATTR>
+                    <MDATTR name="Water_Bodies" type="int8">3</MDATTR>
+                    <MDATTR name="Dense_Forests" type="int8">10</MDATTR>
+                    <MDATTR name="Open_Forests" type="int8">20</MDATTR>
+                    <MDATTR name="Woody_Wetlands" type="int8">27</MDATTR>
+                    <MDATTR name="Grasslands" type="int8">30</MDATTR>
+                    <MDATTR name="Shrublands" type="int8">40</MDATTR>
+                    <MDATTR name="Herbaceous_Wetlands" type="int8">50</MDATTR>
+                    <MDATTR name="Tundra" type="int8">51</MDATTR>
+                    <MDATTR name="Unclassified" type="int8">-1</MDATTR>
+                    <MDATTR name="valid_range" type="int8" elems="2">1,51</MDATTR>
+                    <MDATTR name="_FillValue" type="int8">-1</MDATTR>
+                </MDElem>
+                <MDElem name="MCD12Q1/Data_Fields/QC">
+                    <MDATTR name="long_name" type="ascii">Quality_Flags</MDATTR>
+                    <MDATTR name="valid_range" type="int8" elems="2">0,10</MDATTR>
+                    <MDATTR name="_FillValue" type="int8">-1</MDATTR>
+                </MDElem>
+                <MDElem name="MCD12Q1/Data_Fields/LW">
+                    <MDATTR name="long_name" type="ascii">Land_Water_Mask</MDATTR>
+                    <MDATTR name="valid_range" type="int8" elems="2">1,2</MDATTR>
+                    <MDATTR name="_FillValue" type="int8">-1</MDATTR>
+                </MDElem>
+            </MDElem>
+        </MDElem>
+    </Dataset_Sources>
+</Dimap_Document>

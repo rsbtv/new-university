@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SAGA_METADATA>
+  <DATABASE>
+    <FIELDS>
+      <FIELD TYPE="INTEGER">LINE_ID</FIELD>
+      <FIELD TYPE="INTEGER">ID</FIELD>
+      <FIELD TYPE="DOUBLE">DIST</FIELD>
+      <FIELD TYPE="DOUBLE">DIST_SURF</FIELD>
+      <FIELD TYPE="DOUBLE">X</FIELD>
+      <FIELD TYPE="DOUBLE">Y</FIELD>
+      <FIELD TYPE="DOUBLE">Z</FIELD>
+      <FIELD TYPE="DOUBLE">cutforsaga</FIELD>
+    </FIELDS>
+  </DATABASE>
+  <SOURCE></SOURCE>
+  <HISTORY saga-version="7.8.2">
+    <TOOL library="ta_profiles" id="4" name="Profiles from Lines">
+      <OPTION type="grid_system" id="PARAMETERS_GRID_SYSTEM" name="Grid System">
+        <CELLSIZE>0.0083333333</CELLSIZE>
+        <XMIN>60.0040277777</XMIN>
+        <XMAX>89.99569432440001</XMAX>
+        <YMIN>50.0040277777</YMIN>
+        <YMAX>69.99569436440001</YMAX>
+      </OPTION>
+      <OPTION type="table_field" id="NAME" name="Name" index="1">name</OPTION>
+      <OPTION type="boolean" id="SPLIT" name="Each Line as new Profile">true</OPTION>
+      <INPUT type="grid" id="DEM" name="DEM" system="PARAMETERS_GRID_SYSTEM">
+        <FILE>C:\Users\79021\Desktop\ЦМР\7\cutforsaga.sgrd</FILE>
+      </INPUT>
+      <INPUT_LIST type="grid_list" id="VALUES" name="Values" system="PARAMETERS_GRID_SYSTEM">
+        <INPUT type="grid_list" id="VALUES" name="Values" system="PARAMETERS_GRID_SYSTEM">
+          <FILE>C:\Users\79021\Desktop\ЦМР\7\cutforsaga.sgrd</FILE>
+        </INPUT>
+      </INPUT_LIST>
+      <INPUT type="shapes" id="LINES" name="Lines">
+        <FILE>C:\Users\79021\Desktop\ЦМР\7\lineforsaga.shp</FILE>
+      </INPUT>
+      <OUTPUT type="shapes_list" id="PROFILES" name="Profiles">cutforsaga [Profile KL]</OUTPUT>
+    </TOOL>
+  </HISTORY>
+  <FILE></FILE>
+  <DESCRIPTION></DESCRIPTION>
+  <PROJECTION>
+    <OGC_WKT>GEOGCS["GCS_WGS_1984",DATUM["D_WGS_1984",SPHEROID["WGS_1984",6378137.0,298.257223563]],PRIMEM["Greenwich",0.0],UNIT["Degree",0.0174532925199433]]
+</OGC_WKT>
+    <PROJ4>+proj=longlat +a=6378137.000000 +b=6356752.314245 +no_defs</PROJ4>
+    <EPSG>-1</EPSG>
+  </PROJECTION>
+</SAGA_METADATA>

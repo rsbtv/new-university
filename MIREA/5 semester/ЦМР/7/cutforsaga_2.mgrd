@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SAGA_METADATA>
+  <DATABASE></DATABASE>
+  <SOURCE></SOURCE>
+  <HISTORY saga-version="7.8.2">
+    <TOOL library="grid_tools" id="31" name="Clip Grids">
+      <OPTION type="grid_system" id="PARAMETERS_GRID_SYSTEM" name="Grid System">
+        <CELLSIZE>0.0083333333</CELLSIZE>
+        <XMIN>82.6123610206</XMIN>
+        <XMAX>89.26236099400001</XMAX>
+        <YMIN>50.7706944413</YMIN>
+        <YMAX>55.4456944226</YMAX>
+      </OPTION>
+      <OPTION type="choice" id="EXTENT" name="Extent" index="0">user defined</OPTION>
+      <OPTION type="double" id="XMIN" name="Left">82.612361</OPTION>
+      <OPTION type="double" id="XMAX" name="Right">89.262361</OPTION>
+      <OPTION type="double" id="YMIN" name="Bottom">50.770694</OPTION>
+      <OPTION type="double" id="YMAX" name="Top">55.445694</OPTION>
+      <OPTION type="integer" id="NX" name="Columns">799</OPTION>
+      <OPTION type="integer" id="NY" name="Rows">562</OPTION>
+      <OPTION type="double" id="BUFFER" name="Buffer">0.000000</OPTION>
+      <INPUT_LIST type="grid_list" id="GRIDS" name="Grids" system="PARAMETERS_GRID_SYSTEM">
+        <INPUT type="grid_list" id="GRIDS" name="Grids" system="PARAMETERS_GRID_SYSTEM"/>
+      </INPUT_LIST>
+      <OUTPUT type="grid_list" id="CLIPPED" name="Clipped Grids">cutforsaga</OUTPUT>
+    </TOOL>
+  </HISTORY>
+  <FILE></FILE>
+  <DESCRIPTION></DESCRIPTION>
+  <PROJECTION>
+    <OGC_WKT>GEOGCS["GCS_WGS_1984",DATUM["D_WGS_1984",SPHEROID["WGS_1984",6378137.0,298.257223563]],PRIMEM["Greenwich",0.0],UNIT["Degree",0.0174532925199433]]
+</OGC_WKT>
+    <PROJ4>+proj=longlat +a=6378137.000000 +b=6356752.314245 +no_defs</PROJ4>
+    <EPSG>-1</EPSG>
+  </PROJECTION>
+</SAGA_METADATA>

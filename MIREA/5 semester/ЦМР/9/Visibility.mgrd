@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SAGA_METADATA>
+  <DATABASE></DATABASE>
+  <SOURCE></SOURCE>
+  <HISTORY saga-version="7.8.2">
+    <TOOL library="ta_lighting" id="6" name="Visibility (points)">
+      <OPTION type="grid_system" id="PARAMETERS_GRID_SYSTEM" name="Grid System">
+        <CELLSIZE>0.0083333333</CELLSIZE>
+        <XMIN>60.0040277777</XMIN>
+        <XMAX>89.99569432440001</XMAX>
+        <YMIN>50.0040277777</YMIN>
+        <YMAX>69.99569436440001</YMAX>
+      </OPTION>
+      <OPTION type="table_field" id="FIELD_HEIGHT" name="Height" index="1">h</OPTION>
+      <OPTION type="choice" id="METHOD" name="Unit" index="0">Visibility</OPTION>
+      <INPUT type="grid" id="ELEVATION" name="Elevation" system="PARAMETERS_GRID_SYSTEM">
+        <FILE>C:\Users\79021\Desktop\ЦМР\9\forsaga.sgrd</FILE>
+      </INPUT>
+      <INPUT type="shapes" id="POINTS" name="Points">
+        <FILE>C:\Users\79021\Desktop\ЦМР\9\point.shp</FILE>
+      </INPUT>
+      <OUTPUT type="grid" id="VISIBILITY" name="Visibility">Visibility</OUTPUT>
+    </TOOL>
+  </HISTORY>
+  <FILE></FILE>
+  <DESCRIPTION></DESCRIPTION>
+  <PROJECTION>
+    <OGC_WKT>GEOGCS["GCS_WGS_1984",DATUM["D_WGS_1984",SPHEROID["WGS_1984",6378137.0,298.257223563]],PRIMEM["Greenwich",0.0],UNIT["Degree",0.0174532925199433]]
+</OGC_WKT>
+    <PROJ4>+proj=longlat +a=6378137.000000 +b=6356752.314245 +no_defs</PROJ4>
+    <EPSG>-1</EPSG>
+  </PROJECTION>
+</SAGA_METADATA>

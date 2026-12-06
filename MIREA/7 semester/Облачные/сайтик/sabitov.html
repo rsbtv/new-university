@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Сабитов Сайт</title>
+  <meta charset="UTF-8">
+  <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU&amp;apikey=59569e58-b633-4f53-ad85-196a340a1387" type="text/javascript"></script>
+  <style>
+    body {
+      display: flex;
+      margin: 0;
+    }
+
+    #mapContainer {
+      height: 100vh;
+      width: 180vh;
+    }
+
+    #controlPanel {
+      flex: 1;
+      margin-left: 20px;
+      margin-right: 20px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    button {
+      padding: 10px;
+      font-size: 1.5rem;
+      cursor: pointer;
+      margin: 10px 0;
+      width: 100%;
+    }
+
+    #fileUpload {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="mapContainer"></div>
+
+  <div id="controlPanel">
+    <input type="file" id="fileUpload" accept=".geojson" onchange="handleGeoJSONImport(this)">
+    <button onclick="initiateLineDrawing()">Создать линию</button>
+    <button onclick="initiatePolygonDrawing()">Создать полигон</button>
+    <button onclick="resetMap()">Очистить карту</button>
+    <button id="exportButton" onclick="exportToGeoJSON()">Экспорт в GeoJSON</button>
+    <button onclick="document.getElementById('fileUpload').click()">Импорт в GeoJSON</button>
+  </div>
+
+  <script>
+    ymaps.ready(initializeMap);
+    var mapInstance;
+    var markers = [];
+    var drawnLines = [];
+    var drawnPolygons = [];
+    var markerCounter = 1;
+    var lineCoordinates = [];
+    var activeLine;
+    var lineVertexMarkers = [];
+    var polygonCoordinates = [];
+    var activePolygon;
+    var polygonVertexMarkers = [];
+
+    function initializeMap() {
+      mapInstance = new ymaps.Map('mapContainer', {
+        center: [50.0, 0.0],
+        zoom: 7
+      });
+
+      mapInstance.events.add('click', function (event) {
+        if (isLineDrawing) {
+          addPointToLine(event.get('coords'));
+        } else if (isPolygonDrawing) {
+          addPointToPolygon(event.get('coords'));
+        } else {
+          addMarker(event.get('coords'));
+        }
+      });
+
+      mapInstance.geoObjects.events.add('contextmenu', (event) => {
+        let selectedObject = event.get('target');
+        if (selectedObject) {
+          let confirmDeletion = confirm("Удалить данный объект?");
+          if (confirmDeletion) {
+            if (selectedObject instanceof ymaps.Placemark) {
+              deleteMarker(selectedObject);
+            } else if (selectedObject instanceof ymaps.Polyline) {
+              deleteLine(selectedObject);
+            } else if (selectedObject instanceof ymaps.Polygon) {
+              deletePolygon(selectedObject);
+            }
+          }
+        }
+      });
+    }
+
+    var isLineDrawing = false;
+    var isPolygonDrawing = false;
+
+    function resetMap() {
+      mapInstance.geoObjects.removeAll();
+      markers = [];
+      drawnLines = [];
+      drawnPolygons = [];
+      markerCounter = 1;
+      lineCoordinates = [];
+      isLineDrawing = false;
+      lineVertexMarkers = [];
+      polygonCoordinates = [];
+      isPolygonDrawing = false;
+      polygonVertexMarkers = [];
+    }
+
+    function exportToGeoJSON() {
+      const geoJSONOutput = {
+        type: "FeatureCollection",
+        features: []
+      };
+      markers.forEach((marker) => {
+        const coords = marker.geometry.getCoordinates();
+        geoJSONOutput.features.push({
+          type: "Feature",
+          geometry: {
+            type: "Point",
+            coordinates: [coords[1], coords[0]]
+          },
+          properties: {}
+        });
+      });
+
+      drawnLines.forEach((line) => {
+        const coords = line.geometry.getCoordinates().map(coord => [coord[1], coord[0]]);
+        geoJSONOutput.features.push({
+          type: "Feature",
+          geometry: {
+            type: "LineString",
+            coordinates: coords
+          },
+          properties: {}
+        });
+      });
+
+      drawnPolygons.forEach((polygon) => {
+        const coords = polygon.geometry.getCoordinates()[0].map(coord => [coord[1], coord[0]]);
+        geoJSONOutput.features.push({
+          type: "Feature",
+          geometry: {
+            type: "Polygon",
+            coordinates: [coords]
+          },
+          properties: {}
+        });
+      });
+      const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(geoJSONOutput));
+      const downloadLink = document.createElement('a');
+      downloadLink.setAttribute("href", dataStr);
+      downloadLink.setAttribute("download", "mapData.geojson");
+      document.body.appendChild(downloadLink);
+      downloadLink.click();
+      downloadLink.remove();
+    }
+
+    function handleGeoJSONImport(input) {
+      let file = input.files[0];
+      let reader = new FileReader();
+
+      reader.onload = function(event) {
+        try {
+          let geojsonData = JSON.parse(event.target.result);
+          geojsonData.features.forEach((feature) => {
+            addGeoObjectToMap(feature);
+          });
+
+          alert("Успешный импорт");
+        } catch (error) {
+          alert('Ошибка при загрузке файла: ' + error.message);
+        }
+      };
+
+      reader.readAsText(file);
+    }
+
+    function addGeoObjectToMap(feature, index) {
+      let geometry = feature.geometry;
+      let coordinates = geometry.coordinates;
+      let editableObject;
+      let type = geometry.type;
+
+      try {
+        if (type === "Point") {
+          editableObject = createEditableMarker(coordinates);
+        } else if (type === "LineString") {
+          editableObject = createEditableLine(coordinates);
+        } else if (type === "Polygon") {
+          editableObject = createEditablePolygon(coordinates);
+        }
+
+        if (editableObject) {
+          mapInstance.geoObjects.add(editableObject);
+          editableObjects.push(editableObject);
+          addGeometryToTable(index + 1, type, coordinates, editableObject);
+        }
+      } catch (error) {
+        console.error("Ошибка при создании объекта:", error, feature);
+      }
+    }
+
+    function createEditableMarker(coords) {
+      let marker = new ymaps.Placemark(coords, {});
+      addGeoObject(marker, 'Точка', coords);
+      return marker;
+    }
+
+    function addGeoObject(object, type, coords) {
+      mapInstance.geoObjects.add(object);
+      allObjects.push({object: object, type: type, coords: coords});
+      addPointToTable(allObjects.length, type, coords);
+      markerCounter++;
+    }
+
+    function addMarker(coords) {
+      var marker = new ymaps.Placemark(coords, {}, {
+        draggable: true
+      });
+      mapInstance.geoObjects.add(marker);
+      markers.push(marker);
+      addPointToTable(markerCounter, 'Точка', coords);
+      marker.events.add('dragend', function (e) {
+        updateMarkerCoords(e.get('target').geometry.getCoordinates(), marker);
+      });
+      markerCounter++;
+    }
+
+    function deleteMarker(markerToRemove) {
+      markers = markers.filter(marker => marker !== markerToRemove);
+      mapInstance.geoObjects.remove(markerToRemove);
+      refreshTable();
+    }
+
+    function deleteLine(lineToRemove) {
+      drawnLines = drawnLines.filter(line => line !== lineToRemove);
+      mapInstance.geoObjects.remove(lineToRemove);
+    }
+
+    function deletePolygon(polygonToRemove) {
+      mapInstance.geoObjects.remove(polygonToRemove);
+    }
+
+    function refreshTable() {
+      document.getElementById('coordinates-table').innerHTML = '';
+      markers.forEach((marker, index) => addPointToTable(index + 1, 'Точка', marker.geometry.getCoordinates()));
+    }
+
+    function createEditableLine(coords) {
+      let lineCoords = coords.map(c => [c[1], c[0]]);
+      var line = new ymaps.Polyline(lineCoords, {}, {
+        strokeColor: '#0000FF',
+        strokeWidth: 2 
+      });
+      mapInstance.geoObjects.add(line);
+      line.editor.startEditing();
+      drawnLines.push(line);
+    }
+
+    function createEditablePolygon(coords) {
+      let polygonCoords = coords[0].map(c => [c[1], c[0]]);
+      let polygon = new ymaps.Polygon([polygonCoords], {}, {
+        strokeColor: '#FF0000',
+        strokeWidth: 2,
+        fillColor: '#00FF00',
+        fillOpacity: 0.5
+      });
+      mapInstance.geoObjects.add(polygon);
+      polygon.editor.startEditing();
+      drawnPolygons.push(polygon);
+    }
+
+    function initiateLineDrawing() {
+      var line = new ymaps.Polyline([], {}, {
+        strokeColor: '#0000FF',
+        strokeWidth: 2 
+      });
+      mapInstance.geoObjects.add(line);
+      line.editor.startEditing();
+      line.editor.startDrawing();
+      drawnLines.push(line);
+    }
+
+    function initiatePolygonDrawing() {
+      activePolygon = new ymaps.GeoObject({
+        geometry: {
+          type: "Polygon",
+          coordinates: []
+        }
+      });
+      activePolygon.events.add('contextmenu', (e) => {
+        deletePolygon(activePolygon);
+      });
+      mapInstance.geoObjects.add(activePolygon);
+      activePolygon.editor.startDrawing();
+      drawnPolygons.push(activePolygon);
+    }
+
+    function updateMarkerCoords(newCoords, marker) {
+      marker.events.add('dragend', function (e) {
+        var newCoords = e.get('target').geometry.getCoordinates();
+        coordsCell.textContent = newCoords[0].toFixed(6) + ', ' + newCoords[1].toFixed(6);
+      });
+      var tableRows = document.getElementById('coordinates-table').querySelectorAll('tr');
+      for (var i = 0; i < tableRows.length; i++) {
+        var coordsCell = tableRows[i].querySelector('td:nth-child(3)');
+        if (coordsCell.textContent.startsWith(newCoords[0].toFixed(6) + ', ' + newCoords[1].toFixed(6))) {
+          coordsCell.textContent = newCoords[0].toFixed(6) + ', ' + newCoords[1].toFixed(6);
+          break;
+        }
+      }
+    }
+
+    function updateLineCoords(newCoords, line) {
+      var coordsStr = newCoords.map(function(coord) {
+        return coord[0].toFixed(6) + ', ' + coord[1].toFixed(6);
+      }).join('; ');
+      var tableRows = document.getElementById('coordinates-table').querySelectorAll('tr');
+      for (var i = 0; i < tableRows.length; i++) {
+        var coordsCell = tableRows[i].querySelector('td:nth-child(3)');
+        if (coordsCell.textContent === coordsStr) {
+          coordsCell.textContent = coordsStr;
+          break;
+        }
+      }
+    }
+
+    function updatePolygonVertexMarkers() {
+      polygonVertexMarkers.forEach(function(marker) {
+        mapInstance.geoObjects.remove(marker);
+      });
+    }
+
+    polygonCoordinates.forEach(function(coords, index) {
+      var marker = new ymaps.Placemark(coords, {
+        hintContent: 'Вершина ' + (index + 1)
+      }, {
+        draggable: true,
+      });
+      mapInstance.geoObjects.add(marker);
+      polygonVertexMarkers.push(marker);
+
+      marker.events.add('dragend', function(e) {
+        var newCoords = e.get('target').geometry.getCoordinates();
+        polygonCoordinates[index] = newCoords;
+        if (activePolygon) {
+          mapInstance.geoObjects.remove(activePolygon);
+          activePolygon = new ymaps.Polygon(polygonCoordinates, {
+            strokeColor: '#FF0000',
+            strokeWidth: 4,
+            fillColor: '#00FF00',
+            fillOpacity: 0.3
+          });
+          mapInstance.geoObjects.add(activePolygon);
+        }
+        updatePolygonCoords(polygonCoordinates, activePolygon);
+      });
+    });
+  </script>
+
+</body>
+</html>
