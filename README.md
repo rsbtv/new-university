@@ -31,5 +31,5 @@
 - `MIREA/7 semester/Программирование/` — скрипты QGIS (`add_parity_field.py`, `move_points_to_next_square.py`, `classify_points_by_squares.py`) и плагин `two_plugins_in_one` (QGIS)
 - `MIREA/3 semester/Programming (Karpov)/graphic_editor/` — учебный Qt-редактор (C++)
 - `MIIGAIK/1 semester/Programming (Streltsov)/Office_Tweaks/` — утилиты конвертации Office (python)
-- История коммитов намеренно не переписывалась через force-push; репозиторий слит в `main` squash-слиянием (PR #1), при этом ветки, державшие тяжёлые объекты (~17 ГБ), удалены — недостижимые объекты на GitHub собираются автоматически (GC)
+- История коммитов намеренно не переписывалась через force-push; репозиторий слит в `main` squash-слиянием (squash-слияние очищенной ветки), при этом ветки, державшие тяжёлые объекты (~17 ГБ), удалены — недостижимые объекты на GitHub собираются автоматически (GC)
 - Бинарные форматы (`*.gpkg`, `*.blend`, `*.docx` …) помечены `binary` в `.gitattributes`
