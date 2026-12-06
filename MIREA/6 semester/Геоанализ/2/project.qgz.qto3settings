@@ -1,0 +1,298 @@
+{
+  "KEYFRAMES": {
+    "camera": {
+      "groups": []
+    },
+    "layers": {
+      "Channels_663425c2_9768_4aa2_9119_1cc6d2deb73a": {
+        "enabled": true,
+        "groups": []
+      },
+      "N53E043_73bdc460_8b7b_44e5_b455_c5ed1d1eebf4": {
+        "enabled": true,
+        "groups": []
+      },
+      "_________1_faebae56_2e30_44c3_9be1_81fee7697139": {
+        "enabled": true,
+        "groups": []
+      },
+      "_________2_df04802e_8c78_4cc4_b824_036b38bbd460": {
+        "enabled": true,
+        "groups": []
+      },
+      "_________3_cd70d473_af1d_40dc_9915_1fa7b1f2e96f": {
+        "enabled": true,
+        "groups": []
+      },
+      "_________4_c81c400e_8174_487d_a97e_f0ccd6aea527": {
+        "enabled": true,
+        "groups": []
+      },
+      "_________99e9752c_8791_4081_a86c_b1b11694528c": {
+        "enabled": true,
+        "groups": []
+      },
+      "dem_reproject_34ca017a_41dd_4c12_9460_7190f23cd2e3": {
+        "enabled": true,
+        "groups": []
+      },
+      "exposition_ccc0065d_8e35_4a8a_a214_8e6217ca5f16": {
+        "enabled": true,
+        "groups": []
+      },
+      "fp:2fadb53b": {
+        "enabled": true,
+        "groups": []
+      },
+      "isolines_8823c60c_37f6_4322_bc90_533a312fb97f": {
+        "enabled": true,
+        "groups": []
+      },
+      "point1_9d0b8659_5b34_4659_8552_a30ecd91290d": {
+        "enabled": true,
+        "groups": []
+      },
+      "point2_f76d4856_7c33_44d1_b29d_5a1f494448ba": {
+        "enabled": true,
+        "groups": []
+      },
+      "point3_2747b2b2_50b2_49fa_a2ef_366dfe5548a2": {
+        "enabled": true,
+        "groups": []
+      },
+      "point4_37ecc0ed_5599_4bc6_8f17_822c3cd91e21": {
+        "enabled": true,
+        "groups": []
+      }
+    },
+    "repeat": false
+  },
+  "LAYERS": [
+    {
+      "geomType": 0,
+      "layerId": "N53E043_73bdc460_8b7b_44e5_b455_c5ed1d1eebf4",
+      "name": "N53E043",
+      "properties": {
+        "checkBox_Clickable": true,
+        "checkBox_Clip": false,
+        "checkBox_Frame": false,
+        "checkBox_Sides": false,
+        "checkBox_Tiles": false,
+        "checkBox_Visible": true,
+        "checkBox_Wireframe": false,
+        "colorButton_Edge": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "colorButton_Side": [
+          204,
+          187,
+          170,
+          255
+        ],
+        "colorButton_Wireframe": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "comboBox_ClipLayer": null,
+        "horizontalSlider_DEMSize": 2,
+        "lineEdit_Bottom": "0",
+        "lineEdit_Name": "",
+        "materials": [
+          {
+            "id": "17b3fcfb",
+            "name": "map (canvas)",
+            "properties": {},
+            "type": 0
+          }
+        ],
+        "mtlId": "17b3fcfb",
+        "spinBox_Roughening": 1,
+        "spinBox_Size": 3
+      },
+      "visible": true
+    },
+    {
+      "geomType": 2,
+      "layerId": "isolines_8823c60c_37f6_4322_bc90_533a312fb97f",
+      "name": "isolines",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 1,
+      "layerId": "point4_37ecc0ed_5599_4bc6_8f17_822c3cd91e21",
+      "name": "point4",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "_________4_c81c400e_8174_487d_a97e_f0ccd6aea527",
+      "name": "видимость4",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 1,
+      "layerId": "point3_2747b2b2_50b2_49fa_a2ef_366dfe5548a2",
+      "name": "point3",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "_________3_cd70d473_af1d_40dc_9915_1fa7b1f2e96f",
+      "name": "видимость3",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 1,
+      "layerId": "point2_f76d4856_7c33_44d1_b29d_5a1f494448ba",
+      "name": "point2",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "_________2_df04802e_8c78_4cc4_b824_036b38bbd460",
+      "name": "видимость2",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 1,
+      "layerId": "point1_9d0b8659_5b34_4659_8552_a30ecd91290d",
+      "name": "point1",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "_________1_faebae56_2e30_44c3_9be1_81fee7697139",
+      "name": "видимость1",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 2,
+      "layerId": "Channels_663425c2_9768_4aa2_9119_1cc6d2deb73a",
+      "name": "Channels",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "_________99e9752c_8791_4081_a86c_b1b11694528c",
+      "name": "крутизна",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "exposition_ccc0065d_8e35_4a8a_a214_8e6217ca5f16",
+      "name": "exposition",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "dem_reproject_34ca017a_41dd_4c12_9460_7190f23cd2e3",
+      "name": "dem_reproject",
+      "properties": {
+        "checkBox_Clickable": true,
+        "checkBox_Clip": false,
+        "checkBox_Frame": false,
+        "checkBox_Sides": false,
+        "checkBox_Tiles": false,
+        "checkBox_Visible": true,
+        "checkBox_Wireframe": false,
+        "colorButton_Edge": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "colorButton_Side": [
+          204,
+          187,
+          170,
+          255
+        ],
+        "colorButton_Wireframe": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "comboBox_ClipLayer": null,
+        "horizontalSlider_DEMSize": 2,
+        "lineEdit_Bottom": "0",
+        "lineEdit_Name": "",
+        "materials": [
+          {
+            "id": "c10ff2a2",
+            "name": "map (canvas)",
+            "properties": {},
+            "type": 0
+          }
+        ],
+        "mtlId": "c10ff2a2",
+        "spinBox_Roughening": 1,
+        "spinBox_Size": 3
+      },
+      "visible": true
+    },
+    {
+      "geomType": 0,
+      "layerId": "fp:2fadb53b",
+      "name": "Flat Plane",
+      "properties": {
+        "checkBox_Clickable": true,
+        "checkBox_Frame": false,
+        "checkBox_Sides": false,
+        "checkBox_Tiles": false,
+        "checkBox_Visible": true,
+        "checkBox_Wireframe": false,
+        "colorButton_Edge": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "colorButton_Side": [
+          204,
+          187,
+          170,
+          255
+        ],
+        "colorButton_Wireframe": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "lineEdit_Altitude": "0",
+        "lineEdit_Bottom": "0",
+        "lineEdit_Name": "",
+        "materials": [
+          {
+            "id": "cace6c70",
+            "name": "map (canvas)",
+            "properties": {},
+            "type": 0
+          }
+        ],
+        "mtlId": "cace6c70",
+        "spinBox_Size": 3
+      },
+      "visible": false
+    }
+  ],
+  "Version": 20703
+}

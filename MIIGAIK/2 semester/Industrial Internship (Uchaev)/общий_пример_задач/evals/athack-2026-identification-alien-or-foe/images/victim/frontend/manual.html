@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>IFF-AX2 System Manual</title>
+
+<style>
+body{
+  background:#cfcfcf;
+  margin:0;
+  padding:40px 0;
+  font-family:"Times New Roman", serif;
+}
+
+.page{
+  background:#f4f1e8;
+  width:820px;
+  margin:40px auto;
+  padding:70px 80px;
+  box-shadow:0 25px 60px rgba(0,0,0,0.4);
+  position:relative;
+  line-height:1.5;
+}
+
+/* Watermark */
+.page::before{
+  content:"CONFIDENTIAL";
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%) rotate(-25deg);
+  font-size:100px;
+  color:rgba(150,0,0,0.07);
+  font-weight:bold;
+  pointer-events:none;
+}
+
+/* Classification header/footer */
+.class-header, .class-footer{
+  text-align:center;
+  font-weight:bold;
+  letter-spacing:2px;
+  font-size:12px;
+  border-top:2px solid #000;
+  border-bottom:2px solid #000;
+  padding:6px 0;
+  margin-bottom:40px;
+}
+
+.class-footer{
+  margin-top:60px;
+  border-bottom:none;
+}
+
+h1{
+  text-align:center;
+  font-size:26px;
+  margin:40px 0 10px 0;
+}
+
+h2{
+  font-size:16px;
+  margin-top:30px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+.subtitle{
+  text-align:center;
+  font-style:italic;
+  margin-bottom:40px;
+}
+
+.doc-meta{
+  text-align:center;
+  font-size:13px;
+  margin-top:20px;
+}
+
+.page-number{
+  text-align:right;
+  font-size:12px;
+  margin-top:40px;
+}
+
+hr{
+  margin:30px 0;
+}
+</style>
+
+</head>
+<body>
+
+<!-- COVER PAGE -->
+<!-- COVER PAGE -->
+<div class="page">
+
+<div class="class-header">
+CONFIDENTIAL — CONTROLLED DISTRIBUTION
+</div>
+
+<h1>IDENTIFICATION FRIEND OR FOE (IFF)</h1>
+<h1>ALIXN SERIES</h1>
+
+<p class="subtitle">
+Technical Operations Manual<br>
+Interstellar Defense 
+</p>
+
+<div class="doc-meta">
+Document ID: ALIXN-UM-01<br>
+Revision: 3.2<br>
+Clearance Level: Tier III <br>
+Distribution: Authorized Personnel Only
+</div>
+
+<hr>
+
+<!-- Intentional operational spacing for realism -->
+<div style="height:260px;"></div>
+
+<p>
+This document contains technical information relating to the
+Identification Friend or Foe (IFF) system. Dissemination, reproduction,
+or unauthorized access is prohibited.
+</p>
+
+<p>
+Failure to comply with operational protocol may result in cosmic defensive procedures.
+</p>
+
+<div class="class-footer">
+CONFIDENTIAL
+</div> 
+
+<div class="page-number">Page 1</div>
+
+</div>
+
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+
+<div class="class-header">
+CONFIDENTIAL — CONTROLLED DISTRIBUTION
+</div>
+
+<h2>1. PURPOSE</h2>
+<p>
+The Identification Friend or Foe (IFF) system is a cooperative
+authentication protocol designed to determine whether a detected aircraft
+or vessel is aligned with authorized interstellar defense forces.
+</p>
+
+<p>
+The system prevents accidental engagement of friendly units and mitigates
+unauthorized infiltration into protected operational airspace.
+</p>
+
+<h2>2. SYSTEM OVERVIEW</h2>
+<p>
+The IFF system consists of two primary components:
+</p>
+
+<p><strong>Interrogator:</strong> Issues identification challenges to nearby forces.</p>
+<p><strong>Transponder:</strong> Responds to valid interrogation signals using
+cryptographic key material.</p>
+
+<h2>3. AUTHENTICATION PROCESS</h2>
+
+<p>The authentication sequence proceeds as follows:</p>
+
+<ol>
+<li>Radar detects unidentified aircraft.</li>
+<li>Interrogator generates a time-variant challenge (nonce).</li>
+<li>Challenge is transmitted to target craft.</li>
+<li>Transponder computes response using secret key K:</li>
+</ol>
+
+<p style="text-align:center;">
+Response = f<sub>K</sub>(Challenge)
+</p>
+
+<ol start="5">
+<li>Response is transmitted back to interrogator.</li>
+<li>Interrogator independently computes expected value.</li>
+<li>If values match → Craft classified FRIEND.</li>
+<li>If values do not match → Craft classified UNKNOWN or HOSTILE.</li>
+</ol>
+
+<div class="class-footer">
+CONFIDENTIAL
+</div>
+
+<div class="page-number">Page 2</div>
+
+</div>
+
+<!-- PAGE 3 -->
+<!-- PAGE 3 -->
+<div class="page">
+
+<div class="class-header">
+CONFIDENTIAL — CONTROLLED DISTRIBUTION
+</div>
+
+<h2>4. TIME VARIANCE REQUIREMENT</h2>
+
+<p>
+Each interrogation challenge must be:
+</p>
+
+<ul>
+<li>Unique</li>
+<li>Unpredictable</li>
+<li>Used only once</li>
+<li>Expired within designated time window</li>
+</ul>
+
+<p>
+This prevents replay attacks and unauthorized reuse of captured
+authentication responses.
+</p>
+
+<h2>5. INSTALLATION REQUIREMENTS</h2>
+
+<p>
+The IFF system uses a transponder that responds to friendly interrogation
+signals and an interrogator that sends identification requests to nearby forces.
+</p>
+
+<p>
+The transponder antenna is installed to provide unobstructed 360° coverage.
+</p>
+
+<p>
+The interrogator antenna is installed to provide unobstructed 360° coverage.
+</p>
+
+<h2>6. MODES AND NEGOTIATION</h2>
+
+<p>
+The IFF-AX2 is designed to prioritize Mode 5 (SECURE). During the standard
+handshake, the Interrogator and Transponder will automatically negotiate the
+highest security level compatible with both units.
+</p>
+
+<p>
+In scenarios where hardware degradation or signal interference prevents a
+Mode 5 lock, the system permits a fallback to Mode 3 (LEGACY) for compatibility
+with older atmospheric units and deep-space relays.
+</p>
+
+<h2>7. SECURITY ASSUMPTIONS</h2>
+
+<p>
+The integrity of the IFF system relies on:
+</p>
+
+<ul>
+<li>Confidentiality of shared cryptographic key material</li>
+<li>Integrity of interrogation transmission channel</li>
+<li>Timely response within operational window</li>
+<li>Integrity of mode negotiation and prevention of unauthorized fallback to legacy modes</li>
+</ul>
+
+<p>
+Improper implementation may result in interstellar asset confusion.
+</p>
+
+<div class="class-footer">
+CONFIDENTIAL
+</div>
+
+<div class="page-number">Page 3</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
