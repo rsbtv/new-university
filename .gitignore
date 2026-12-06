@@ -78,3 +78,6 @@ russia-*-latest-free.shp/
 # ГИС
 *.tif
 *.psd
+
+# Данные диплома: 387 .gpkg, хранятся вне рабочего дерева (см. README)
+/MIREA/8 semester/Диплом/SITE/renamedLayers/
