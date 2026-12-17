@@ -1,0 +1,27 @@
+# Это текстовый репозиторий; бинарные форматы помечаем, чтобы диффы были осмысленны
+*.gpkg   binary
+*.shp    binary
+*.dbf    binary
+*.shx    binary
+*.sbn    binary
+*.sbx    binary
+*.blend  binary
+*.blend1 binary
+*.blend2 binary
+*.docx   binary
+*.pptx   binary
+*.xlsx   binary
+*.pdf    binary
+*.zip    binary
+*.rar    binary
+*.7z     binary
+*.tif    binary
+*.psd    binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.jp2    binary
+*.img    binary
+*.vrt    binary
+*.hgt    binary
+*.ipynb  text
